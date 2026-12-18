@@ -1,26 +1,27 @@
 {
-  "last_updated": "2026-12-18T00:33:08.589031+00:00",
+  "last_updated": "2026-12-18T11:33:31.546899+00:00",
   "stories": {
     "CLUST_0004_cb7d6b04": {
-      "headline": "Kolkata Knight Riders Squad - Auction Tracker IPL 2026",
+      "headline": "Kolkata Knight Riders Squad - Auction Tracker IPL 2009",
       "normalized_headline": "kolkata knight riders squad auction tracker ipl 2025",
       "first_reported_at": "2026-11-17T11:54:20+00:00",
-      "last_updated_at": "2026-12-17T18:26:35+00:00",
-      "last_cycle": "Morning",
-      "update_count": 18,
+      "last_updated_at": "2026-12-18T09:02:54+00:00",
+      "last_cycle": "Evening",
+      "update_count": 19,
       "urls": [
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IbWo3SHFiZzZCcWk5MTlobExMd2VBSENsb2FOWTNQUU9RTDZLeWx6eWJwWmcxQ1NMQlpPTzBtOEpneHBUeGpqNksyeGp2akRrWGszb1E2cmZVQ0E2ME1nbUJraUd4ZnJDeWxWdk1RYzBSVnc?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GaFVtUFRVSjVXVUE0WDF3ZkdMX09fSHdQdDJQRW1IbWhOVkJtdVUyVV9YR3RiVW9tbTdUSUJyUG9IUXFacnNMVTZqbFIxazFwT2FiOHZoWDhsa0tTMzJUSlItYW1jX25QV292bC12OW9JYVE?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zX0owVnJQeTY5YzVWNXZwZVZhNVkzNjhtclBGUm5lSWlnU3gwRTNUdTRQR3ZYNG85Rkxfd01ncTgzWGNTbFoxN1Q1ZnJaOG9RMnhGM0NBVktvZWNKN1ZtbVAtMmVackR4b1pLX25rblNDT28?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE01cEpEMG96MkNUV2N1MW1WYnp5OFVwc0Vsa2dxcS1TMTU2ZHVJT1E0Vnl4aTluOVZPeE41NlUtSjNoZ1FtMkw3bVpaZWJyMVFiTEJURHhHRTNTV0RET3pscmJNY1RWYkJHSUFfam1XZW1oWXc?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzS2R3YlFuemdSVHZqTW1xeGJoNl9WUHZfZG9sTXduVkpkeHJBQnZVUUktRnJkWHl1MVF0Y0toZnZSNk9BQjNRUGZUNE5PaXRpQ2pxUEdoU0ZtaC1UWGZGYnlQd0toblB6dl9KTHN6d05fUTQ?oc=5",
         "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHYWJMckRueC1PNS1mLUw3TU10NV9OSi1NR05BN01WSEF2TmdaZVQ5Qi1NRk5mTHRUZ3ktelIxRW1KdnctVzlucEdPQ2VDZ1NkR0NnS2JoSVJrS1p1MWJQVWFZOWlYdE1Fa0otcjljdTRsMEU?oc=5",
         "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NbWJ3THNqS1RGT0N4TExJRWgtSVN3T3I2Vkt1cTEwWC1Wd0lLQjZ2dXlQNHpHTUlmaTNHcXNZQjlYZ01SRWMwb1lRU282VU5obTgyNXc3cExiVXJFVDMyNTF2bWtENjFHRUg0UXRROXBwS2M?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yVFItaFh1X0dJeFV1Zzl0VFZpeDQwd3V6Qm9GTkJJU3BvQ2V6Y2c5d0x0SUJtb1dWMjUyaTlxejVUcUd5OURjMnlFNHotNDlEelpmR2JZX0dMLTJCSlpwUncxbVlGd3hoUEZEX0hJMU1nWHM?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xX1Bvb0RHQ2JaVkcxS1FNOVlxaFA2UHF2MDFsUE9XSE5KUHhFZ1M2M2J0S3hTMjAzSVNSVG1FYVNTZVdjRi1oc0c5UGV3aFFOOWtrWDlJbVYxN08tYmRNSXB1RDlkNzR1S1BDZ3JzTy0tQTg?oc=5",
         "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvblRZcVF3OHUwOFpKVE56dXJxT3YxYktpaHV4clZWa2tOU0JOaXdiTEwtU3VnWmxIR09FdDVuZERyRjFZdkQxN3BGZlo5aWlKSmxxdXo1eVNycExVX1NkeDJvVnZzUVNKTnFjUnJ1V0hDLTA?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzS2R3YlFuemdSVHZqTW1xeGJoNl9WUHZfZG9sTXduVkpkeHJBQnZVUUktRnJkWHl1MVF0Y0toZnZSNk9BQjNRUGZUNE5PaXRpQ2pxUEdoU0ZtaC1UWGZGYnlQd0toblB6dl9KTHN6d05fUTQ?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GaFVtUFRVSjVXVUE0WDF3ZkdMX09fSHdQdDJQRW1IbWhOVkJtdVUyVV9YR3RiVW9tbTdUSUJyUG9IUXFacnNMVTZqbFIxazFwT2FiOHZoWDhsa0tTMzJUSlItYW1jX25QV292bC12OW9JYVE?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IbWo3SHFiZzZCcWk5MTlobExMd2VBSENsb2FOWTNQUU9RTDZLeWx6eWJwWmcxQ1NMQlpPTzBtOEpneHBUeGpqNksyeGp2akRrWGszb1E2cmZVQ0E2ME1nbUJraUd4ZnJDeWxWdk1RYzBSVnc?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zRUtnMUNWSFhUdFFHLTdlZHMybldDTy0yX3dsVThnbFNUQjIzMk16R0pTbmoweHI5blFZNVBjMnYwVUgtZkFBZUI5aVlhUEpwNi1raDVsS0o2MjNfaFJjNnF4RGJtMGw2SUtiQ25lWkxqQ0k?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kbEdpYUprQXF6Q042MjJXWTlaNU5ISVBxWWtlWDk2YnEzX09rNF9hcWpET1FWby1xem5CZmNCd0RXX1NFUGFCRTFHeHhIOGUtMDV5Y0NxWmtpMGNVeno5Rk0zZldDQ0oxYkJYS1k3TXRESnM?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xX1Bvb0RHQ2JaVkcxS1FNOVlxaFA2UHF2MDFsUE9XSE5KUHhFZ1M2M2J0S3hTMjAzSVNSVG1FYVNTZVdjRi1oc0c5UGV3aFFOOWtrWDlJbVYxN08tYmRNSXB1RDlkNzR1S1BDZ3JzTy0tQTg?oc=5",
         "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhTU9lS0IyRDdpMU5KM19vNmg3d3hrOC1saE1uVkFhbkxEUVJKcXJyU2dGaDUxQ1BZQ3A0cUlGQXB0YTh5UE9oUFZQVi05ZHktVVJoV1J0WWlmVGFkNFRGekdJQWlEaDVoNzF5cVlPUk1Xcms?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kbEdpYUprQXF6Q042MjJXWTlaNU5ISVBxWWtlWDk2YnEzX09rNF9hcWpET1FWby1xem5CZmNCd0RXX1NFUGFCRTFHeHhIOGUtMDV5Y0NxWmtpMGNVeno5Rk0zZldDQ0oxYkJYS1k3TXRESnM?oc=5"
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yVFItaFh1X0dJeFV1Zzl0VFZpeDQwd3V6Qm9GTkJJU3BvQ2V6Y2c5d0x0SUJtb1dWMjUyaTlxejVUcUd5OURjMnlFNHotNDlEelpmR2JZX0dMLTJCSlpwUncxbVlGd3hoUEZEX0hJMU1nWHM?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zX0owVnJQeTY5YzVWNXZwZVZhNVkzNjhtclBGUm5lSWlnU3gwRTNUdTRQR3ZYNG85Rkxfd01ncTgzWGNTbFoxN1Q1ZnJaOG9RMnhGM0NBVktvZWNKN1ZtbVAtMmVackR4b1pLX25rblNDT28?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE01cEpEMG96MkNUV2N1MW1WYnp5OFVwc0Vsa2dxcS1TMTU2ZHVJT1E0Vnl4aTluOVZPeE41NlUtSjNoZ1FtMkw3bVpaZWJyMVFiTEJURHhHRTNTV0RET3pscmJNY1RWYkJHSUFfam1XZW1oWXc?oc=5"
       ],
       "section": "kolkata_bengal"
     },
@@ -51,9 +52,9 @@
       "headline": "\u2018Grooming factory\u2019: Rajasthan Class 1 boy distributes Kurkure to become monitor",
       "normalized_headline": "grooming factory rajasthan class boy distributes kurkure become monitor",
       "first_reported_at": "2026-12-10T00:32:44.611536+00:00",
-      "last_updated_at": "2026-12-16T11:33:01.944809+00:00",
+      "last_updated_at": "2026-12-18T11:32:52.769367+00:00",
       "last_cycle": "Evening",
-      "update_count": 4,
+      "update_count": 5,
       "urls": [
         "https://indianexpress.com/article/trending/trending-in-india/grooming-factory-rajasthan-class-1-boy-distributes-kurkure-to-become-monitor-10997068/"
       ],
@@ -63,9 +64,9 @@
       "headline": "How Anupamaa\u2019s Gen Z slang class turned into a Mumbai Police anti-drug post",
       "normalized_headline": "how anupamaas gen slang class turned into mumbai police antidrug post",
       "first_reported_at": "2026-12-10T00:32:44.611536+00:00",
-      "last_updated_at": "2026-12-16T11:33:01.944809+00:00",
+      "last_updated_at": "2026-12-18T11:32:52.769367+00:00",
       "last_cycle": "Evening",
-      "update_count": 4,
+      "update_count": 5,
       "urls": [
         "https://indianexpress.com/article/trending/trending-in-india/how-anupamaas-gen-z-slang-class-turned-into-a-mumbai-police-anti-drug-post-10994945/"
       ],
@@ -75,9 +76,9 @@
       "headline": "YouTuber Sourav Joshi\u2019s brother pushes their grandfather into pool \u2018for views\u2019",
       "normalized_headline": "youtuber sourav joshis brother pushes their grandfather into pool for views",
       "first_reported_at": "2026-12-10T00:32:44.611536+00:00",
-      "last_updated_at": "2026-12-16T11:33:01.944809+00:00",
+      "last_updated_at": "2026-12-18T11:32:52.769367+00:00",
       "last_cycle": "Evening",
-      "update_count": 4,
+      "update_count": 5,
       "urls": [
         "https://indianexpress.com/article/trending/trending-in-india/youtuber-sourav-joshis-brother-pushes-their-grandfather-into-pool-for-views-10994095/"
       ],
@@ -87,9 +88,9 @@
       "headline": "Dancing and jamming inside Atal Tunnel: Viral clips show tourists unfazed by snow gridlock",
       "normalized_headline": "dancing and jamming inside atal tunnel viral clips show tourists unfazed snow gridlock",
       "first_reported_at": "2026-12-10T00:32:44.611536+00:00",
-      "last_updated_at": "2026-12-16T11:33:01.944809+00:00",
+      "last_updated_at": "2026-12-18T11:32:52.769367+00:00",
       "last_cycle": "Evening",
-      "update_count": 4,
+      "update_count": 5,
       "urls": [
         "https://indianexpress.com/article/trending/trending-in-india/dancing-and-jamming-inside-atal-tunnel-viral-clips-show-tourists-unfazed-by-snow-gridlock-10993967/"
       ],
@@ -99,9 +100,9 @@
       "headline": "Trash box hits man from moving train in viral video; Indian Railways reacts",
       "normalized_headline": "trash box hits man from moving train viral video indian railways reacts",
       "first_reported_at": "2026-12-10T00:32:44.611536+00:00",
-      "last_updated_at": "2026-12-16T11:33:01.944809+00:00",
+      "last_updated_at": "2026-12-18T11:32:52.769367+00:00",
       "last_cycle": "Evening",
-      "update_count": 4,
+      "update_count": 5,
       "urls": [
         "https://indianexpress.com/article/trending/trending-in-india/trash-box-hits-man-from-moving-train-in-viral-video-indian-railways-reacts-10993654/"
       ],
@@ -111,9 +112,9 @@
       "headline": "River activist Bittu Tabahi praises Russia\u2019s clean streets; X split over \u2018reality check\u2019",
       "normalized_headline": "river activist bittu tabahi praises russias clean streets split over reality check",
       "first_reported_at": "2026-12-10T00:32:44.611536+00:00",
-      "last_updated_at": "2026-12-16T11:33:01.944809+00:00",
+      "last_updated_at": "2026-12-18T11:32:52.769367+00:00",
       "last_cycle": "Evening",
-      "update_count": 4,
+      "update_count": 5,
       "urls": [
         "https://indianexpress.com/article/trending/trending-in-india/river-activist-bittu-tabahi-praises-russias-clean-streets-x-split-over-reality-check-10992564/"
       ],
@@ -123,9 +124,9 @@
       "headline": "Gurgaon man walks 8 km bouncing golf ball between 2 clubs for world record",
       "normalized_headline": "gurgaon man walks bouncing golf ball between clubs for world record",
       "first_reported_at": "2026-12-10T00:32:44.611536+00:00",
-      "last_updated_at": "2026-12-16T11:33:01.944809+00:00",
+      "last_updated_at": "2026-12-18T11:32:52.769367+00:00",
       "last_cycle": "Evening",
-      "update_count": 4,
+      "update_count": 5,
       "urls": [
         "https://indianexpress.com/article/trending/trending-in-india/gurgaon-anup-singh-guinness-world-record-golf-10990494/"
       ],
@@ -147,16 +148,17 @@
       "headline": "Kolkata",
       "normalized_headline": "kolkata",
       "first_reported_at": "2026-12-10T08:35:37+00:00",
-      "last_updated_at": "2026-12-17T20:29:32+00:00",
-      "last_cycle": "Morning",
-      "update_count": 6,
+      "last_updated_at": "2026-12-18T09:32:33+00:00",
+      "last_cycle": "Evening",
+      "update_count": 7,
       "urls": [
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JM05YWkpCeGN4OUJLMjBvMm9sNDFncnlremxZRmVtQVpqT1doRWl3WWxsMFRDMHVoa2JzN2g5N2M1RUFwSlAtUnJfaDVNclZfeFhhQ0RHTlVyZ0ZQY1N2RXp0aHYxWTA?oc=5",
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HYmRyZUk0cWd0TmdRR3VHQV8zdnRxM0htWENKQ2RoMlVfSUk1TnVIQUdCeFZFMlU0Q0poSnRJZzk0blR1eW5mZjlqMlY0OVBzLXluOFZRZ2xIN0cxU1hEWnF4THBGNmM?oc=5",
-        "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMbVlvYWpQYXlNZnJnS1BJaERDY3g2VTBQMElHNDdUUFZ5Z0R0OTZySDRQYWhYVXhsTkY0UlBwTHhyTDRnd2RyU0w2Wl9lcDdIeUJma09FZVUyREx4Z25XYXJHcDNfN0ZN?oc=5",
         "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXSDJvdmR3Z2hERWtydjdrNDZfdk9tSDI1RGJBemVrVjdSVndFSXhVYWFRMmtwUkVYbGZNd2tNODBnNjZaQzMtT21WeFF5bnVxSTJuN3BncUw1SjR4cG8zajRpZVB5a0gx?oc=5",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HYmRyZUk0cWd0TmdRR3VHQV8zdnRxM0htWENKQ2RoMlVfSUk1TnVIQUdCeFZFMlU0Q0poSnRJZzk0blR1eW5mZjlqMlY0OVBzLXluOFZRZ2xIN0cxU1hEWnF4THBGNmM?oc=5",
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUTUdSNDVoelA5X3F0S09zNTFuVjdReGVHUjU5YlVKbkExT3JUaTd2NVBCYWsxWjBibTY4TERoaHRGSklDLWRhZXF1dHdPd1c4NWpFRlgxbXdfMUowNHR0ZE1FSnZLOUw2?oc=5",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JM05YWkpCeGN4OUJLMjBvMm9sNDFncnlremxZRmVtQVpqT1doRWl3WWxsMFRDMHVoa2JzN2g5N2M1RUFwSlAtUnJfaDVNclZfeFhhQ0RHTlVyZ0ZQY1N2RXp0aHYxWTA?oc=5",
         "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03bVRONEZYd3VhUUZ1OXhqTEtVeHFuRHhBSHU1WEIxVHJwZ0dmd1AxMGFyVnEzWExGbUFsbW0yQmN2WTdaQXhDb05JNkNqX2doOXFLRHlrSGI4Z0M2X1l4alBxbVlfRWxi?oc=5",
-        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1veF9XTWRhYUV4NnljTkN3OEMyNTBBQ1c1TlU1VHlzVjNFeVlCVGJ0YVgyeHJ6b0FzMUVXdHdsbGY0N29Fb19ocnlnNzZwb3VIRUhLMkNGUG1JNHhYZS1Hb2F6ZnprUjdH?oc=5"
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1veF9XTWRhYUV4NnljTkN3OEMyNTBBQ1c1TlU1VHlzVjNFeVlCVGJ0YVgyeHJ6b0FzMUVXdHdsbGY0N29Fb19ocnlnNzZwb3VIRUhLMkNGUG1JNHhYZS1Hb2F6ZnprUjdH?oc=5",
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMbVlvYWpQYXlNZnJnS1BJaERDY3g2VTBQMElHNDdUUFZ5Z0R0OTZySDRQYWhYVXhsTkY0UlBwTHhyTDRnd2RyU0w2Wl9lcDdIeUJma09FZVUyREx4Z25XYXJHcDNfN0ZN?oc=5"
       ],
       "section": "kolkata_bengal"
     },
@@ -164,9 +166,9 @@
       "headline": "\u2018Mr Beast Muzaffarpur edition\u2019: Contestants keep hands on car for 5 days in Bihar",
       "normalized_headline": "beast muzaffarpur edition contestants keep hands car for days bihar",
       "first_reported_at": "2026-12-10T11:32:29.025720+00:00",
-      "last_updated_at": "2026-12-16T11:33:01.944809+00:00",
+      "last_updated_at": "2026-12-18T11:32:52.769367+00:00",
       "last_cycle": "Evening",
-      "update_count": 3,
+      "update_count": 4,
       "urls": [
         "https://indianexpress.com/article/trending/trending-in-india/mr-beast-muzaffarpur-edition-contestants-keep-hands-on-car-for-5-days-in-bihar-10998623/"
       ],
@@ -242,183 +244,6 @@
       ],
       "section": "trends"
     },
-    "CLUST_0022_ee7419a1": {
-      "headline": "Delhi High Court Allows Vinesh Phogat To Participate In Haryana State Wrestling Trials Amid Suspension",
-      "normalized_headline": "delhi high court allows vinesh phogat participate haryana state wrestling trials amid suspension",
-      "first_reported_at": "2026-12-13T07:37:10+00:00",
-      "last_updated_at": "2026-12-13T07:37:10+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxQREpObTdDQTRNNWJaejlJeVRReU9ibmJ2WTlNTFZvbGpSbnhRa1RHeHJqa2FaZTFRRWl6VnRkWV95T2dpSnAxQ2lIcFlvcmI5NHpJV29zcnhlRXk0QUpCd0s4d1RlS3BBQVFUMmVJQ2hUOVduMU5LVGJTcnZKNFJDRmpIYXM0QnhoZ2l1alRuRk40STZDOW9MSkVuR0I?oc=5",
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdmtXazJFS1hrZXlyVmRlUFRiamZEclFYT1JJY3VrT0VFdm5FeUt4XzdQSmkyTTluVkV2bVBuZ1VabVYzNEUxTUM4N1plVlhSTUN0UmpyeVdxYTlGdmlpZUhxbGQ1ZXBVbFVISTE2LUk4dXlwWWNoVmlwV0RsWHEtYVRLcl84TFVJc0YyNUZqSkRfaEp4ejVQZVdTTDhhNEg2MEZrcGVrWlR1Zw?oc=5",
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVDJUZVFjRF9MdGFxb2szb0dtUnVzUTIzQUxBZHFPZVJvZ04xZzF3djI2dExiZS1JRWFpSzN1Z2E2YXhmX1JNUnk3VHJHSS1ZUGx4X0J1N1RtMml3UG9vdE00Q0w0QnBrUWlIWVkwUzRvMkxSZnEzLVhKY1drcVVOQUM0MElNWHQ3WlgzNjhGMHlOcktqbEVoa2JmQWhrZTlOQWhTR3pENUtISFRTVDNxQjNuSjN5eXdnbGdJcnZxdkIwcVZ1Q2JJ?oc=5",
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdDZNdVdRejZUanlfRGlDTVVnYjlEc0Q1b2k2MmZ0VHFYMFVVVXFKcmZaTkFXT1BERE9sa3hjT0UwbFdFU2FKWGFMRXlrVkROSFdGdkU2eXV4WVAxUnZTeW5qZUtBcVlsbDZpTjdXd01XWXZreGRwRE1fV2E1ZmJONXF5dWRlcFFtbjN4OUJrQ3NsVHJKLVktLWNMUVJyYUhkLWtNLWxUSXZHWWR4Tnc5VFVIejU0VjQxOC05MWVIVWhmcXdQ0gHLAUFVX3lxTE5yUHpPempPZVBaUXNaMG5yVV91VTlBQms5b3JVSGx4MjJqM2lKNDhwS2ZZZ3JwUkJHNDNkbGtocjUzcHREbEE0ekFUeFVvUmZubHAtN3hadWlMbFJSR0FEVUs5dm16TDNpWTZUc1BvZHkyMThaVWpjQmFwQ0FxaWVxMERpbEtPNEg1NU93TmNXMzNTUVh1WUlMWHN0dHBBdy1aM3AxZW9HcnF2bFBTYXJNV3lYYmhvNktiZ0pGNzVhc05Mc1M5SHJ4djBz?oc=5",
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT0N2TDg3czVHTTdCNlZ0Q3Q5R0NzeGVocUFOT0puNzZCVGc2NTk3a19GN0VOS3Z6cHVJdnI1MWJZZDkyVnZpT2Y2ZGI2N1o5a0F4NXlDeURjR0hlZ1FiZUhua0U0Yk5aLUhOUW1uaWFUVlZiSjRJTHFTNml2Z0dyS001UllsNHFPOUVnUG9BRHRJbXZsR3RFX2F1aS1zcmRPRUZPUXZnLVhsZC1KQU44Z05kdU5OQVI1N1NEZdIBygFBVV95cUxOUDhXMm1qdmtwRVgwX1pUYllJdWY1X2lzQzVnbm53OUZFMG12Z2IwY2c5NE5qZVBCOXVxeVh0UUUxa1gtTF95RDRmd3RqVUhxTDRoWFNlYWpwTnJZYWhtUklQM1F2Mlk5dmFnalhEN04xbmRsT0I3Mmg1a0NGRHVvVTZ3TDJlMjB1UkRWQkRPaTlZdGhBOGtjVkJyMmtfYU5ZT3hRaGNqU2pfWEY1OWVnWUJseThaRHUxTFBENmVoZnVCNEVhSGhQcjFR?oc=5",
-        "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRTlJS3RSVzJsRTNsa0tUMWJvSVpfOVQ1MUNHNVNKNjF6UzM2Tl92Um5yaEx0S05ibGhNYnExOHZNam5FVVhOdkw4X1NPeWhZUkd5djd2WHpzb2NJVWZ5VGU0Y2hybnV6NVVtcHNCMDB3dTdsb3lKWkd0UHBESFNUSGlVZlVFNERxYW04RFdPakxXM0FQTFlxVk9YOXczTDhCUXZ3Y1pFYTY2VGtXc3pySGhyLWpUbEFvTzByT0tXUjRqWVQzdDVNQTh6cWNRN2VWWXVQWEp1UEdJZzM2WDNMdXRGdjVsSFlWRUk5bzVrLUJNcUdRVEJN0gH3AUFVX3lxTFBFOUlLdFJXMmxFM2xrS1QxYm9JWl85VDUxQ0c1U0o2MXpTMzZOX3ZSbnJoTHRLTmJsaE1icTE4dk1qbkVVWE52TDhfU095aFlSR3l2N3ZYenNvY0lVZnlUZTRjaHJudXo1VW1wc0IwMHd1N2xveUpaR3RQcERIU1RIaVVmVUU0RHFhbThEV09qTFczQVBMWXFWT1g5dzNMOEJRdndjWkVhNjZUa1dzenJIaHItalRsQW9PMHJPS1dSNGpZVDN0NU1BOHpxY1E3ZVZZdVBYSnVQR0lnMzZYM0x1dEZ2NWxIWVZFSTlvNWstQk1xR1FUQk0?oc=5",
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNnRpUG5hb2NKajI4MlFZX1NCZkx4djNHelZzdm5sQ1JZVk9IVzZLZnV3ZFZweVNXRDBzeXJoNkxmd1lXamFvaG52MUVxbTBpSWlIWWNrX3Y5ZWRYUlZKLUFfNGxzbnJuTXdFVzhDVTVQQ24wV1Q5SUZTb1MxdnduRWZPaVdROGtGX3RQNnkyNG1XbWNNak1OdFltd1RyN21tUTVuOGdDaVRIekh5S0ZaZUt1LW1uNzdoa2QxeFRn?oc=5"
-      ],
-      "section": "indian_states"
-    },
-    "CLUST_0082_d76ed397": {
-      "headline": "Reassessment Notice Issued After March 2021 Invalid Without Section 148A Compliance: ITAT Kolkata",
-      "normalized_headline": "reassessment notice issued after march 2021 invalid without section 148a compliance itat kolkata",
-      "first_reported_at": "2026-12-13T05:55:02+00:00",
-      "last_updated_at": "2026-12-13T05:55:02+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUTNYRVdHT0JMR0RDZlZfTmVwNGctVlhramdnUWtYZGJBQzNUalM4TlpTWUtROGZ2ekJCTm1rOWc1Qk1lUGl4V2dzekhuOHg4Zl9IS2x6V2hNd0dhNXhTbnpVeXlkaU51MnBLdTJnWndUOUlsNEJaQmVMU2xyZFhwVmx5QURHMlNTMm5aUDFGVzNqbTNsdXZvQnhVdjBJc1N5bXhkTkVfelBOMFB5ZlpN?oc=5",
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1lZUmN1VU5qb08xTEJzbk12dWhrcWVVMEE5d0h4XzN3WFVyT3U0WlUtQ1pSM1E4VkVLTXRib0M1eXE1d01kdjItRG5iZ2VTT1E1Q3E3YlBQU3NzWk5leENEbzhldXA0bjNjX3FScWJOaWp1ekk4Y2VFREwtcTNWOVlScDdjMDNUTE9hR2h3bTRGVmtnZjZFdllROV9hZ2F0VHM1VllBZGlIMGlEcjdfeVlhYlhwaTBVZmhUZ3VfUDdGQnc?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
-    "CLUST_0040_70a6feef": {
-      "headline": "'Now He Will Run Party': Nitish Kumar Passes JDU Baton To Sanjay Jha",
-      "normalized_headline": "now will run party nitish kumar passes jdu baton sanjay jha",
-      "first_reported_at": "2026-12-13T10:24:50+00:00",
-      "last_updated_at": "2026-12-13T10:24:50+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVzFJRFZ6cHowZXZlRTBNWGs4bXhwdm9JWVNzcExvdlRvWG9kdnFKckxGbHMwTlgyWHFNSnNjdlNud1hzSVlYX3VISkpkckxjNXUyUk9jaER5YktpSGNrQWdnUnBZd2VGVk1FSGdYcUhUVERhSnpEcE5JbHc0ajZUWmZ2Mks0Y0h1YmQ5eFJaUGhnUWVxM1kyc1h1LTlpajQ?oc=5",
-        "https://www.google.com/search?q=sanjay+jha"
-      ],
-      "section": "national"
-    },
-    "CLUST_0024_8c35c4af": {
-      "headline": "Gujarat gurudwara row: CM Mann meets Punjab Governor, seeks punishment for 'sacrilege'",
-      "normalized_headline": "gujarat gurudwara row mann meets punjab governor seeks punishment for sacrilege",
-      "first_reported_at": "2026-12-13T09:05:56+00:00",
-      "last_updated_at": "2026-12-13T09:05:56+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMWJOTFFqM0w5a0JmcTNJTzJZTXdUOHM3VVlxMDd2TzBEQW1VaERLTDhscDRyNWVoZENnVUs4MTJTX3JCYUtEaUlLMEM1dXFsV000R1I4UGtXQUV2d3pacnlIQnhHNkQwdUl5RGdMZTJlYWhBb0ZEU2dkV0dlbVFPaF9udS0zTzlvekRDdWNGODJaME4xblJvSW16ZlNpMXh0aUVPWnROOFFwVGUtM2kxV1gzV21kT3ZGWjhIOHlQUGJQMjFCSkJuLTNnZTBtN0VYenRaLWNiWdIB3gFBVV95cUxNeXRtR0E5UkVQcWhheFpLTkx0eHY1aUo0a2xIdUJ5VE93amxOdF9TOFAyUTV6SXh1emNRV2ZFSDdIeGhyZWpka0RBWnVTN2czSl9heEtKTWwtVTJ1Um0xR2w1R1FQdzlmeDQzdXdqRF9HM25VMGMxaTRLcEhSSXRkQkJMRDNHQzNraUZCWVROQUl3WjgtLU9FTFBNSDVYOWlhVktyMl95SC0yVjFCY2JTcEFBNmo4bWhVQnp3MXZTcUgyZFZtWUdISEpCTDlZTkN2V3FUMThqeTl6V3c4cmc?oc=5",
-        "https://news.google.com/rss/articles/CBMizgFBVV95cUxQalIyT2FSZHo3ZXExNFJzb2x6dF8zMVV3a3l2Z0NrUGVKN0pMNkU1eFMyTTNhaTJjOHpqZ0tzc1pEZzQ3MXdLWDZ4Q3hPZkZyY0JISWZMNFJlODBTbW1uMXFlcldncUZmdm1zT3dMV1g0dHlfOGVHTlVOWUxiQ2ZnSHFYcjZSMGJYVmNzVUJOM1VoNnN0ZjhFUF8xLWlnYnluSjEtUC1rS0lMYW1ESVF0eGN0cFJETXpSR0NHc3c2U0lSNzVESUt0Mm14a2xPd9IB2wFBVV95cUxOYnRjdU1rNzhoZXpEaEtzLTdVZUVlaFJTTXRiM0MtampWV0lUY3pkSXhxaG5UaEw0VjZ4RFVDV09RV2pXRVZBWFFOUlVnTTR0X3dXRUdydHdaSVdCNGZSOGhvbW5HNmJ4VjNOS0xwOTRIdl9xZmh5dGxvOW04NGhFVDA2VGV1eV9DVW5nLWQzOXgwWHQ1TnJFLVdNa2dOVVFfV2ZrN2MyVFpoWHVhSFpNVXhkODdNdlkzZ1B1N1MxNkpyUzFnNllGZVoyWDh5RDhYZ0tBN2U2TEM5YVU?oc=5"
-      ],
-      "section": "indian_states"
-    },
-    "CLUST_0042_9df776db": {
-      "headline": "US\u2019s Vance tells CEOs that \u2018era of globalism is over\u2019",
-      "normalized_headline": "uss vance tells ceos that era globalism over",
-      "first_reported_at": "2026-12-13T08:43:57+00:00",
-      "last_updated_at": "2026-12-13T08:43:57+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDVidTYzNzRoZ1JhUERxa05ya3EzdzRTdHRuS0h3bFlpNERvM0x5OGdfWmttYTgtSFhSeEJWRXhWc2liWlhqSGJvSk5iYUxOS3d6andyVnFsLUtjcjRlZF9Kdy1TZ1c0a3ljN1Zic21Ec2x4NFJwYkc3NHRaWkV6dm52OGRHemFPNVhncEtQUFIxNERDdG1F0gGcAUFVX3lxTE1UcmVRaWk5RlFDTmc0MGlJakwtTVdyUUNWWlJxOFh3TFdRUlVlSThPaEpZMVRWUG1NTTFCeThwck5NTkYtVExlUFZfX0NFenhudzloejNLWWJySnduSlZ3Z242RlVldjA4OFl5SVk1WVk5SWZoN2t4MkpSdnNDeEVHa28wM0l4dG5JRFhzZDA2dFhsdy1GNUFzcS0yWQ?oc=5"
-      ],
-      "section": "national"
-    },
-    "CLUST_0043_6f36238e": {
-      "headline": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine\u2019s exclusion",
-      "normalized_headline": "trump says putin join g20 via video zelenskyy slams ukraines exclusion",
-      "first_reported_at": "2026-12-13T08:15:45+00:00",
-      "last_updated_at": "2026-12-13T08:15:45+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTEpyelpaeURvdm1JeUNtT01zZi1lbFRwZFdNblVTQmx3bTJ1MGxzejhfQlpSZXl4YmdiOENBSkpwVFdiVnRUMjA0WF8wcUNWRlcwT3ZzUUFjSUJaUmFKNWdZU0U2T0RheDhJZXdmeHVXQmNBUHNKVWJxZjdOdWpkQ3VnY1hEWnBHa093WkxxWDV3WTRuU1ZMTHc0Rm9NazhKQXphRVhnNVlJWklYcVRYejNuWdIBuAFBVV95cUxQRFZqWWV2VDAyRFFWNFlqYUN5aE9pajJNbjdKVm1fX1pYU0F5c3B2cVJvaVlIWXJwR1h5MGhOVjdZMlgyX1hnSkt0SmpKbE5JNGc2OXhtNVR0OXVRSTUxSEdkbG83eHhfUEw1LUZMTG5na3QwZkRmRlh4UG9YQ1dKek4zV0dPU2V3ODk3YWJSVkIxd1ZKSGIwUkhXRFJSUm1aN0VvWkJiekRYRmpaU0xzWHNKcFBGOWVl?oc=5"
-      ],
-      "section": "national"
-    },
-    "CLUST_0001_c8dc019c": {
-      "headline": "Kolkata may see rain before northerly winds bring its first winter chill from Tuesday, with minimum tempe",
-      "normalized_headline": "kolkata may see rain before northerly winds bring its first winter chill from tuesday with minimum tempe",
-      "first_reported_at": "2026-12-13T10:06:00+00:00",
-      "last_updated_at": "2026-12-13T10:06:00+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQSVlmUHlwcWgxZUJPV2ZhZ3RmcE5YU2l6N0VnOFNlS0xkaEpiakpLakhUZ3djcnRmb0x6OU1tVEhUYzRMcVQ0WUVQcXpnRTRXcTBEdmcwOUJBU28zMExSZ215dnRmYm4xd3NBN3JHdkU2LUtjTjNCeXRxMi1MR0lna3FRWklPOHRlTERvY01lb2RWUXB5S0RyOFhIZlNxMjE2azNTRnc2NVByUHJ1bHJxbWt0bXlaRm1rMmNha0o0eFRvSHdPS1dRSVVyZTd3RlRmVEhRcHpsdHdpc3JRWjJLWTAzUjR5c3B0ZUJLeU5lQlRiaGJwbEs5ZV9DUXNQN0I0TFhvQy1RVDVvVFQ3eXlld2pRV0ZOY2RtWmZnZkhwQnpSdUtKeU8wYWJ2Sm8yWWVGTlh3dm1rSFp1VWwtWmRRSkJ5dW5sdEl3TjEzeFZabnlhWm5qMTFPY1VKRnBXUE3SAeQCQVVfeXFMTXhkUXA2Z04zbWFCYWFGM3BYRHR3X2VLaTEyVjA1U0phSUFidW9oRDRsakxMd3hNeTBLcEV0ME1BbTAtTjRsS0ZmdmM2LWg1ZTRnSTNseG4xdERUWFlrc1BBTDg1U2tCQS15VW0tbzMxV2RDazZhdkdnZEtIWkxWRTNCRkY5OG4zZ1Q5ei1DQWp5ZHdqc2dxSEtVeVluRGJteG5iVXQzZ0ZWRW14NHpIUWQ4UFRVZUlNRTFPLXJFVDhLdS1iWVRjcVh5SEFQNGp0MXBoS19vajNhV0FPZE1EMVM0QWoxa0J1QzFtNmZDNFk1aXJWc29Qb0JhWW04LTFkNlRCN1VCUXVGbUNTcktUVVVORUtLSURxa2hiTjlLMTJaZ2pHeXVfSVhSXzNGNF9ZNkR2b2I1eXlmd3dCdmRsTmRhNHB6Mm84OVRYdGlXMlE5aUpjcEUtdzJBWGd6MUhDNUU5a0E?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
-    "CLUST_0003_9369318a": {
-      "headline": "Mamata refutes CM Suvendu's claim of occupying land illegally, shows documents to media",
-      "normalized_headline": "mamata refutes suvendus claim occupying land illegally shows documents media",
-      "first_reported_at": "2026-12-13T10:06:28+00:00",
-      "last_updated_at": "2026-12-13T10:06:28+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTjBXdjdNU0M4RzdTZ0l0Vk93T01BWFNzTk1tUDFGWEwzUTFmaXR5WFdpLWRsZkpCanVLRW1xVXVnYjBUNUd5a2tvSkZERENyay1FWnhRNWhDU2dBOExJdU45VlA0a0E5Y0l3RFRuTWJNZEgzbUFvemVzdmtSZ2dnWnFDcTUzbFdVU0p2TEYteExOUkNiNHhDN1RaMDhDREV6RkhJSVoxQXIwUDNfSFVRUVpPdVhqamw5ODVFY1djNV9pd09peC1GbldjLVF2WDU2YkVkdldtSE8zREl4VHNCNVprZ9IB8AFBVV95cUxQN0JaN1diRjViQzZjZ0oySTRyNTd5eWFiX2QyVGdGRFhXREhNU1NPcFhrN09rTDNkNGJRMEVvQ2pOU2ZGWG4yS0R0VUhyUGtSTUdLdm5DSVB6RnJLTlpzN05DNUw1YTlGVmhhOVJ0cG9zR3N1Ny1sRDQxdlJrRUJUMTRMQ2xSbURXcTZtMF9IWmtFUmR0c21aODd6YUVCeFlNc0dJWGRrbTRBNzhvZ0ZKVC1yWnpRdWZSR2lGSkVMOWdldHNsal9YZldWakVCM1FfZkhVTDBMalRSM0ZMNkdSZ01NVEd4T3hZWV9zRUFlV0w?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
-    "CLUST_0009_19bed48d": {
-      "headline": "ITAT Kolkata: Cash deposits from demonetisation-period sales already taxed through books cannot be added again under Section 68",
-      "normalized_headline": "itat kolkata cash deposits from demonetisationperiod sales already taxed through books cannot added again under section",
-      "first_reported_at": "2026-12-13T10:44:17+00:00",
-      "last_updated_at": "2026-12-13T10:44:17+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUk5CUGtXakR1M3c2RUZ5bUo0N1pkc0I2bmFSUUIzY3JuMG9pclBoV2tJbi1Bank5anhmVnZydGM1NllkWm92Z3kzZ0lteVBJTXpLVUR0TFNMZTVnZ1Y0cU0wSTFoXzNkTlBDSEU0ME1WZUU1TE5uUTgyc1psZGZIdU4xR1VtX0ZhVnRLSy1zNDJDek92SGNPYUd4UERpbmh6djJxR0t3?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
-    "CLUST_0010_69d66066": {
-      "headline": "GSTAT Kolkata Dismisses Revenue Appeal, Upholds Deemed Export Refund of \u20b940.92 Lakh to EPCG Unit",
-      "normalized_headline": "gstat kolkata dismisses revenue appeal upholds deemed export refund 4092 lakh epcg unit",
-      "first_reported_at": "2026-12-13T10:44:20+00:00",
-      "last_updated_at": "2026-12-13T10:44:20+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZzQyakF1V1IxWnJqZ1Blenh5dmVKbWZSLUVjWVlQbGlCQmk3U2Rkd1dSSWZtaTlQdGxWemc1NldGYWpOZEdxNHRSOG4wNWJDVWdUQy1Tb1RFQWV3OVFWRGNid08xckRDN05TRHdVVmd2cEtEZzFsOU44eEZLWmxwLU5YR1lxUzdLeURMdHFZcEZ6THB5U3hDWWVuSGFlVmRnY1djTjZrM3c?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
-    "CLUST_0013_c52b8a87": {
-      "headline": "ITAT Kolkata Partly Allows Appeal: Rejects Section 145(3) Book Rejection and Section 68 Cash Credit Addition for Demonetisation Deposits",
-      "normalized_headline": "itat kolkata partly allows appeal rejects section 1453 book rejection and section cash credit addition for demonetisation deposits",
-      "first_reported_at": "2026-12-13T10:42:18+00:00",
-      "last_updated_at": "2026-12-13T10:42:18+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTVZNUFJoLVFrcUFqLVBlWEhEdXZ1c0ZXVVZiRk1TbUVMNi1hZjNMZUpoWWJ3VjZNR3lQTThRcl83T3JiaXJkQ2hJdTgxMmh2UmRWZ0JpakcxWHRwSEV5ckYtN3pRaFRPdjQ0WWViWXQxUnpCQ0Vlb0xHOTlzS3loYlhwOURqMmhDMWNMem9DX1Q5LVZhcVBKWk4zdHYtdUdDMHdDRk5R?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
-    "CLUST_0002_e5d6271a": {
-      "headline": "West Bengal to Paschimbanga: New name, old politics",
-      "normalized_headline": "west bengal paschimbanga new name old politics",
-      "first_reported_at": "2026-12-13T09:17:14+00:00",
-      "last_updated_at": "2026-12-13T09:17:14+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLXBacnlzQkY2eEZPQkhhbF9mLVpiaHh0elpYMXRKMFNwT3hQMG1XTjhERElkZlpXTDBINThSSTlPZ3NaQWx6eGdOaml2Ym9uSkRZTC10RFNfbVJ1RDdpTGFLSkpzYnVOTGtHSTJsWmtLWWkwbmVuZ2YyU0VzaHI2cGlLUU1YT2ZUaUxvckZDNkNNT3lZVDRPWWdneEJyaHNXWUlkTXkxS0phZjlYekppOGxEVndJY2NmaHc5Y3UxZUl6U1U50gHLAUFVX3lxTE8tU3F3M0VVNk0wTjNJOTU3b2NhLWtDZ0h3ZmpfWGxZdTR1dm9QN3A3UThET0JnOVJwelE3LVpkTTJUX3JvcG1oSEVRTkU5bkN0ODJvRi1DOXRXU3ptMGtBVWhFOHBHU1FxdjZUVHR0YmNQMlcwaDE0N0ZjakxPQTM0cEFteVl2aW5JakZqa2lxekpqVTBRenJ0dU5DN1FIcGVULTduS2s2c25XUTR3eXlWQTI5YnliY0tUNUI0VGlOdm1aSUNPSHVibVZJ?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
-    "CLUST_0005_a228854f": {
-      "headline": "Fire breaks out at garment factory in West Bengal\u2019s Madhyamgram | Kolkata",
-      "normalized_headline": "fire breaks out garment factory west bengals madhyamgram kolkata",
-      "first_reported_at": "2026-12-13T09:05:50+00:00",
-      "last_updated_at": "2026-12-13T09:05:50+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUW04UjByb2NoRGk2M1RUSm5rRHhuVkdnRk9CR1BKS1BiaUVjVkNLV1ExazZNS1c1NGtsRVQ5TlNNemc0V0h5VWNsQ3BJajc1RW9CUlJxTkZ5MGFyWnUxUHdEWVNQOFFyaUVTamtneGswVVR2bHNadmhOT0Z6RUhNd2ZKUjRLYlViaE1RQ3FONjZYZ0U5RkVHMHNUWjMtWnNWSS1zMDNtNjBPdVd3NXhzLVpFUi1hYm1SWEQtUzRnV1FOa2Z2OHUyaGJiZmhNVmdi0gHWAUFVX3lxTE1CT05mUThLdV9vbmRwQ2V6d3BaRkNyZlFLM0V0U1JHd3djWFdWVFcwWGx4MWJkX2ZYV09uZVV5bzJSd2lQUm5PZk5mOVp5cWJ1VFJ6NDZnNk5lTDRFcDhibHZhMlNGNG5ITy1EVDljMnJfc1hFNFZlS3dZQVJLSGYxQmU0RThTNnN0YTRCS2ExUkUtdUlQZU5sSnZpWC1KYVJhTW9ZbF92QkhTQ202QTJoNER5ZkpWVWotRXFLWENhM09BWWJHR29nM0V4bmJHYzRqTHl0LWc?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
-    "CLUST_0017_c4eee91c": {
-      "headline": "Mamata dismisses CM's claim that her house's on port land, shows documents to media | Kolkata",
-      "normalized_headline": "mamata dismisses cms claim that her houses port land shows documents media kolkata",
-      "first_reported_at": "2026-12-13T09:04:37+00:00",
-      "last_updated_at": "2026-12-13T09:04:37+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPV01QRWNqQXhGQS02MGZUMjNHZXZ1aFBHTGt6Q2RSQmotclBFdUpIcHExV0Z3OWdjaUxwQVVRT2pBbXVNeUVPcEllQ044MmNQMWhLcC0yOTdpdUFzNTZvQnpIRVJVSmNWcU0xZzFXQVZGRl9od1NyTXJ2SnhJZWJZdU5SUnJCUDMxM0ZLWGdPcWN1YXcwVVJhUXVkdmdkMHozaHRLTGJnTXpQM0llYzMzY3Fsd0xuZWtlaG40Q3d3SmxlMmV0c0VEZ3ZkdkQ5WHBRM1VqamhSX2c5SHNKTDBhRkVoWEwzWFNuMUHSAe8BQVVfeXFMUGJuZDF5dVRidjJKaERselhpaG8zZW1WbUk4ZjgtMnRJVzJJbkxmTVhvVzdubU9waDVfZE9uTDhrUVZMakJyZkhMLWhIVnJSdUxjWFI5SkE4NGJOQWdQVWNxVTM4MmM4TW1HakZOQURLb3hVU0FScVZZQ0otaFJfWUR1dEFINml6ZVVET193ZGtwcWZ4T3V6dHptS09uQTY0bHA1dnp4N1I5ampPZDZEczVlY1hsQTQ1bUNyZ2o2N3RSVTZXSmt5WmtLU0J1bmlocU9lRm5UTWxSYUN1Sk1GTFNZSWl6Y3RCbE9Iai01eFk?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
     "CLUST_0000_412c03d9": {
       "headline": "Locals Wash Kolkata Road With Gangajal After Mamata Banerjee's Visit",
       "normalized_headline": "locals clean kolkata street with ganga water after mamata banerjee visit",
@@ -431,608 +256,6 @@
         "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdFhMOTRlSlUxWFJnWkUtUU1sRTVZZWZwUHYxcjl4ZU5uNmhVdm5hdU9LckhYYTVtWkhIWGVldV81VkZFNFkydWZzSVdub1BSTTJpYlZWd3FianppWnhhN3lVQnJXYXBZMi1xSUlrekIxMHZEdl94R2hfLWxXd1BvRkxiejU0bFZ6dTlmdEdkTUQ0MzVETkNiVkEwRm9EWEREMHliX0R5dzJhRmNX0gG0AUFVX3lxTE0zdHBPT2lrcVFNSzRuT0hzM3BsNG5iU1A2VDdqS1RjeDBRa1hIOXdWakxrajd2MjA3RDdmTms2TXhCLTlNeWQ2WFMwRmJ3NXlpOXNSWFFsbmgxTzRvTTI1NFZjN25sVUk3VlBQa3Qtc25rSWxxQnNXbW1LMV81U1BoTE53cmVjNWd0NlZXTUhmcnJHbXN1Z0pKUlI4M2F5TjdqMWpXS0pLOURabDh3eHdxOEFZMA?oc=5"
       ],
       "section": "kolkata_bengal"
-    },
-    "CLUST_0078_65c82c28": {
-      "headline": "Live Flight Tracker - Real-Time Flight Tracker Map",
-      "normalized_headline": "live flight tracker realtime flight tracker map",
-      "first_reported_at": "2026-12-13T08:28:12+00:00",
-      "last_updated_at": "2026-12-13T08:28:12+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GVjg2NFFoOXNTNjdLZmQ3T2VLNE5KYXFOX0UwVEZPVmY1blhaekdGQlFKMGFsY1h2LUJKeXpJWXBBQzBQcjY5dG5EWWJFUWtBVm9WRE83YXg?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
-    "CLUST_0081_15b27a6f": {
-      "headline": "Optical Telecom Modules Classifiable as Parts Under CTI 85177990, Not Machines: CESTAT Kolkata",
-      "normalized_headline": "optical telecom modules classifiable parts under cti 85177990 not machines cestat kolkata",
-      "first_reported_at": "2026-12-13T08:10:46+00:00",
-      "last_updated_at": "2026-12-13T08:10:46+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYjV2ZWxKalc0aE9Rd1cwUGc5cWpBVzNUMlRyQ1A0RVR2Vl9BSFZudVJ6ZW5ScmZ5azlFZWpRemFNUmFqcV9OMkFtTkdfWjhrWm8zMVRHTXJOa3J4Qk5lYkI4NXEtU1N6OUkyNjlaS3pEcmFYWHAxbzhxcjh0LXQyaUl5N3FfWUtZUXhkZ3U3TkViUG50cDIwX0RlZlh5YnRERWZmRDR5SlhhblZuZTZaU1JyRVpTLUlmOEE4?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
-    "CLUST_0014_c28ed111": {
-      "headline": "Unsigned GST Show Cause Notice Cannot Confer Jurisdiction: GSTAT Kolkata",
-      "normalized_headline": "unsigned gst show cause notice cannot confer jurisdiction gstat kolkata",
-      "first_reported_at": "2026-12-13T06:57:09+00:00",
-      "last_updated_at": "2026-12-13T06:57:09+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdHFuenNUQktuUUNERGlwSEc3cHoyWFhNNFRVc0VXQ1prOHFNdFJYbEtCcVVRY2ZyeG5sdGszdGJQUTd1Vm1UZVpDYUlmUkp6eC1nZXpHZ2hXLUJwTFhlZ1RldC1veDV4bXdpdUphak1QQTE4ZmN6cXREX2k3N2RtZkhzdlZfUmdxeTJCbkFhZDZnRFVNNnB3MVNvN3Foa0c3SXcxakdhLXRyazM3QXdwMw?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
-    "CLUST_0080_7a772550": {
-      "headline": "Kolkata may see rain today as fog affects West Bengal districts",
-      "normalized_headline": "kolkata may see rain today fog affects west bengal districts",
-      "first_reported_at": "2026-12-13T06:19:20+00:00",
-      "last_updated_at": "2026-12-13T06:19:20+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYllxXzNDb2w0eXhsbWt3aElRaFNEcWhvZS0wRTZZa0tVNWtob05vb01xS0s0MlA4RTItcmtKMXlwS0kxcnRpamFzV2xFMHRKUHBVS1RRTUVtVUVjdmJONExMand1dVdBV3BwN0Z5ZDdLaHktLUY3YXVpaFYtSWtoU0ZOaWE2SWNHLUpuQzh1ZElzdG05bVhYNE9adHNhM1M1dVF4TTV5ZjU4Zw?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
-    "CLUST_0074_09cba2d9": {
-      "headline": "\u0915\u094b\u0939\u0932\u0940 \u0915\u0939\u0940\u0902 \u0915\u0941\u091b \u092c\u094b\u0932 \u0928 \u0926\u0947\u0902! \u0917\u0902\u092d\u0940\u0930 \u0935\u093f\u0935\u093e\u0926 \u092a\u0930 BCCI \u0905\u0932\u0930\u094d\u091f, \u0935\u093f\u0930\u093e\u091f \u0915\u094b \u0926\u0940 \u0938\u0916\u094d\u0924 \u0928\u0938\u0940\u0939\u0924",
-      "normalized_headline": "\u0915\u0939\u0932 \u0917\u092d\u0930 \u0935\u0935\u0926 bcci \u0905\u0932\u0930\u091f \u0935\u0930\u091f \u0938\u0916\u0924 \u0928\u0938\u0939\u0924",
-      "first_reported_at": "2026-12-13T11:32:58.493914+00:00",
-      "last_updated_at": "2026-12-13T11:32:58.493914+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://www.google.com/search?q=rohit+sharma+anniversary",
-        "https://www.google.com/search?q=bcci"
-      ],
-      "section": "trends"
-    },
-    "CLUST_0012_5b078777": {
-      "headline": "Police Complaint Filed Against Mamata Banerjee, Party Leaders Over Blockade",
-      "normalized_headline": "police complaint filed against mamata banerjee party leaders over blockade",
-      "first_reported_at": "2026-12-13T05:06:54+00:00",
-      "last_updated_at": "2026-12-13T05:06:54+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObENkRDcySkZxcmo3QmVkRC04bmN5T0EwRFp1MkNBLVBoSExJbmdDQ0ZCNWlrcjdua0VfbFl6TnZCQ1NSOHRUTHlkbWpTNkhGbDJCZU5NX0U1M3NJMDUtWWN0TzhOV21WSHUyMDVrYWVSUzFUSzhXSGdKY0xmeHZYS3ZqcXhKSmgxVGF0TXgtcXRpQnl6MDJLS05tNGpNUFhMSkxuRmlMR2Zud1hkdDFuc2didlM1NEFo0gHAAUFVX3lxTE12c3JrV2JrUU9uYm1KZjVRbkczUThhb1g0amVjekVfa1Rlb2x1S25JQjRSV215UWFLdHhob0ZjM0RubklPNUpTa2F3WXdmcF9ocEpaVnB6dkdINDhsNl8xMmdKeXM5aGVGXzlBTmx2elRNX3YwOEswcmNTQktvQUFBZHFLblhkeVFwdTlnMHFIbkpuVktwWUZiZ1ZzZ3NEM0ZOZkxDUWl6Y0FkTm1OZ1BqWVUzYXY4VVVZZkVRWWZMUA?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
-    "CLUST_0004_c4a6e5f8": {
-      "headline": "Letters to the editor: Kolkata Book Fair\u2019s India theme must make room for regional voices",
-      "normalized_headline": "letters the editor kolkata book fairs india theme must make room for regional voices",
-      "first_reported_at": "2026-12-13T04:49:37+00:00",
-      "last_updated_at": "2026-12-13T04:49:37+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNclZ0U1ZuSTZOdlI5bmVhN0FmVW1wWnBteEo0UTdTODNiZk5vNW84bTFWa2dxb1M4QXl2bGhWaWg5UnpRdlF4amVuWTRmcE5IRG5TaXNnMVlTR1RXdWNjWHg3SEFTWjhneEgyeWNtSlhFLTZFNGY1MEY4Q2poZHotT2V5TklYNC1qeS12VHYyZ3c5UjktZ1hYS1F5QThsVUgtU0c4Q3BScTBWSnBEMVVIcDVPRHltbDluRlJSMUxkVXIzUHBpNmRyUnE4alU2cURzaTlQeFBlV0trQzjSAeABQVVfeXFMTXRiMEVnQ2JIc3Zwb2FMT0l1VVllNFFoT3VpUHNiR1FtTktUVmtpM0d2Nm85MzlqSjJFMU1hajZ1U3BVbnRrNkRpcUx2ZW8tNEE2enVMaW9od0tFV1hpZWpiRjZjWTg4bVFjTkhmRTF2SzdTcVV5OWZoZW1FOVhuOU9nQ3FfSXphSk5JeUpVdnpkWVBWMllTQnZndnZTT1AxVW5GSUE2QkgzUXRybzM1YlJqTkZBdDVURUlRRW9RUmRobFZ3eW5kaTA1NkU1SUZpbHM5b0RnRHpVdmtqak11NnE?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
-    "CLUST_0006_0d2c2386": {
-      "headline": "CISF Conducts Counter-Terrorist Mock Exercise at Kolkata Airport to Strengthen Security Preparedness",
-      "normalized_headline": "cisf conducts counterterrorist mock exercise kolkata airport strengthen security preparedness",
-      "first_reported_at": "2026-12-13T04:49:14+00:00",
-      "last_updated_at": "2026-12-13T04:49:14+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLWhTeEloN2xfNGpnXzlSQXVXQ010TnFKZDByVEJhMF85VmNac29HbTRQaW01cjRHN0FnN05taFJ1WHVDXzhjZmduQnpnT0o1WEZydlAwRFRJTlg3VTZvdHdHVm05UTJKRjVMbWVjaUhfdm5FdlMzanRtOHVOcmVZWVM4U25aeVhKSjZxUmlfajlQVHFqZU1oT0szcU5zOTNqcFMxSGswR3A2WVUybzN4NGZHSVF0c041bUNZdlNaWlB6b25MRUZqbmJYNXRNMnVFWjF2ag?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
-    "CLUST_0079_0be36174": {
-      "headline": "Bengal Biennale takes over Santiniketan and Kolkata with a myriad mix of artists and collectives exploring Banalata",
-      "normalized_headline": "bengal biennale takes over santiniketan and kolkata with myriad mix artists and collectives exploring banalata",
-      "first_reported_at": "2026-12-13T04:32:50+00:00",
-      "last_updated_at": "2026-12-13T04:32:50+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ0xfeUlhT3ZFb1FEZGlsZTBKa2RPa3pFNnFEeU1lZFVaODE5MHNIc2dqLVRTWWpKU3g0cHhoY0lZYjFvdnh6Wm15d0FWUHN1eEY5RGpuSmt0cmxzRFY3SzVGdUNTZU9HNHF2QmVleXVsNFVzSTlpRTdtR0FyVWdXTVlreTJiVGRnZ3VQMkxnYWlCU0VFRm8zVFY0YlRlRFJhUE92Q212eXVjcHlKZzhCNHFtQmRSY3FkazRwV1lCWEMzdlViRVEtV0w5emlkdXg4dHpuZThiTDNLMTJnUG1OZHJ6cndWanU0NkMwWFUyLXM?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
-    "CLUST_0007_38d6c1d5": {
-      "headline": "Kolkata records over INR 81,400 crore in housing sales since 2021, prices up 37.3%: CRE Matrix",
-      "normalized_headline": "kolkata records over inr 81400 crore housing sales since 2021 prices 373 cre matrix",
-      "first_reported_at": "2026-12-13T02:01:26+00:00",
-      "last_updated_at": "2026-12-13T02:01:26+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVUM2bGk2UG0ycEpsSWF6QWZ6UFp5RWJTem9IY0lJcFlmTlBEbWdPSEYxbnRYQnY5VUhwM1lnYXRVbXFpRkJSc3dKb2YzTFJHYnVXMDAzbE5KZi1aaE93czNORWk4NFBiYURLajhsQVQyZFlSaUp1WlBPV0VxY0ZjZUR0eFl4a2szV0liMS1uVXZTbHowbkR5bU9tc1E1OGpraldHMTVKRk9kRHpZMklIaFRLVkJBdmFwZjQ2WnNkdXRpb3RfaWhtR0RVbklBTTRaVGZXQ0hmbG40eUli?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
-    "CLUST_0019_b5925b5a": {
-      "headline": "IISER Kolkata workshop focuses on taking grassroots innovations to the market",
-      "normalized_headline": "iiser kolkata workshop focuses taking grassroots innovations the market",
-      "first_reported_at": "2026-12-13T00:41:09+00:00",
-      "last_updated_at": "2026-12-13T00:41:09+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nam8tYU83dXhPX2h3Unl5aW80a1Jqc0RIV00xOEJwdEFmZDJ5S1ktcUZOMGc4cUJxTGdVN1VFLUJyZS1GNk5CU3JBYXBFMDZPeE9uZTMxU0poaGpTM2c?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
-    "CLUST_0026_f74023b1": {
-      "headline": "Attack on wedding procession from Rajasthan sparks communal violence in MP's Sheopur",
-      "normalized_headline": "attack wedding procession from rajasthan sparks communal violence mps sheopur",
-      "first_reported_at": "2026-12-13T10:14:14+00:00",
-      "last_updated_at": "2026-12-13T10:14:14+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMG5qSTk2aUNwd3JIZUh0eGJyZkY3cnVLYU5kLUdHU3B3WmtBVkxhNkd4djNzQVJGcHp3Y0hLSW85eUZ1Vkh3YjZJcXV5VlU1QjZPd3AwMUk4RkMxRXlHZTdwZWY5eTRTNFFXbnZDQmZCTjFEZ05NT3RiWWp1cVhNMldrTHl6RE00azhsUGtiMHRjVjlXSjh2T1dqTHM4YXBya0xsMWJJWmtINTQxejlvUnd2dFpCUzY1NWstRVg2a2ZZa1VMUm13b29fclg5T3RoQXBDMDZ5QVYwdk40TXlObUliM2jSAfIBQVVfeXFMTnpjMTZ6Q1ZSZmRodlNiUFpLZDVFQlliZV85TXoybURYY2R4VmQtWEoycUdzS2lnaTdoTTg4dW5QV1VXbGZtV2FVU2JQN1IzMmJ0YUVXMDIxZzl5b3VCOWd4V3d5NllZZ2pRLXZHbHFqQmtZRTlGZi1Fem00ZEdZVUk4MDEyMGM4aHI3X0Q0YUNrTGI5Wi1mMTktTmJiSGtybUhEMjJNaVV6bnJrTVV2QzFFcnkxS2I0N0IwT3RiaUFXclJxSnVtY2tueS1GdEt3WjBkV0NkRmNXNWJvUHB5dHhWeU5TVnRQWU5iX2dJQm9lemc?oc=5"
-      ],
-      "section": "indian_states"
-    },
-    "CLUST_0028_049b257d": {
-      "headline": "Congress-SP alliance remains strong, to contest all 403 seats in Uttar Pradesh together: Imran Pratapgarhi",
-      "normalized_headline": "congresssp alliance remains strong contest all 403 seats uttar pradesh together imran pratapgarhi",
-      "first_reported_at": "2026-12-13T11:15:19+00:00",
-      "last_updated_at": "2026-12-13T11:15:19+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMijwJBVV95cUxQb0pXRTdMWGhRMTVWWGtlYUNIa1paTHVrYlZCM0JsR1o5VEZtb0RnUlJYN3I5ZFJPTDcycFJVc2p3SnFlQnN5RFUzTU1rVHNSazZ4OHFiMzRCOUhWMGZhcGZ4Z2NaT0c0RVZBc3dJamZwZ09vcWJTbHVwenRzZjNXWnFvQXE0TWNxa2ExQi0zUi1HNzVZYlpSNHpHdmU0NTBZUEt0VzhINXBaenJsZ2huM2NJLWtmUjFHc3UxMHEzMVlZRDhmZHVhMmtRV1pRbmZyUklWZDBKa1R2V0IzTlh6N1lPdzJ2a2N6NC11ZHcwVTE0azJpSFdrcnFSNEpTbHRtd050VnV0RGFud1NOb0F30gGWAkFVX3lxTE5yeWpZYXY2ZGNCeWNUWkNISGE5aHVISnZPaDhpRzdGWV9aS0VRNEotVlNSdnA3UndDN0Vwb2pZR245dVc2TVY2R21PV2pzT0tTUTA1b3hEdW9fRzczazA1VHU1d3FNSlNoSEY0a0JSd3ZjMjIyTzdZTF9rZGxIcWFvYks3Zm85VzJFTkNNWnpUUDZzZmJkNldXTnZRdGtjQnRNVVlSWE9OLWpYR2g2R3BqbHB2cWZ6d0pwV3ZReHFYV0NhTmpaQ3VHNWRwQ0hqUVN4S2tPR2VkeWw1UXZLZTdvRGNOck5KU1gtQlpWbU9TNDBqMjhFQUVFVHlFRFEyMjlJaWdqR3hYUk9TSDdFZ1ItM1VNb2Rn?oc=5"
-      ],
-      "section": "indian_states"
-    },
-    "CLUST_0034_8471158e": {
-      "headline": "PM Modi four-nation tour LIVE: PM to meet Trump, attend G20 leaders\u2019 meeting in U.S.",
-      "normalized_headline": "modi fournation tour live meet trump attend g20 leaders meeting",
-      "first_reported_at": "2026-12-13T11:03:27+00:00",
-      "last_updated_at": "2026-12-13T11:03:27+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMihwJBVV95cUxNM1lOZ2VaN2dHLW9faEZrLTVTYzdWMUJuU0QtZHAwSmV2ZURFTmljNF9zNzlveWs5X0QzanZzQ0txdzFPQ3NWMGVqMGFwNHc5bk5aQmJsbjlXZjIwVkNZeWVLejRaWTFPLVc4dXN0ZzJQb0hfdjF2ejN2Y0RCMGdzVHZFaTdrRXFLLVEtYXpMeFpRQjRIdzN3eUhJQm1yTXhteVp6ejdZWDVLbGNMcVFpU05xb2I0emVRa2NUWTRpM3kwUkxKQXBIM0hwNHBycVFva1FDSEl4bEtDLTFSU1dkUnZCQUI0ZGhiUHY0QW1veHBqZFdrdGJYNXdERkJHWFBLRXJZeVA3MA?oc=5"
-      ],
-      "section": "national"
-    },
-    "CLUST_0041_81d4b81c": {
-      "headline": "Clashes in Udaipur, shops torched after auto driver stabbed in road rage dies",
-      "normalized_headline": "clashes udaipur shops torched after auto driver stabbed road rage dies",
-      "first_reported_at": "2026-12-13T10:59:03+00:00",
-      "last_updated_at": "2026-12-13T10:59:03+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSzRzWGhIeE9nX1dVdmhhRHozakFHeFFNQ1lZR2J4dlFDMUwwd1RPR1k2Z3paTXhGeVFYMDNrUWE2Ym1tTmhXZ04zTlpEYzN0TU5OMEd4TXhWNFpYQlI4anJvTUY3M0t1OGFaak5qUnhwZjczQVJiVGNyWXA2ZWJwQXlDOTR3QTYtZDlIcjZxVElIbWNjRmFRTDByeUJRVEc5LWhsNzJ0ZmJNdVNodmpBazVzYXVlYWtmVVNjcEVZekg0T3VGR2RUbENsTnJLb1lGb1FDRW5qYUNxYmVoNkhn0gHkAUFVX3lxTE5UMndCRlhBWE1kQnFNT3pHZ0ZrT0gtMVhEZElPY2dLaW5uRUJPbVlIMms4UGRrR2ZXV29seEZZUGVTVUxiYldxT21QME9ER1hHUlNFeG82WDhVVnVnZVVCbHh3NEdKNUhnT1RNLVZrUEFrOFQ1dXQwZXpsSUlHQmdmOFhRbGcxQklqclM3OFdJVlZXdDJOanppUjVXbHFJRWVwemotTDRYVVFaeXpCRkNQUFFKOTR2VXk1UXFQTFpRbmc2NXA2Si1VeGlTZ3RXT3hVd2FvN0lMQ3lUOFRWYjluZ1BEeA?oc=5"
-      ],
-      "section": "national"
-    },
-    "CLUST_0029_70934fa8": {
-      "headline": "ITAT Delhi deletes \u20b94.17 lakh Section 270A penalty after taxpayer cites e-filing error behind omitted interest income",
-      "normalized_headline": "itat delhi deletes 417 lakh section 270a penalty after taxpayer cites efiling error behind omitted interest income",
-      "first_reported_at": "2026-12-13T09:31:20+00:00",
-      "last_updated_at": "2026-12-13T09:31:20+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMikgJBVV95cUxNa252ZUUxR0RuU1Y2NTJTVlpRamtKdEpMVzVsSnZGWDJ4d2VEMDRIN2VhbmZobVBZVlVodEp2SkZzLWQ5d1o2eGkwZUFTTEI4WGtOZ0VWM0xDRjZibEZ6YVRoaks0azF6SEFHUEdjV3h6OVY0TUdGaWlOdk9USVVTOXJYQWlRVjdZRXcxOVY4Z2FzQ1ZuN2pUTWVnWkIzUkhVTEVmTWtpelVOc3FOaFJVTlJHdkFPTllOMkxhVGNLZGNkYV9TemFZZUxwN2wyRlp4bVlnLUhPd0ljdWtVTjRuODRJNExpckw0TUw3bkdMZ2xndUFQelltaWFCVzJjMzN4WDFIa1QwOVN3UXM2SThteW9B0gGXAkFVX3lxTE5OUnpJbGpPS0JvRWhTeU1TWWdVR3gycmdiN3hpc2hqY0VCV0ZNZFNuMXdKd3E1Sko5cHNRTnJBc1Ewbm5NbVp3dzA4R1N1ckptOHlUTmV1WG0xVnYxNm5NcEhjLWdpZUprdDFKaFY4eHNEQkdFdTF5OFZYOTdMOERybkJwTGhKQ19XcVFQcVg4YU8yTEFIWHpFaU11MHYtd19BdTJWVV9jZjF2ZmNFajBJTk9NeWlIWFRyeHR5MjF5Y2tuTVVzdnpOc2k2b0lpZGxxd0xsby1fNTRsdDNzdzBZalNCZGVCSUI4QlpGTnlpdk9QQ2JaZU1ZMEMyYWdYaUVBVUVHb2dVclpSREtGRklEOXRyQkcwaw?oc=5"
-      ],
-      "section": "indian_states"
-    },
-    "CLUST_0039_faa69d2e": {
-      "headline": "BJP reconstitutes National Executive Committee; brings in Nadda, Raghav Chadha",
-      "normalized_headline": "bjp reconstitutes national executive committee brings nadda raghav chadha",
-      "first_reported_at": "2026-12-13T08:54:58+00:00",
-      "last_updated_at": "2026-12-13T08:54:58+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX3JzWDY4aTJfdFBtVWE5VS0xX2MxRlNNYTN3dG5SWWdMUzZsN0VRV3I0b0wtMk4wSV9tUmtsdDE5NEJybWdXMTdhQmFaZE1YejBXTmV5NkYybUNNMUpzbjNDZXdzOGNzZTdzaEI4YXRFc2x1WHpxSlc1V0JyVEVIUVZqaUlMVHdHNGJFclZOWFZ4eFpxbF9RcVVFY1FoZF9HZmRnTHA5MlLSAa8BQVVfeXFMT052VGZSLUVyNHhUVktxNFB0dE5RWkNna0NmNms4anJ1TmhKanQ2YTBUZGVUd0lFQW9FZFM3NFFSUlhXZnRQT093dWhrMFB2cXdjTThoNG1wWlB4blJJR1cwcEtNMkVOdkp1YjdDODIyUlBkNFV2WlRlbDdqU3h2V1E2VEl2YVNJWnZrM3RwSXdxQ09QOFFUTjlLM1l0T295bS1kSTAxemhxZVM4TUVEcw?oc=5"
-      ],
-      "section": "national"
-    },
-    "CLUST_0046_9f638faf": {
-      "headline": "Budget 2027: CII flags over Rs 60,000 crore that could be freed up by reviewing schemes that underspend",
-      "normalized_headline": "budget 2027 cii flags over 60000 crore that could freed reviewing schemes that underspend",
-      "first_reported_at": "2026-12-13T08:51:33+00:00",
-      "last_updated_at": "2026-12-13T08:51:33+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOa3pERjNtQTgxdjdiR0tVV3dSOXBTNVdZc3ZXeGE4TDJCTnVQQzRiYWRMUFJqR2l6TVA0eTFsNXZEdFF4eVdRUjRld2RjUVg4QW9ocFBlOV8wR1I5X2U4STlodmFmTmg2MmtTdGdlU0YyNC1nOF9RTFN3VFNCdW0yZWlLUWRJR2loM0hqYm9PS1lxTDdwOUN4Q2pwN1RlbGNQazdWYWtETW81Ykl4YjlWN0lYeEdMTkNlOU5ONmV0amhBZ0FtY056b3plQmRJYUlodzdYZmpwaXdpR09Td05QZVh2NzEyVkVkY3pSY2VOamnSAfYBQVVfeXFMUC03UmJmWjFCV3VXWVp2VEVmNkV4dnZ1N1pXdVNMeGl3bHFBUjBXUWtsSUwyOXFSSHZqOEhkNEsyc3Y5TlJWNHZoZHFZbTFHQXFQYUVuekgwUFF4anJJb1pURE51SGxpSmhIS1EzbzJZLXhYbGtSdFZRUllYUTROQS13TTZsVG1CUWxXUGVuOTIzbm5oOUhmVXR4TWpNOFJsQXp5YTNacVRQOTdiM3h4OE1QSkdmWGM2MjhfbWkyMlBiNkdGM0NaMHBmTUtUMW9VazVFNlQyTTJlV3BKSzF1SlFUMlJ1cjYwWUU2ZDlweWlZTVo1MU1n?oc=5"
-      ],
-      "section": "national"
-    },
-    "CLUST_0030_1b3493e4": {
-      "headline": "Maruti Suzuki May Face Production Disruption In Haryana After Fire At Component Suppliers' Premises",
-      "normalized_headline": "maruti suzuki may face production disruption haryana after fire component suppliers premises",
-      "first_reported_at": "2026-12-13T08:24:46+00:00",
-      "last_updated_at": "2026-12-13T08:24:46+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbTVkSjFSRVlhdGV5VFJZME9VUmIxdlJZMV9zRDJhdVNibi1tQV9aYkVyYmxnXzg0c1lzNmJVNTBKei0zYVVVS2d1UUhidHQ1QWF2Q0JOaHk3TzdsQXdITU4zd3VINnk5ZVlCTVJMS3ktMm15UnhvUkhYVWJZQTVoWGhQalpsX2JWSWNXbUI4eC0yT3B4UGtOdXJvRndWRlcyM1pvQ3VhWkNSdkhkUXlnelhzbmVURmhNRkpLekIxNW9pS2xXQm9pNzY5b1R2Z1d3ZFR5OS1TUHgzNVnSAeMBQVVfeXFMUEtkYlVjc0pHdUQ4YTBHLWNUX0ZYQkNpNG9KOUVVUHZiWU91LWVORnRGUVM3UUQzWldIWXJUQXlBZlpydVdsOWNZaHUtam1MbXZpMlpRd0EwY0pEYTFLOW5PNHZkdG1lNlkyVDc5RFF6dWRXZWFWM3lVMy0wbHlVN2lzOTI1emlSdHlWRHU1VkVNTVI4SHZwcUd1M1V2MXdLZXM2d1UzZnZYNmZQMU1ORkNHODFyRm9UTmx4R3RIRG9VY3BRd0JLY19IcmpVWUhBTklQVm1ERE42Z3g3Zk03SjJKajg?oc=5"
-      ],
-      "section": "indian_states"
-    },
-    "CLUST_0027_07b12f49": {
-      "headline": "Hampton by Hilton to add 75-room business resort at Haryana industrial park",
-      "normalized_headline": "hampton hilton add 75room business resort haryana industrial park",
-      "first_reported_at": "2026-12-13T08:09:29+00:00",
-      "last_updated_at": "2026-12-13T08:09:29+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWjdZN2VfNDlobXFqNmpSMUxsY1N2V3EzRlAyLTBBX185djlRM1gzRVcwUXFIaGdpeWhTdjdFUF9Sai1KaTNtTDI5OC02T2JnRHBzc24zVE5ELUNFYjREYkxRWDN3S1N4MU5uM3VzdVZ1NTNkOFJiQnFiaXNFeHNNTGJZc3lKM3k3d00zaXZkMm5JWDQxZTlhdlNLalRSQWE1dWRlQUpHazRaTVZodV9FZ2Z1b3R1ZzRMeWlENmE5VTJyb0ZwNF92TWFYWWdkSjBweThBN1ZyYTlBelZnSnhv0gHkAUFVX3lxTFB1WjRXSXB0bGpXMkI0ZVY0eVRhcTA5QzNPc3RMRUNQS2M3ZU82UEN6SlRqVU14ekN0X09DMmlPWXp2UWFYQVpmZDE2Tl9uUnEzM2hQOUhnaldyeXRGMGxLSVYwXzRtMHByVmpRVzY4bll3VVhCcS16eHhjelRZOU54REExQTZRTXNsdk5BY0Zod3U0YUhRdU5nVWxSTjh6emEyVGxYc0RjUjB3UGhLYTQ2TkJjak96SUVYNm10Y2tCTDFCNmM1YlUwbzFMSm91Z2NPN2VpNW9LUGZyeEdCdWE3TnBHUQ?oc=5"
-      ],
-      "section": "indian_states"
-    },
-    "CLUST_0032_7297fe75": {
-      "headline": "3-km Drain, No Illegal Parking: Delhi's Plan To Free Road To Airport",
-      "normalized_headline": "3km drain illegal parking delhis plan free road airport",
-      "first_reported_at": "2026-12-13T08:08:05+00:00",
-      "last_updated_at": "2026-12-13T08:08:05+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQm85TEFhbEh2dE5jemwzTGpqLVB5SG9kc005NzNTSFJYUERTUDJMNkhqTDd3Y2hoYjl2M0gwdERuY01iWm1BOGhMemxGWWZ3Q1dMSDBTRDNvU0Z0ZEExOVpUOWtZSm5fSHI4a09nTHZzcjk5MG9yYnlaVTRPdG9xb2FTcTZ0SHpRQmRWTkRWeWJNaGZ2RGRjY2EyazBvc1FoZWV6cVpvX0hqQdIBsgFBVV95cUxNaDB0YUJ1bGRxcVV4ejlkM0MtcVE0b0hrZjdxUW42R0QyaTM5RThOaTdDZXk4cjRwbDRhVnhFRDlVc3k2MzY2dFlGTkJHMnJHZXAxZnczamJlWTdac3BiOV9xbWRDTHVMYjdwNkh0bW16RmhvV3l6M1EzMUtVVi1Vc0VmZ0dvX3dxTW1rWlBoZUs0cHBPU3Y1bGUybjY4TWhHMTk3RHctQnFVTk1jV05tWHN3?oc=5"
-      ],
-      "section": "indian_states"
-    },
-    "CLUST_0020_f90550dc": {
-      "headline": "Maachis, Udta Punjab and Satluj: Why Three Films Before Punjab Polls Share a Political Connection",
-      "normalized_headline": "maachis udta punjab and satluj why three films before punjab polls share political connection",
-      "first_reported_at": "2026-12-13T07:49:40+00:00",
-      "last_updated_at": "2026-12-13T07:49:40+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pbENIdVl4cW9uT1lhMTJGRE1mTzV0M0VsZ2gySExjalR0eG1pdWV2MXIxYXlIQnk0cEdv?oc=5"
-      ],
-      "section": "indian_states"
-    },
-    "CLUST_0047_709b4119": {
-      "headline": "Samsung Galaxy S27 Ultra: Privacy Display may get a substantial upgrade after all",
-      "normalized_headline": "samsung galaxy s27 ultra privacy display may get substantial upgrade after all",
-      "first_reported_at": "2026-12-13T07:45:00+00:00",
-      "last_updated_at": "2026-12-13T07:45:00+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSHQwM2YxazBmcldGMkFQZ3A3bU1FYlVVTTNuaDRYZnFFV3B1dHlfR2psN3BLdHhaT3ZvbUFQbmttcjBNV1lwMXgyT2I5dmdDU3B6Y1BtZlMtY085Qkp2Uk43WlNBbkFmZmhwNlhvUE5UaW96T3hGYW96c09VejdzbDA0LUgwWDlpS203T3Ixa3c0UFQ1UUVkNFlkY3JERHNMaFRlSlFNN2FNWTE0ZEgzRFpIZlFsdy1vUFBfenJoUHp2Q1U?oc=5"
-      ],
-      "section": "national"
-    },
-    "CLUST_0031_7b0be6b7": {
-      "headline": "NATIONAL RAMP CONCLAVE TO BE HELD IN NEW DELHI TOMORROW",
-      "normalized_headline": "national ramp conclave held new delhi tomorrow",
-      "first_reported_at": "2026-12-13T07:30:00+00:00",
-      "last_updated_at": "2026-12-13T07:30:00+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2NFBuN29CQWNCRVpUd3ZoTG9ua052bk04RUF6dlc4YmtyT3BHV2U5QU81QjJYWFhFbVU4YnQyYnpQb2dNcUV2ZWJXRUNmeXpEVTdsN0RqUjFLdFBmNElXQmpNbWlLX0FsUEFwcHpmMVZDNnN0R202Z3pB?oc=5"
-      ],
-      "section": "indian_states"
-    },
-    "CLUST_0035_a23d2829": {
-      "headline": "Escaped Vandalur tiger recaptured after eight-day search",
-      "normalized_headline": "escaped tiger captured india after eightday search",
-      "first_reported_at": "2026-12-13T07:09:26+00:00",
-      "last_updated_at": "2026-12-13T01:01:21+00:00",
-      "last_cycle": "Morning",
-      "update_count": 2,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbW1wYnRCc0l4eWQwYmRIaTdxSWxxTG10T1NCaFZlWXFwWFJocDFOaU5EUFdWVDhvTWtaTjVmeHlmSG1pTWE5ZjY5WnNLbjVxOUVGX1BNYU42T0ZVMXY5ZkJtYkFnMVlzRHhXdS15UWtrVkVxLVBOZEhackZnaFQwVHRLT25YdFRpdnp4NEJMR2tLdUR6ZDUzZUs5bGZzalQ4M1AxSy1HdlN2dUtYWjNoYUFSU2VST1JBZ1RYTi12elNxNFA4V0djcXkwd3RPWlY4V29fRGtneTNvNUFxSEkxLdIB5wFBVV95cUxQVXhvYVNubDBicS1TSVZSbkpacG9JYVdaeXQ1STBhNG1SY0VpQ0FfU3lwcGJqZDlESW1BRXhMTXV0a1pPdi1aQU5HMEU5dHN6MjM1bWRjWDd0bE1fM2RZQlBUMmtoLXRWNGpjUGJlVjFTQlpwQTVwWS1LVEJUT1FHUjR1QU16czk0X1NwQ0h1M1dpamtxa1AyeVlqb3Z3MjUzVDFIZ1VXOGN0bVl3dk0zSTJDd29jRDRaM3plaEQ4ZTRiOEhZNTRsSjUwZllweEU2WHhmUFMyZ2hwQU1oVUxtVnA5dGNFRFE?oc=5",
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxON2ZfclpqZ0FVem5EbGFNSmg0cVYyWXgzMDRfUzhTWFJUTV9FYXFPdEY0WmRNcXNoZGN2X0xsdjNWTE9yRWh2Wm5sS1FURDNVUmlRZld4YUFESlJFQlFmSjg3SzJMd2NEbVY1b1pkNUc0d2NZcHFIWlluVVNBbElQYUFkTER3S200bFpKdWp6VENLWmhXSlVHZGFtNk3SAaIBQVVfeXFMTXlwZ1B2QXp1MWtpRm1xamhDbzFic3VqeVVXd3RIVnJaVTZXZkFJa19xVEx3MHpndWNCNTY2ajE0WUFoc0xjRHF3Vktha0ozMVFSQU56dGY1Q2pqcTVPbmlhVzRfUDF2dHhTUWttQ1lYbTdMbmQ4U2l3Wl9rMGt2b09PZ1o1QVhOVkk2UFVtR2V1YUNJVE5Kdi1RUUpKLWhGblVn?oc=5"
-      ],
-      "section": "national"
-    },
-    "CLUST_0049_a481e02f": {
-      "headline": "CERT-In issues critical Chrome warning, flags security flaws in Microsoft products",
-      "normalized_headline": "certin issues critical chrome warning flags security flaws microsoft products",
-      "first_reported_at": "2026-12-13T07:08:30+00:00",
-      "last_updated_at": "2026-12-13T07:08:30+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTURtOWJSWmZTTGt2c3BrZjNZcUNrdng4d08tVFJ4X1ZsYnh5czBxTngyVkpyTXpod0dlZUZBYVN0Q2xTdXpXWTZzVXhnQkJFcHQ4bkcyVEdwOUdocF9IV3NpZjNEd0ZybXJQMjhIOHJNdGpOOG5BUjlWRHZmZ3NCYkNvTExVTFJVZnNPZm5IT1FVZUNZQ25ZU0xkWXB3REJmTFNjU1JHMkxvbzFUUzZZX2dRUlNwMV9T0gHGAUFVX3lxTE1IMVlfWS1xc1dJOWhIT21mMHB4cDR1cFY0S3R4Y2hDWDdodlpIMGdkdkRfMU9tcXV3QlFNcktBbzZIS0xiR2hKQlFoZUpoTzYydXJCQVFONFNpbVgxLTA1QW1xS2xLTUJKenFrckktbXNtVE1qX1lpYWt4el9xWnUxVGZCUzBLM3JxOTRnMGlJaGV3MlI4eEcwWks0WjhvTWVlZ0V3RFpkdEVkd0JRdDlRQlFQNzJYTzNhakJuMHJ4UkFTeEFQZw?oc=5"
-      ],
-      "section": "national"
-    },
-    "CLUST_0021_05ef3477": {
-      "headline": "Nipah Confirmed Cases Reach 7 In Telangana, Haryana Scare Ruled Out: 7 Updates You Shouldn't Miss",
-      "normalized_headline": "nipah confirmed cases reach telangana haryana scare ruled out updates you shouldnt miss",
-      "first_reported_at": "2026-12-13T06:39:57+00:00",
-      "last_updated_at": "2026-12-13T06:39:57+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOHQyamt1bVpMT19uOGxNOWRoWkN2eHlKUWNlVDg4Umk5bVhJMG1TLUE5Q0dOempaalN5RTg5RUxvMkRISS0wMi1iY1pEaGQ5ZW91YVpTV18xX2NYcnN3UllRU1BXQWJDT2xCczFtSjJIdWFCVi1aQUF0U2huT3gxSDFJNERFVXRmLU94aUNVa1R3V3pEMHZlMnNuV1dFV1oyekFvVWNCX1FUQjkwMTBGMG9CN1ZiTUdsWm1uY1p0Q3FKenlKakdqbmJXaw?oc=5"
-      ],
-      "section": "indian_states"
-    },
-    "CLUST_0036_78df3031": {
-      "headline": "Over 1,000 Stranded In J&K's Zoji La Rescued Amid Heavy Snowfall",
-      "normalized_headline": "over 1000 stranded jks zoji rescued amid heavy snowfall",
-      "first_reported_at": "2026-12-13T06:29:48+00:00",
-      "last_updated_at": "2026-12-13T06:29:48+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeGx6MDdBVTRpU0w4eHlaZUI2c3lCV1NFT21JcmI5LXZoV0JmQmFJUm8xNHFmemxjeHRIcVhoa3ZsOF9OSGVyZWliOU51TTFONGFCbHJfeDVQb29jeVpFdFkwS09SeHhqV1JUVENLMy1zVVI2ZjFFZkZBRWFlT2tXdjQtMWxxdkFrcjk1M3ZtbGdrVmNlX2plZU0xLTdQNGR0aUQ5bVN6ZTJ0SHdhZ2Z2SE1rbmozUVhKRzFTeXhNVm3SAcgBQVVfeXFMUFc4dEprdTdYT3BiVHk3eWNpODRObmdiTUFSdFFFNDdZdTNjekZYN3JFUzdxS1dNUE1ZazRpZzdxVFZoWUY2bGtzdmJtRy1xY0s0cThRX2lTSkN3UFZwcmFuRTJEY2N6OVVDWGxkcTJncGMtXzFVSGhiWk1iZG1vUVh3bnMxYmg3ZDNDZk9vSEs3SEt2blh3azZtX2x2NlVmRzZGcTFRYVlhcXpDOHNJTzAybDdmdTNkZDM3S0Q4NEFiZXBvLTJYckc?oc=5"
-      ],
-      "section": "national"
-    },
-    "CLUST_0051_96990426": {
-      "headline": "Guru Randhawa's comeback concert after 3 years takes a nasty turn as he falls on stage during jetpack entry | Hindustan Times",
-      "normalized_headline": "guru randhawas comeback concert after years takes nasty turn falls stage during jetpack entry hindustan times",
-      "first_reported_at": "2026-12-13T06:13:40+00:00",
-      "last_updated_at": "2026-12-13T06:13:40+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSFlnQl9wSWw5LWl6UHlBblBIanh2Szh1TTBZdGNDTkxhVXJ2cWpkRVFsTUxCT1NrSXNCWEp1YldwWEh2MlJ2cFpQc21lVXNremYtVXkyZEJ1c2FEM0R3SUV6VzZvT3RsVHF6akd2YlpVYlc1UWQ1bFd4anRwRUZReElIVzJwYW03UDZ5b2tpWVQyV0xhQmUyTkJ1Z1hqUjZjMFVEaTR3UmZqQkpfOUtxLUdhbmduNkVVUXFiLXRudmJpbUN6SWNjbTM5RUpqVkN3UzJieDdPb1BwLVFGTWVhV2tSbEg2Q2ZyUUQ5Z2FJY0c2U2lGN292Sk04QnJBSEdiWlp2elF1LUHSAY4CQVVfeXFMT1I2cmNiZnJhUjNSeEFlUGxZbEZQWVU1S2ctU0xSRG1JZTlUckhiWVJ3RGNKSnAzTXQ0dmxsM1lVUnUySWZsX242RUN4cVQ4VHFuYlVJS3BBYzVoTUJrUWRQU2JTTS1SQ1F5MXlYdlF0aFlxazJja1RwZG5SMnFlcURXNGJEWkhOdEUtRzFjVmFIYTdyeXBxSnc0Q2xyZEpULTVjMXZEdWJrUWlwbmVDTlNfZ1FQQzFMRUlITVc4ZjQ0VjJ3em9qbzBrRFpqaHliY0dnTU9PVHJieWFQUlU0UnRYT01QQWpKQWtKdjJlYVVyWktmRHhna1hJYnF5bV9aUFZQRjVJSHJqbVNXSjJn?oc=5"
-      ],
-      "section": "national"
-    },
-    "CLUST_0038_f180b668": {
-      "headline": "Cross-border tunnel detected along International Border amid intensified search operation in J&K's Samba",
-      "normalized_headline": "crossborder tunnel detected along international border amid intensified search operation jks samba",
-      "first_reported_at": "2026-12-13T05:50:55+00:00",
-      "last_updated_at": "2026-12-13T05:50:55+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRzI2aVd5M3VKeDEzdWlxVk1Sc1g1RjRjOW5MaG9GTk5SUVZyZklyaEVXblBMenBzWHBYRmhtcU1lM0RxNFI2NjV0REhOb1RObS11WURad1FYbWZPNXBVM2pRMkhnMVc5aUVaeEx3U3NaQ3lLRGNhT0hwNUU5U25YM2lhNUZvY25YcldZYlpyMTZLUFhxME5EbmdFVTNGajJmY0Y3X2g4QXJEQ1Mxd3RDZGxIbDgyYXpQRVlKZXZZd2JrQ2s2QkJfa3prWFZKV1FINzRvYWRsTGNERS11Q24tMGwwQk1nc2xJeTRlOW5rNGVnYnfSAfoBQVVfeXFMUGEtdUJaU0ZCM21QbzNrcTQ2SDc1NXJha1cxektGYnhzLXZfX0hXVjZWQkRuSTFfTXVoOUI1emdGc2lpMzNhdG1SUEFBdUhHN296NmVkQlBLc0ZlQUY2NzZNU1huQ2xCX01Fa0ZNZVBNZUtHX2E5YVgtdWtCd2hVYVJ3eUI1V2tqRFFqdnlkOXRGaU9WNHZzVVNKbDlSUF8zSTRGbC1EZHV0TXVOQ1IydHRpN1dOTlJmRDJMb08tOTc3eVpOb0NmVmM1TnFYZ0Z2aFZhcVU2NE5mbGpraUVPN0FZRUF2UUhrZjlxYzk2Z1dISk16NVFFRklFZw?oc=5"
-      ],
-      "section": "national"
-    },
-    "CLUST_0048_a6b4a9ec": {
-      "headline": "GTA 6 hailed as Game of the Year, sets record with 8 wins",
-      "normalized_headline": "gta hailed game the year sets record with wins",
-      "first_reported_at": "2026-12-13T05:20:46+00:00",
-      "last_updated_at": "2026-12-13T05:20:46+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUHA1RmJNZS14UnROTy01N1l4WU5OVWhNcnR2bGhweTNUT19oUWpGeFZfNlVLd2dtM0FIX0lKdGtYbDJVYnhOS2lHR2VNdXFTWTRmMVJ6UjZUUGFwRHhNemdIZlV6bmJMMHc4NHdMRHFFVUhzbG94X3hyWkR2YnlXMlE5bjVVUUhuXzkwbjM5UnE2UDkxVG9vZENmZlVheV9CbmRj?oc=5"
-      ],
-      "section": "national"
-    },
-    "CLUST_0025_e5b0f4c3": {
-      "headline": "Guru Randhawa Falls While Landing During Jetpack Stunt At Delhi Concert",
-      "normalized_headline": "guru randhawa falls while landing during jetpack stunt delhi concert",
-      "first_reported_at": "2026-12-13T04:32:09+00:00",
-      "last_updated_at": "2026-12-13T04:32:09+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxOREdpRWlMampPWnNHcXlzM3EzQlE2V0wzazRiWlE2Qi01TEJweDBZTDRsMGxscDhMbDJEQ2MyZ2JlYVYwUFJ5RF9VdTZTYTc5LTd5MndhaHNDZU5KXzdCRVlxNDNxM25JQ0NZMkpSRkVxTWJ5cTFPVjhzZEdadC0zbndrbFVjNmhEd1BFVWtPblR1dWp1bUMxZHFjWjVpNHE3VXJjcDQ3VF90Q0pNQ2I5QUlEWU9Ic2lwekhDY9IBxAFBVV95cUxOQTV2QVNKMm9WOUFGY1VvdHZlc29wYVR6TWNOQUdYMTlYZ09KNmJ5R2M1YmUyMGxrdFNrN1BFelk0N2RLVjZ2UENnZ0dRSW1BakJXdGpMUkFiQnVMc1BRSmYyMllOY3l2WldyNl9Tb2hZYnpXRWdrbFpsd3lXTHJYNTA2ZHROWkZoTVVGMUhoQ1FEOTlXdml1NmZzdXZ1WTBxWktGSEthbzF1S3llQ3cxcmVIWXVxbWpXU01IVTdQd21FclhQ?oc=5"
-      ],
-      "section": "indian_states"
-    },
-    "CLUST_0044_fbb0cd79": {
-      "headline": "Can Sensex, Nifty close 2026 on a strong note? 4 big factors that can steer D-Street this week",
-      "normalized_headline": "can sensex nifty close 2026 strong note big factors that can steer dstreet this week",
-      "first_reported_at": "2026-12-13T04:21:36+00:00",
-      "last_updated_at": "2026-12-13T04:21:36+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQc3NReWw2WWFSQXpqSGlZVnAtZlZsbE1RSkpTRHpXS2ZEX015ZFZNRlhKS1hwWWM4R0ctMC10M0VtMGZFUjAtTk9VQ1FhNXBIV2NpZjJCTEpCck5vMXF6bXZ3QTFIelB6TkxrdnYzSFQtdVhJeGxkanA4SGhaWVRoYW5DT0hWSVRzTEJnR21sTmN6M3V3aG5GQllaaWtVWUJxaERFbkY4QjRnVUZ4ZTJmRjV4QWp5Y0VKZklMckd3OFg2blJ3dkxqSWxpZVdSc0R1eXlzaFFDYUMxZ3k0RkRLY1gwSTd5bDhwRDUtdlFvaks3RS1nNGcyaG5n0gH_AUFVX3lxTFBOdFdTZlptVFZ1MjUxQWJFNWNCZ3gxUmlzazVGbmZEcWd1dVBYSHVDVVBlM050OW5xd21jWmhMeUNOdGUyOWlBRFdXVFZpQ1MwZllIeERzcnFQclJNMW5oLWxmaVhpRTFNY3IwYVpETFExZXlUcHZuOHBCWDFIZGo4R2J2c0hYeVRabDF5bHVCVlFraHEwdjVWVDkxNWhoSmVLdnpLcUVIUlZ5b0NMaFJEblZxWlUzcjRWMGFQTmhmZlNCVlpqRG8zVXJhbWdMQWw3d1puX0oxLVZ3WVk3ZHFoNG9tWUg3amRSeG44MnZxLUNucUxpQ3lzVzFqZm9jaw?oc=5"
-      ],
-      "section": "national"
-    },
-    "CLUST_0033_ace7090b": {
-      "headline": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "normalized_headline": "canada and india will cut eliminate most bilateral tariffs carney says",
-      "first_reported_at": "2026-12-13T03:36:30+00:00",
-      "last_updated_at": "2026-12-13T03:36:30+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CdzJjSTZNSzcyQTlvWTgydzhOZ2k0c21KamhvSzFHSkoxcW5VTlEyYW1kbG1EZS1DY2IzQ0xlS1A0YXdwN1pSOVRwcVFvbnZzUlNGNzFVOEZ1OWs?oc=5"
-      ],
-      "section": "national"
-    },
-    "CLUST_0070_56597327": {
-      "headline": "\u0bb5\u0bbf\u0b9c\u0baf\u0bbf\u0ba9\u0bcd \u0ba8\u0bbe\u0bb0\u0bcd\u0bb5\u0bc7 \u0baa\u0baf\u0ba3\u0bae\u0bcd \u0baa\u0bb1\u0bcd\u0bb1\u0bbf \u0b85\u0ba4\u0bbf\u0bae\u0bc1\u0b95 \u0bb5\u0bbf\u0bae\u0bb0\u0bcd\u0b9a\u0ba9\u0bae\u0bcd - \u0b85\u0bae\u0bc8\u0b9a\u0bcd\u0b9a\u0bb0\u0bcd \u0baa\u0ba4\u0bbf\u0bb2\u0bcd",
-      "normalized_headline": "\u0bb5\u0b9c\u0baf\u0ba9 \u0ba8\u0bb0\u0bb5 \u0baa\u0baf\u0ba3\u0bae \u0baa\u0bb1\u0bb1 \u0b85\u0ba4\u0bae\u0b95 \u0bb5\u0bae\u0bb0\u0b9a\u0ba9\u0bae \u0b85\u0bae\u0b9a\u0b9a\u0bb0 \u0baa\u0ba4\u0bb2",
-      "first_reported_at": "2026-12-13T11:32:58.493914+00:00",
-      "last_updated_at": "2026-12-13T11:32:58.493914+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://www.google.com/search?q=\u0b9a\u0bc6\u0ba9\u0bcd\u0ba9\u0bc8"
-      ],
-      "section": "trends"
-    },
-    "CLUST_0071_89133568": {
-      "headline": "\u2018The wait itself looks new and deserving\u2019: Amitabh Bachchan dwells on the art of waiting",
-      "normalized_headline": "the wait itself looks new and deserving amitabh bachchan dwells the art waiting",
-      "first_reported_at": "2026-12-13T11:32:58.493914+00:00",
-      "last_updated_at": "2026-12-13T11:32:58.493914+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://www.google.com/search?q=amitabh+bachchan"
-      ],
-      "section": "trends"
-    },
-    "CLUST_0072_a2761b5c": {
-      "headline": "India A Women vs England A Women at Mumbai, 11 Dec 2026",
-      "normalized_headline": "india women england women mumbai dec 2026",
-      "first_reported_at": "2026-12-13T11:32:58.493914+00:00",
-      "last_updated_at": "2026-12-13T11:32:58.493914+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://www.google.com/search?q=anushka+sharma"
-      ],
-      "section": "trends"
-    },
-    "CLUST_0073_0b457279": {
-      "headline": "UAE vs ITA, 16th Match, ICC Cricket World Cup Qualifier Play-off 2026 - Commentary",
-      "normalized_headline": "uae ita 16th match icc cricket world cup qualifier playoff 2026 commentary",
-      "first_reported_at": "2026-12-13T11:32:58.493914+00:00",
-      "last_updated_at": "2026-12-13T11:32:58.493914+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://www.google.com/search?q=cricbuzz+live"
-      ],
-      "section": "trends"
-    },
-    "CLUST_0075_6f42a2b0": {
-      "headline": "Bonus issues and reverse stock split: 3 stocks with record dates this week",
-      "normalized_headline": "bonus issues and reverse stock split stocks with record dates this week",
-      "first_reported_at": "2026-12-13T11:32:58.493914+00:00",
-      "last_updated_at": "2026-12-13T11:32:58.493914+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://www.google.com/search?q=upcoming+bonus+issues+record+dates"
-      ],
-      "section": "trends"
-    },
-    "CLUST_0076_a2e1772e": {
-      "headline": "Mumbai City Seek Long-Awaited Breakthrough",
-      "normalized_headline": "mumbai city seek longawaited breakthrough",
-      "first_reported_at": "2026-12-13T11:32:58.493914+00:00",
-      "last_updated_at": "2026-12-13T11:32:58.493914+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://www.google.com/search?q=mumbai+city+vs+east+bengal"
-      ],
-      "section": "trends"
-    },
-    "CLUST_0077_7ac3e8eb": {
-      "headline": "'I will become your worst enemy' - Gennaro Gattuso warns Lazio stars over red cards for dissent and urges squad to 'enjoy' Roma derby as Serie A leaders eye Scudetto statement",
-      "normalized_headline": "will become your worst enemy gennaro gattuso warns lazio stars over red cards for dissent and urges squad enjoy roma derby serie leaders eye scudetto statement",
-      "first_reported_at": "2026-12-13T11:32:58.493914+00:00",
-      "last_updated_at": "2026-12-13T11:32:58.493914+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://www.google.com/search?q=lazio+vs+roma"
-      ],
-      "section": "trends"
-    },
-    "CLUST_0063_3afed990": {
-      "headline": "UN Secretary-General Contender Nusseibeh Invokes India\u2019s Hansa Mehta, Pitches A \u2018UN For Global South\u2019 | Exc",
-      "normalized_headline": "secretarygeneral contender nusseibeh invokes indias hansa mehta pitches for global south exc",
-      "first_reported_at": "2026-12-13T08:07:15+00:00",
-      "last_updated_at": "2026-12-13T08:07:15+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQa0ExX3JaRjI2YnVIMC1fQTBvcFNwd01KdzgzeUJVUmJ5X1lobmN3M0I2a3hmTzFIMldKalhLSG5aM3h4LVlfVi00RVBHc0Z6Tnk4V3Zmb3hvQkpJbDRTd1liVDRlT3BBV0FTOFJiaDFSRUhqSjZVRFZQYktvUGp6Q29CQUt5RzFtZG5ZaWxBREQ0ZlRrdnNrUkJlR0dvWmtXTS04RGI5dkNQSDRmZm8wTmhua1gzM3RGMjUtZlVsTDFiZV9RSURLTmx4b1NMQUJaWGRtYnlRYWxrVi16Um1CM3VsdW1xbjdzcEY0c1dNWdIB9AFBVV95cUxQcmRBdnBCbU9Yc1JwZHh2dU1IUDhWbjl5SVhFajhoYk0xM2laemtWNXlYT3pkU0hPb19UQjBEOGNnRjJMOHNmaGliRnAzVXlJSEg0amhCTnUyMVU4T25UbEtMRk5LUFRiMmZOZmdLOHlYMFZUNWNzcmZyTmx6ZzVFV0tLQnFfeDI3TVBnbUduVEpNZWQzMk5HaTY3NktuT2xwWWRDM1BGRzlEbXNpcnBrenlIaWdkTEVNZHpBVHJyVWJMYi0zeVp4SDJCX3F4V0xUUEJWNnhmcjNjdUtud2NCa1dQaUZkeDFPajAyNUJhdm9UeEZY?oc=5"
-      ],
-      "section": "global"
-    },
-    "CLUST_0058_5dcd721d": {
-      "headline": "Iran war deepens energy crisis as U.S. claims China oil exports cut off",
-      "normalized_headline": "iran war deepens energy crisis claims china oil exports cut off",
-      "first_reported_at": "2026-12-13T06:32:42+00:00",
-      "last_updated_at": "2026-12-13T06:32:42+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcUE3SmU1NHBJakRZRU9tbDVUOFlmOHNMSS1aZFQ1N1dIUWFRWWI1RjdSay1UUl9jOGc1U3lxcnNkWGozcVFlUG02YXhURXhJTGNKTWtyZy1mTjI3UktTZXBOYjRTWTBxdklPdjhQMldObUdRZlRiaWp6R1Rid1FLN2RMOEYxWWNvMDJuUElJdVB4cFZvWDlBZWZQRkhVcWs5Yjk2SmlGcHVlTzlNSDNPMXJObEhqRzIyTWZzd1Bn?oc=5"
-      ],
-      "section": "global"
-    },
-    "CLUST_0060_5195443f": {
-      "headline": "Putin\u2019s bodyguard keeps intense watch as man adjusts Russian President's mic | Watch",
-      "normalized_headline": "putins bodyguard keeps intense watch man adjusts russian presidents mic watch",
-      "first_reported_at": "2026-12-13T05:35:19+00:00",
-      "last_updated_at": "2026-12-13T05:35:19+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeThEblc4OER5WHoxM0tWcHQ4S3hzSVlaSTJBODFtQl9jVUZwRnhJNnd6R2RmQjBSb0cyaUJkQUhhX2czMkdGQ0psOXFqLWRXYWtONlNJWFBkaFJDZEJPZkVjMXdjdks0QkVCWC1Jd2Y2NVVkQmpLcnVlNXlSemtDOFRIRjQ0S3dmY01xX2VsOGNISTRnWWY0X2QzVUFiWHRIY25Da1VhYzBGVnJ2Y2VBREY5U1hUQjZUNlJjTXdWc0RENUl4aDVjOFd0UWpwWFEzeGUzNjZB0gHbAUFVX3lxTE9aTk1LWnMtamZQUm1Tbk8wTTNTbVZ6eGhkei1PaW1KaklSdGRubkxNUldrY2pLMTh1WFhDQWlsZm1xczRiZE5FcUdNNDlVTktUeGEwWFVKVFp0UGdYRDZVNHUyVzAyV0Y5ZG9NRWY2TFVCcUQ1aDVVTlhVVXZtUXNxWDgxd3BhcnhQYW1JNUNzXzAwb29BNzVyZ01xQnloLU5ObWRlUjB2RUxLcjV1eFpYMkRETjZwbkhyaVhYRUdBTk45Q0hRNWdueXhtQWhGbFNST3ZDUnp6ZzZjcw?oc=5"
-      ],
-      "section": "global"
-    },
-    "CLUST_0052_9c3668e0": {
-      "headline": "Video: Israel's Ben Gvir Sprayed With Water Cannon During Tel Aviv Protest",
-      "normalized_headline": "video israels ben gvir sprayed with water cannon during tel aviv protest",
-      "first_reported_at": "2026-12-13T05:23:43+00:00",
-      "last_updated_at": "2026-12-13T05:23:43+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM1dXU1RmYVo0cjFsZnlub0ZKOWkxdTlWa1puRk93aDVjUHJFRUJTcGwzN0dlbXc2VkFPelV2aW5sUlFRbmtZdExNel9lT3h2N0VCNFpHVzZNN0tWVFZSeGwtTUFLNVVxck1GdS1Pcnp3NkdEVDJoYWo0amRQRmFZN0RlbW53SWttWDFXUXlpZV9YS3NDSkJERVpwbXozWlRhc0RTWlJpcS1CYW54SVd6a2NpNU5sMmFMWGN5UDNnNlJ3MXV3WmtReUZaNXAyWTJIamNDcmNfWjZ6bU9saDdR0gHnAUFVX3lxTFBMbW1rWEVBdnVlX2RnTGVVVVdKNWpuRTF3cnBwRldhS1lGRXFyYnFHN0swbXYtVnlKWXhlY04zZllqRlEyTndld1VLZ0hrU0NvRmR3a0NxUDJUc2VQUXdQSktRbDRXMkk1X2ZYeFVrYUtGQUUzVmFXdUFvQmQzTWpESVA4WUhPU1REc2lLV1lLX2cwRndUN0wyakZvSDBFZjAydFlsUGxkc3R5Tkhic29iNDdvZF95MzNsaG9aaGFiUDczRWRydFJyQVR0Y3RQeE10VmhpUnFYRHI0WXlySG5sZFptQUdEUQ?oc=5"
-      ],
-      "section": "global"
-    },
-    "CLUST_0059_1793bab3": {
-      "headline": "China ranks first among the world's 20 most disliked countries, followed by the US and Russia; Pakistan a",
-      "normalized_headline": "china ranks first among the worlds most disliked countries followed the and russia pakistan",
-      "first_reported_at": "2026-12-13T04:34:00+00:00",
-      "last_updated_at": "2026-12-13T04:34:00+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQa3hyOEpoNE5Canh2ektydzBmR1FmbHRSbFlSb1NheUVJVVRfV09uQW1OMWRZVU55bEdjX1NIRHhZNS01MmNXc29WeXRPOWVsckM2eXRuMnYzVndwNFpWSHNwbjRxTE5HbGdzd3dUVG1GMnQ0UG9tR2hZdGRsemxhZmFCdktxTW1KRlNuWENTSFR3eUxITG9XaXFhd19ic1QxZVp1dXVCSEtGeEUwTm43bnE5VHlGUnp0a1Y4VnhLSUFIanhGWWd4ZHdyZWc3ZnktZGxmOVM2VGRELVE4cWxCX1A4YS1WcWl4TzhNOUNqODdkbkk3czluanJkVTFWYzVPMHZocDRkc1pXYnExdGU5Y2R4aXdDWm1zdElDckdxS0MySF8wOS1uNGVxVWlEUmlhVlhFQmxfM1p1S2JCMXJsSzNDeGs0ZHgyc01xT2poY1h6NDNERU1tX1ZUbFlIQS1wQTlwcXJDTnVORkRNa3dET3RRNVZBRWtueGNrSnFR0gGDA0FVX3lxTE45TVk4RmRHaG5EYnJQUDdObDlkdWNwNkh1NERVWWhHQnVYY0s1dmgzNXFxVkFiWm9XRzFpeGtDRFhucUtyRHlJVXVqRjREU3JaX1VnZ0ZmYUZ3UndqaXNrR2s0cElvZUktai1zX2NqSGpSY3duWVdFQU1UR3dYcWJVaU9OaVNLbmtJMS1aOUkwaWE5NXRiMjJDWnY1dnRBNXJlWnQzTTV4d3ZsWFhvWFpZNHJMQUVjWXlrclVzXzMzNjFvbXZhZjFqRExMM085WHB4THd4bkxoU2hzelR5UkxlQjNqYTVldE5kQkQ3YnAwVjZNUTRVekJhVW9CVHVRRVFuNTdlY055RzVsVDM5SC1kY1JmT2Y0VUhYaVV5TVVJWHdVN2t0UHV5NlV6bkxfOHk1YzJ3S2JPQTJGeHdNZzFwZHdTQWZobF9xcEIzVVFwUGNST0Vza1JYOWpjWnAydWpJZDZIa0s3TzBfRFdKNUp5NkpTc3UyS08yMEhEY0dsME5wcw?oc=5"
-      ],
-      "section": "global"
-    },
-    "CLUST_0067_2d0fef37": {
-      "headline": "Haiti evacuates thousands from city near capital as forces battle gangs",
-      "normalized_headline": "haiti evacuates thousands from city near capital forces battle gangs",
-      "first_reported_at": "2026-12-13T04:25:51+00:00",
-      "last_updated_at": "2026-12-13T04:25:51+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYVhuOWplOWtKTm5fRXZGeFZ6aUFGSTlaZHVJRF9tdjdGTlExZURtbkJ5YlZocDJDaWVBX09sUm14LXdJSFlNSk03djZ4ZUZRc3dQY3hLM3lfWkZLVXdRa0JzdE1lOGYxUXJPb0N3M3BuaTVRbUxkMzhTQ2tFMUc5MVhvNm1mOGlKM3FHaDRsdWJuNjJZcFVBeDA2cVBlamlSREM5V1cwSXNrU0NfbkplQVk1NNIBuAFBVV95cUxQdl9oRWhSOXhvZUw2YU5yYUVLczFLa0tneExGalI1dEMtazZOc3oxcHQ0a0NiRFd6cDZ0dG5HREhtb0F2YVFKREJ0NDZuQlE5SkttX3hFYlh4dS1ERDJvUjlfcExJNXB5RE4zTS04RnRlblNlSGxVV3prUTQyNXNST0xFUlU3N2l5eDhhLU1zSlZfOVBiU2dLRVRleWFMU2hGTTRmdnd6YjJOdlNESWJfOWNMYkhRNnFw?oc=5"
-      ],
-      "section": "global"
-    },
-    "CLUST_0068_38ae44ce": {
-      "headline": "US Congressman holds baby daughter during farewell speech on House floor; says being his three daughters'",
-      "normalized_headline": "congressman holds baby daughter during farewell speech house floor says being his three daughters",
-      "first_reported_at": "2026-12-13T02:31:00+00:00",
-      "last_updated_at": "2026-12-13T02:31:00+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMihgNBVV95cUxNeVBjMmEtTzQwYzhDdnB4cHc4M0owQWJjaXJzZFcxTS14eWxNUWF6dzZiMlpiSWdTclU5aWdEY1M3eXgzRkxYaTJqTEt5LXVPckJGQ1A4YUVuVHVfdEZpQVh4NHdtM0hWS1piM2phMGd4TnRRMm5reVRYWDB2TTRFR3hkenliOUNwdTRNVTgtTlh1bzNqbU03N2hhQUVvZ3NiWjJ2Vy1nYVU0bmwxLXpxaG9kX3hTekFqMlVXbTlVOGpVT3E3U0tTR190bWUzTUxXQl9mbnNQaGtPeFhkazVHcU9YSEJiSERrcVlOWWY5NGhmWnRqZTR6Zm11endENGVaWGZXZUk1b0xXWldFQjVoZGVuRk5lR0dsd0ZDYnBkQVdPTFpSLVl1a3B0cXFERm1pNEl1QUF4TExudVNHSTA4QkRSczRsekgwSFg5TGo3TXVNRl96MlNNd1ZrNEs5V3VJaVplblQ5TWlCaWFvOVpDT3RiWXF2M0lZUFhfNlBVdm0xemkzY2fSAYsDQVVfeXFMTWJqaG0zaTVvOHNZOXE3TTh3TjVYOGROb0tqeWJic2JlVjFJSTBWOG1ZUFExYnYtZzBjUERqd1RKNTJzSzhkM0tZRmR0T0tqQ1E0ZHVRRG5MSkpnQ085WFhYMnRSS250T09SOUdGbVpJU1R3YlRoY3gyZ1VfQXFHYzJMbXdua0VxSl9mUzBpbUlFQ1lNRWs3c0tnWEZ0VnpHWUFqMkdMclNpcW9BTFRfQktqOS1JZUdBd25fU0pSSU1TbFBYRkc3cUFNZHVnZXVtS2M0aktXNVRiaDhyLXdXRUduSlY1d0NnTlNqVjlvTDkzLTh2LWUyU3d3cFNXZzBBci1Wc1RSc0xaREZMNS1oZENtaGJLVmpnQU11WGtjdG96YnpOdzFpSUl3LXp5ZC1GMGtDRHllTmFMbWlmcmdJeHBmWWpaMzQ1Z3JiX1JoRHV1bkxUQk1ISEVEcC1kYmNwWDJjcjdsUkNLNU9PYlBpOVpWdzVTS1YwSUdPRW9oY3h6ZHdGaTlIeThzU2M?oc=5"
-      ],
-      "section": "global"
-    },
-    "CLUST_0054_5f3ecaef": {
-      "headline": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
-      "normalized_headline": "thousands rally across honor slain chinese immigrant jacky liang",
-      "first_reported_at": "2026-12-13T02:16:28+00:00",
-      "last_updated_at": "2026-12-13T02:16:28+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTnpJeHFVeWlzbVZoTGZ1TERrTHQ4ZnlPZkhHVnJ1REYzT3o2ZW5ZTXFHUE5sVjJqemFvSlU0dE45ZU9odThkenNuSDFhVkJ3OWVXSE5Fa2QzR0RrMDI1NEg1UlpCR3pZVnFFajRDT1h4WVEzcE9CMmZwcm95amNSM0xxZWNrNGxUVXVJSUlXdHphVVdyU0ZCWHAxYlVVUFFtZzZRel8yaElSRUhvZS1rdWxkaEJWZ9IBuwFBVV95cUxOVWljMEhkSGFNcFBtWmhKcDVPV0dSYURJSVVlS1c3NkpMckhOd1NPa05uUkhRRXFibmptZjRvNVEyaXBkOW5UdFVsV2YxeEVmbjZ4TWFGVmE3SlNoY21wTVA1OGdmXzVubVNSeXJvOTFpcVN2bnQzRlpqaG5MLW5yUVBheHFDanFCX0JKWlRYRC12UGRnR2JBZXZJTi16TUNxNzRTN0lPeDF6ZGhTYklRcVB3dEszWWN0U0NF?oc=5"
-      ],
-      "section": "global"
-    },
-    "CLUST_0053_7c030279": {
-      "headline": "G20 summit: US downplays expectations for Trump-Xi dinner",
-      "normalized_headline": "g20 summit downplays expectations for trumpxi dinner",
-      "first_reported_at": "2026-12-13T02:02:57+00:00",
-      "last_updated_at": "2026-12-13T02:02:57+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV29ndGRITVgtNU5kR0o5c05lTXdiOFRGdTdzMGZNS1VDVWJlcnNlVldkM0lYVXpNX0M5Z05Tb08waGxLR3FJV3NURVF5eU5vTEloVGVhdUs3b2U0NzMyNkpBWkpub1l3V2ctOW1WY2RMSmw2cFRQVnJhU05LMXBickNLdmp0MnNYWWdGdFVHd1hvLVnSAZMBQVVfeXFMT25UTXptSjJ5dlE4Z0w5OXN5Q0VSRUR2NElPT2tHZnpVUWl5S0VhZVJtZXdRTm5OTW94Y2FDaEdLMXZMLXdPcHJMZ3JYTjhzaWFYZUdJVlpUanNEZGxpZjN3aHViMXFGZ3BHamx3Z3JWYUFFbVhIYUlnRjc1bTNkUXpSSjR2MHVKQk9PblA0bHpLeVdJ?oc=5"
-      ],
-      "section": "global"
     },
     "CLUST_0042_023966ad": {
       "headline": "35 workers feared trapped after coal mine blast in West Bengal\u2019s Asansol",
@@ -1353,10 +576,11 @@
       "headline": "kolkata knight riders",
       "normalized_headline": "kolkata knight riders",
       "first_reported_at": "2026-12-13T12:50:10+00:00",
-      "last_updated_at": "2026-12-13T12:50:10+00:00",
-      "last_cycle": "Morning",
-      "update_count": 1,
+      "last_updated_at": "2026-12-18T07:35:39+00:00",
+      "last_cycle": "Evening",
+      "update_count": 2,
       "urls": [
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iQ2hSWkdKbUcxOFo4WTE0QWdRZWRKSEpTTXBvVno4UTVCeS1KWE1zQUxMS2RNVVBnM0cyQWNsMnJFNFoyNHE4b3Z0MWxwQ0tUZ0JwZlVFMy0tdG1lVU9yMV9WMnJtdUxFMnNSU1pNSFlQeG5DNG8wLU8yTQ?oc=5",
         "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxVGhnZjFLZUlwN2dyRG51UlZZckpybUVjOXlPNmRWcFZIMWhULWdyVUdWbl9tRHBNYmcxRU9XbXNYckRkUFpLUWdvTURtRVBidDIxVzVtWVQ1RlVtMGpuQnBBRzNiTGxDZzJsY3dHYklGMkV5S1RTdEhB?oc=5"
       ],
       "section": "kolkata_bengal"
@@ -1370,30 +594,6 @@
       "update_count": 1,
       "urls": [
         "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTjgtNEw1UlQtNTkzR0tJb0JHZEQweFVDX0ZYNU41Zl85bF9VMkl3R29KSFR0dHlIUWl6bUg5QzRHVGptOXViODl5VjA3NEZsbm1zLUJlTmJvSDlCd2Y2ZGhTbTY3ZG9iYWZ2UW1mU0pZQjVjOTRVVTlVbk0xZlY1c3FpTDdIRzhKR2hhM0JLb29pZERqLTdBUGgyaEhlN3VDMkRNSHBFcVpPZXNTSTZrMi1KcTlPWEI3SlMtWXR1clk4N0Y4enlaWS1qRXVHNjZMWmg5SQ?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
-    "CLUST_0001_5fea2599": {
-      "headline": "Winter rain around Kolkata likely till Monday; night temp set to drop by 4-6\u2103 over next 3 days",
-      "normalized_headline": "winter rain around kolkata likely till monday night temp set drop over next days",
-      "first_reported_at": "2026-12-13T10:50:59+00:00",
-      "last_updated_at": "2026-12-13T10:50:59+00:00",
-      "last_cycle": "Morning",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQOXl4cnFZcEhiS3NqYVo2cW8zVGwwUkNkYmtZOEtkUWtwdmVQeEhseVpfQU1OYlR3LXZvN1BiMk9OQzZqWV84QUROTjY3dWliMGhVc0oxZm9uQ0h6eUF0dE9YWW9QWmxhNmxSWEVtb0Vqdkd2bmtLM2R0Z2pwLTBJY0RqRlgtN2RiR2k3NTZMRVB2LUhjQXVfYWIzREgxaVl0TVREQ3hjTExQeG5kRlZtZ0kyUTVZcnI3cUc4ODVveEQ0WkJWMXRuX2Jfc0ZvLU9Kb25rMnhWMFZIeFRTOTBUaGJPVmtLNXY2NkVLbXJJcmhlU2Nq0gH6AUFVX3lxTFA1RVU4ZF9tWl8tU25VVV9YSnFSSkR3bXVYMzhVZUFvdjMzUEtmUlVjRmpiWW1FbnIyMjlDTjJxMldYaGR1UEQ3bkZJcnBuRS1kZmZ4ekdoZzkxaTNKWDRZNGJvN1ZKQmJvZThjQ3dEekZocHhnXzYzcmZCNEtMUkM0WVA5aXM5SERrN2M3RDRCR3dqbC1pZzdvVGlqOGs4Zy13WFVTYWk4aExQS0JIcDJobDBMWnlMdHpoWUYxZW5rNHpNRlItX04zY3UtY0pMSlBMNmFHSWliSVhPYUpRX2lidXNhOUdpUlhGeGZDdlpKLTY3UTRrMFU4RXc?oc=5"
-      ],
-      "section": "kolkata_bengal"
-    },
-    "CLUST_0092_67dc95e6": {
-      "headline": "Stew-pendous: Six restaurants in Kolkata to enjoy a hearty plate of nihari",
-      "normalized_headline": "stewpendous six restaurants kolkata enjoy hearty plate nihari",
-      "first_reported_at": "2026-12-13T10:39:25+00:00",
-      "last_updated_at": "2026-12-13T10:39:25+00:00",
-      "last_cycle": "Morning",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcVlyZkhmWHRraTZfZ0g5LXBmVTJ1bmMzcXQ2ZTFmaEEyRF92THhQSGtaV1VseDdVbFBEbkozTkpQQkt6dnhVMklNdVRFN01aT0N6UFV3ZXFKUUtja0xfRFRDWV96UF9DWTQtWW51MDVNUWFmMEcwRmZPQjFkRWhwRUxVLWwyVmo0VE9yTlo4ZHBEZXdaOEJHTFNfX01HVDYxaEM2QUJyZVJYRW1BRFUtNWlUSGRMSWtxWHJN0gHAAUFVX3lxTE5HWGh6d1BNUHJyQU96cHpJQzA1V0JXMEZKSGJQM042WkhFQzJiSjdRTWdEVzA4Mk11Y0ZDWEkxbExDa1lrXy1UYkRkb25EUm9KakxNcEtOdWRVMGFzVzlQQzV0WDc5LXdPc2s4Z1hZYTZmMm9ta3FtejZ6a1NUT1dCRmk1Rno5RmtCR2dRTG1DaTR1WGJuOTRsZl9HeGowTGx3REFIdmp3b2xjXy1IcmdFU2FyNk5Ea3JmeU93QkQyRw?oc=5"
       ],
       "section": "kolkata_bengal"
     },
@@ -1865,18 +1065,6 @@
       ],
       "section": "global"
     },
-    "CLUST_0049_3a4d3a72": {
-      "headline": "Nitin Nabin reconstitutes BJP National Executive Committee; brings in Nadda, retains Modi, Shah & Advani",
-      "normalized_headline": "nitin nabin reconstitutes bjp national executive committee brings nadda retains modi shah advani",
-      "first_reported_at": "2026-12-13T09:16:22+00:00",
-      "last_updated_at": "2026-12-13T09:16:22+00:00",
-      "last_cycle": "Morning",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUVczSHZaOHNlUVN0YTlRZEl1NzRXVnVYcFQxWm1kRi1wTFJtYkhwVExOc3RrYnljeVhUZ1AzSmFtYUx4QTJOSGU1WWsxRE96NzlhYzBsVW9aRzQ5aXAyczR6dDd1czUtWk0tMjl6dHptcXJqdGlOc1QwcmFwOW1WUnREZWw5YnFWRWJERGFmcmxVWFAzSHpqSDZ6Y2xPcW81b0IyNmJ6QmdsaDhod2hWdVFrTXlxdWFxb0FXZjBlQzlKNFAwSDhUejlZaTdqRjVnZEhqNFd2cU85bFJNeWJSVjJ5Z0vSAfIBQVVfeXFMTVhpUE1QTndCdWFWYklMc19tMHd6blBvVmk4d0gyUDNzdWEzdTlpcGpoT2JLcDBHOFhfc25aeVRXOC16alNaTmRQY0RqM0JJYWVKYm1vLV9GYjVVWU9ZbVExWlFXYmxoV2lVREQwN21ONmZ4Ym15cmszYmFNTnM4Q2xFTk1FRUI2NVNad04zSFgteDZpcVdTSnJaZWpWX25PWGpCQ3RDM0JPVG1TWFQ2Y25hWUpNMFF1ZTFVX1FJaFNwUjBFVDNoYWRVR0pGeWFncTdBNS1pczFnbExLVE5oc2lMMVRFSjh1Z0JwMklsbFh4NUE?oc=5"
-      ],
-      "section": "national"
-    },
     "CLUST_0062_4b8c637d": {
       "headline": "As Trump Hosts G20 At His Resort, Leaders Prepare to 'Nod, Smile And Leave'",
       "normalized_headline": "trump hosts g20 his resort leaders prepare nod smile and leave",
@@ -1888,18 +1076,6 @@
         "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObDc1ME5Ubmk5eEswQVZFTHFTUzJQU3hBTHpoWloyYlFQNERieDAzNXRrRFdlaThCRTNPQmpadE1nU1hkZmREemJFTklzcTVyNWJ5aDlMUGZ0WHgwTk0zR2FwMWJwUUZYbEtRX19udFkzU19xSHZLMzYyemZPQ3ZtVTRtbDZuLVdhcjVnalpRakdNMXBUTE9EbXVPM1FRenN4YUxoVHY4bzF2YVd0XzlmS3Z4MmNIUXktWFZneDZHb3Q5VFJCcWlBMW94WFhsMUZ4SmdNaUFGU1lUMVFzSXJkR2RaNUw?oc=5"
       ],
       "section": "global"
-    },
-    "CLUST_0054_f84b22c3": {
-      "headline": "TVK leader Mansoor Ali Khan eats meat at sacred Thiruparankundram hill in Madurai, flouts Supreme Court order restricting consumption of non-veg",
-      "normalized_headline": "tvk leader mansoor ali khan eats meat sacred thiruparankundram hill madurai flouts supreme court order restricting consumption nonveg",
-      "first_reported_at": "2026-12-13T08:42:53+00:00",
-      "last_updated_at": "2026-12-13T08:42:53+00:00",
-      "last_cycle": "Morning",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMijgJBVV95cUxPYXJLaWNpRTVEM1owQmc5RDk3X1ZJS2FheDNFWm9tUEtFVU9QSTRZUWdReU44dmNwS0ZqamlBaXJKdVlsU0lndjBZcG9zWmFUQ1lrR3lLQV9yOE5UclhSLUhQUHlyNGNRbmt2enBPRDJrVEwtVXZqWHJHcGtHbVozZXFwcnNXel9EeU5QUGt2ZExvSzZiV09Fb0FvdzZsanN5N0JrNGtDeXVNU05tdHloeUxGd1BMVnNBUEdUSUpnUmIwMm1GWnNaQnFNZ2xyQWlnTlZyZ3owTFV2RnMyQ2t2WG8xQWlsam1zS1pQbnlrd29Cc3JEaGZfTEJBdzE2eG45SWpqbXFNZ3N5aTRrS2c?oc=5"
-      ],
-      "section": "national"
     },
     "CLUST_0073_96e10046": {
       "headline": "A New Jersey woman rented a $1,650-a-month apartment but stopped paying rent when her landlord removed ki",
@@ -1924,18 +1100,6 @@
         "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVlRVU1pBYkV2QjVYazVGTVIwVGprSUxYdFlvN2dqNnNEVmpRRkRacUdVRHcyVVFOY214SVdyMVRXNFFHa2kyRVl1X2w2TVFNbGp4c2hNdjUyUVhwbGhJRUNvR3lBdXlOYWpOampXdmJvSktvV1FOYk4yYkJpM19sRjJhQkVmVGxvRlo5U2l2dmFOOG5GdE9sVlhvQURKRXRlcnBMUnk0SllVM1ZTSTQ40gG0AUFVX3lxTE9LOFdaaU5BdGFwZDZyRGVfVXRIWkpNMEZDQ3RNOUd4STZRZTVIQWNjMkNjcFlOQ3Q5TGZjWU5jQnRGUFM1TXNqaENWa3gzX1M5Y1NLZ2pRU2F1TmVLcTZsM1g4YVdZVjB4MzZrT3FMd01fLWdWTHJ4MU1jZFVib29XaXlRMUIxRThiTHNTTU1tejdIY3RnVEJoQnR1Qkl5LVdrZjBBVW1VX2huUmFOQ0k4QkdDVA?oc=5"
       ],
       "section": "global"
-    },
-    "CLUST_0040_65551209": {
-      "headline": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
-      "normalized_headline": "canada clinches india trade deal with farm tariff concessions investment pledges",
-      "first_reported_at": "2026-12-13T07:50:02+00:00",
-      "last_updated_at": "2026-12-13T07:50:02+00:00",
-      "last_cycle": "Morning",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbVNmLUJjUUJFcHdEVEVDQ3JFRWtFNEZRUHpXUTRRWnZNRXhNMmxsRExFMXhsZkVGeVk4STA3d2JNaFpYbmxydHI5MDBXMm9IOHJxVWF6LWNRUktuU21fY1RSMWJ4cVJVc1loeFdrUTVWVzEtNWlNY3VxaFY3cmxzUTVZbG8wMERUUmVmS3RPa2lHd2NwMzB6amllclUwSkXSAaQBQVVfeXFMTUkzcUdIMnk3bTFxTHQyM0MzMVFMU1hUU0ZBQ1VlNW1ncV9FdVVIcjhBYW11c25UZHZOQzFTaTQ0RXFFTFZoSFNBdVJUaXFTa1dGZXZqRUIwNkQwV3pnU3ZkODEtWGJGdWRrejdoSTFYWnk3aVN1N1JzUXFJeHlIdGctQ1RVcnZMeU04Tl9qMG5kX0h6RUNTM3Y1eUVfdlg4VUw5dEU?oc=5"
-      ],
-      "section": "national"
     },
     "CLUST_0076_d3f0716d": {
       "headline": "6 Killed, 1 Injured After Military Helicopter Crashes In Indonesia",
@@ -1973,18 +1137,6 @@
       ],
       "section": "global"
     },
-    "CLUST_0044_60af6218": {
-      "headline": "Davos 2027: Five Indian CMs, over 100 CEOs expected as WEF asks \u2018Can India have it all?\u2019",
-      "normalized_headline": "davos 2027 five indian cms over 100 ceos expected wef asks can india have all",
-      "first_reported_at": "2026-12-13T06:18:23+00:00",
-      "last_updated_at": "2026-12-13T06:18:23+00:00",
-      "last_cycle": "Morning",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYTAyenBvUUJLLVNEZmdHLUpmVkl0LTVqQXNKdGpHVURqQldyY3BITm94QTRua0ZTNWdScUJsZkZwbE1GODBVTG1qU3NFV0w3WkpMY0xWZmJxM0NIZmc1Nm1FWWlfYmZFVUpKMnprc01NOXRqbTJ6cHNHaGppcnp4RW11alRoSFZTeFlTU3o1VHVrWFZGVG1zeDB5OHBnUXlrdFlKRlZ3bzRjQ1FxR1RkZHIyX2dvS21SaDZRQzJ5UC1fWnpvVjQ0TGZaOVBWcy1mVXhub2V5SdIB3AFBVV95cUxONkdldFF6QW1hSUE4VTZJV1B3Tnp6V2Z1eG1fRjExTDV6TTVqR1c2Z2JvOWJ5dFpHZ1pDUXdFQmZiVkl0WXIxUW5QU3JrUW8ydDFxMTRKckRQNU44NmgwV2JtdUhjWU5mX1VaREJpa1E5S3JmU21mZ0VTeXhMVWYyM1paS2V3emVIWVI1RUFfUUdHUVZQSThUdE9vY09EVWhLR0FqR3ZKSXlrei02aHBGc1I2UFZNTDZXZDl3VGhfV09xN0xDVFhjNk1vQ3VtVG1oRC1ULXlWUFI1Z0Rq?oc=5"
-      ],
-      "section": "national"
-    },
     "CLUST_0067_0f3167f3": {
       "headline": "Rishi Sunak hints at contesting 2029 UK general election, says voters' support made decision easy",
       "normalized_headline": "rishi sunak hints contesting 2029 general election says voters support made decision easy",
@@ -2021,112 +1173,16 @@
       ],
       "section": "global"
     },
-    "CLUST_0074_772be27e": {
-      "headline": "22-Year-Old Chinese Woman With Terminal Cancer Holds Wedding And Funeral Together Before Her Death",
-      "normalized_headline": "22yearold chinese woman with terminal cancer holds wedding and funeral together before her death",
-      "first_reported_at": "2026-12-13T11:19:34+00:00",
-      "last_updated_at": "2026-12-13T11:19:34+00:00",
-      "last_cycle": "Morning",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdDR3WW5OSkJfdEFnSFVxMC1qODA4eUIzWDJSOWxsLUEyOU5Rdjl3d3JCXzN1dkZGWExqbU84ekFFTW1ldVhlTTVMNHloWlk5OFhRSnNSTFlxRlpuZzduTGNoMkROYW5RMzdVZktRVFlNaXFUb0lhcmdkVWpyc01KRGp0RjVUcnFKbU5YMl9NcUgxamJDZklra1NvZmJOY3E4OHp4TGxiVkJTR3NzZ3oyeVdqYUZfM3dqckhPNFFwbjFLSnBTdDdhWnRDMFc5RHpSeGfSAdoBQVVfeXFMTWNNajAzNTVNVGwtWUJ6ZHV6TEhBQXFoZVNwem96UUstY1Rtcnp1U1RKaHU0YWpPMk9xWFhLUzRCMVZQLUkyU2F1MlNnbFVjb3V4SnZaeS1KSXNGTXctODdBLXhreTRBNDdLUkRqZWttN09wVmRFMm9fMXlxRWdBMHFXeTdoRERkaEhsYUVVY3Bjd2s2STZabV9Rd2hicGZTQnVFTEdQMndfcjNWa1JqTEpqV2lGQmFwaGxSOHZuTmZYOExiZUJ1ZEdTVUVyWmx1Q0hWWUk4UkUzSmc?oc=5"
-      ],
-      "section": "global"
-    },
-    "CLUST_0048_468fc35e": {
-      "headline": "'India will remain indebted': PM Modi, Shah pay tribute to Parliament attack heroes on 25th anniversary",
-      "normalized_headline": "india will remain indebted modi shah pay tribute parliament attack heroes 25th anniversary",
-      "first_reported_at": "2026-12-13T04:30:00+00:00",
-      "last_updated_at": "2026-12-13T04:30:00+00:00",
-      "last_cycle": "Morning",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPV3RQQWdrNXRQZGxua1VPOE1sNUdMcnlqNDl5d1N4V2ZoVTZGNkZKRHRHV3RUXzdJTzFWRHpYZzA0aEs1LWJpZ3Rzc0w2enBxLW5MVi1BeWpSMGtXMG90cTB4MzdBV1dqRzZFbDhjVDFobmFhMWkyTURhRWlwWDM5OVJ0LXR6LUZ3MzA2T1dmcG5qVjR1VUtwc3Zya083TlBxbFhHSTEzRS1tdGNlMDMyUTZSeThxTERWYVJJbVgyRnRIaHp4WVM0blNOOVJRVWxqTy03U1pybG90ajhadmYxalhJY25UcUpXemNWMlF2ejVoOTlwTlFwV21iaw?oc=5"
-      ],
-      "section": "national"
-    },
-    "CLUST_0068_f5ddc370": {
-      "headline": "Entire Oklahoma Police Department Resigns After Video Shows Officer Tasing Elderly Woman",
-      "normalized_headline": "entire oklahoma police department resigns after video shows officer tasing elderly woman",
-      "first_reported_at": "2026-12-13T10:17:30+00:00",
-      "last_updated_at": "2026-12-13T10:17:30+00:00",
+    "CLUST_0071_e43c1e10": {
+      "headline": "UPSC CURRENT AFFAIRS \u2013 17 DECEMBER 2026",
+      "normalized_headline": "upsc prelims current affairs for december 2026",
+      "first_reported_at": "2026-12-13T07:47:58+00:00",
+      "last_updated_at": "2026-12-17T11:26:42+00:00",
       "last_cycle": "Evening",
       "update_count": 2,
       "urls": [
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWkVuWFZlRWo5SDFwRUlSbGpXTXh4M0FQdk5NTWk5eUt5emZ2WlIzUEVabWgzWGdOVE03R0hILUl1YVBIQTE4ZmlVVDB6YUxJNFF3NlZCaDdCTXptVVVfZUp4c1ZXMDdrcExudVd5THpKSm5BMWZsWWpoSC1vaUtQYVhuVGZwUFVvOTM0MWdWa3hudTF4d2p3WERLTW5fd3JSNVRuYWV1Z1lYVHVMcVcyM2ZFS2xnbjZwNW1wN0VmVThIQl8xUTVDZNIB0AFBVV95cUxOZDJHTm5WVjlPbEt3TEVIMkRkcDRmMUlERnZleENobGJRbklyc0xLUElnaUhZUUZxZldMMG1YRGtWSkRpYThmRE5OdHpDZTItcEwydWIyWmJ6UHR6S1R2NExwTzVFMTExci1sS0p5dXJxUDYydFkydy16aTBnNWhBU05mZl95YUlzaGZ4STc3RklneDI4dWxwQW12MjFVUHdYbGlwblhpTFBNRkszSV82RU9jeGtGaTh0ZE5jekJZMGNxZ1M0bWJ4cjVka2xMZWFp?oc=5",
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWkVuWFZlRWo5SDFwRUlSbGpXTXh4M0FQdk5NTWk5eUt5emZ2WlIzUEVabWgzWGdOVE03R0hILUl1YVBIQTE4ZmlVVDB6YUxJNFF3NlZCaDdCTXptVVVfZUp4c1ZXMDdrcExudVd5THpKSm5BMWZsWWpoSC1vaUtQYVhuVGZwUFVvOTM0MWdWa3hudTF4d2p3WERLTW5fd3JSNVRuYWV1Z1lYVHVMcVcyM2ZFS2xnbjZwNW1wN0VmVThIQl8xUTVDZA?oc=5"
-      ],
-      "section": "global"
-    },
-    "CLUST_0077_a978de64": {
-      "headline": "A group of children discovered a glass jar containing gold jewellery worth around \u00a323,800 in a German woo",
-      "normalized_headline": "group children discovered glass jar containing gold jewellery worth around 23800 german woo",
-      "first_reported_at": "2026-12-13T08:34:00+00:00",
-      "last_updated_at": "2026-12-13T08:34:00+00:00",
-      "last_cycle": "Morning",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMipwNBVV95cUxOSWc1VWl2U3JDX3pyeWUwQ2lSNGR5S2xoV2lRWUU3TXZGMlBVNk5wUTBZS2I5SE53c25jcFpHZHNmbVE0emEyVnItSmxGVFozU25yUlAtb05QZmhxY1N5QXBHU29jdi1yTlFGWXZra1FEQlg4T3NQUmJKS21BV3F5bjBYQlFiaVByR1dJZlRpNjRPQVdwbFpaRUt0dWxmdDF5ZXFmdTFWYXJjdjljaTQxWFkyZWo1TEpUVzA5WFowVmh6V3lYbnduTWtFZ19yRXgxejZNN3ZESFZOY1JmME5RaEU3S1d6REx6WUVXaVVlYk5RX2NZYThlNFoyeVh2alVyZlg4cXJFUTVOWTlkbXBPNlA0cjc5bzNKQVl0U2xCWVVXdE9UbE1FODBxTktMdFZBeHpSV2FlUEZncmE5TmRldDhBMXdsdVZvX0FIRThmMVkyTXMwN3B6QlNTWEM0SEJCQlF3WUdSUjZIOS1pamRtRFdIdDZocWxXTHlGWXp3T3VRLUJzY0lBMjBQYm55aUJTTjBoZk1lalg1UXp0ak5qQXBFcHRGd3fSAawDQVVfeXFMTkdMU0ZFMHZsNk5iWjFWSUhZOGswUFFMU1g3dGNwQlVaMVJfQk9sdlN5Y3RXNWk5S0t0d3E2V3VidnlRLWdzTkNRLU0waTNlNGpnR3lnN05YcWdaLXNNSDc3ZHNPdEJSeDBVOTFNeXhrVXoxMWNUdHd0Z3VxQUR1S1hxRng0ME9nVl9yeWxiYW1nNGxqVmhhR1lBODlwQWY4TEN0R01aQkMtclNYTGtOdGkzWTlBOXFlbkprTHRkUzRVc2RXd2FuZFJSNklEUlBJdHFkdjlWbmRGamtwTEQ5c0w1dWhKbHRoZEFMU3QtSkgwVmtwa1gwTWVpYVhjQkZZSGU4NndLWWs5ZVVWMC03eUlIczRJVzR6U3ZqQlhCaHd6dlZqR2pQY0hhVEhIeUdHTm56VG9lb3Npd3p2eDhDaUZzeG1aRS1kSDFSNVUyc1Rqc1E0SlYtaUJueTg3dW1WSXdEWTIwYWlnWmMtTVBhVXU5aWtnSS1Bc1ZUZks1WlhTQ0ZOMzdDdTFzOU9QNmVoZDNGbjNaeDJNN0ZKMUw5STFYTFB4RTVieGRGRlk?oc=5"
-      ],
-      "section": "global"
-    },
-    "CLUST_0043_19bc760e": {
-      "headline": "Mamata Banerjee, TMC leaders booked after protest over Abhishek Banerjee convoy attack | India News",
-      "normalized_headline": "mamata banerjee tmc leaders booked after protest over abhishek banerjee convoy attack india news",
-      "first_reported_at": "2026-12-13T02:13:59+00:00",
-      "last_updated_at": "2026-12-13T02:13:59+00:00",
-      "last_cycle": "Morning",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3FQMF9BZTN1T1JIVVhHVlZPZ2FLTU54SGpBYzVaNXRyZVBVekxWUm1LSmhOcllnSkhPM3Brb1doREhwYnRpdVJZXzB4YlRlMmR3LUxwSVNGY1dmUDRXZTZueHNCTjMzU3hKQzRORElYNEJyVVp1VnRyOWRGdmFpU0JXRDBHdVdnR21DSkNHc2xFRUVwN3d6U2ozNlY5OV9yNHVn0gGoAUFVX3lxTE91bXBSeGVTTDhzRXI5RzZITjhOU185MndUdG5CMGdWSWt3Rm1MTzR1ek1FdEVqRmI4TDBpcFcyMFpwMm1TRnZhZjNLWU85NFZDTUFzNmtZalRka3pJM0UwT1ZSLTZwbl95THFnR0wtV0xITS1jU2JueVBrWjJaMVZMdDNpbFNBbm1MRVQ3a3BVdGdsVk5uRmI1NnJMdTU0UDMybjJxNk9WOQ?oc=5"
-      ],
-      "section": "national"
-    },
-    "CLUST_0071_e43c1e10": {
-      "headline": "UPSC Prelims Current Affairs for 13 December 2026",
-      "normalized_headline": "upsc prelims current affairs for december 2026",
-      "first_reported_at": "2026-12-13T07:47:58+00:00",
-      "last_updated_at": "2026-12-13T07:47:58+00:00",
-      "last_cycle": "Morning",
-      "update_count": 1,
-      "urls": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcU5hS1d2TjFDZ0NuMUVaSkt4bC0zNHhfS1hMU1hqS2N6LTIxcWVKQ0E3N2lvalJnT1FhWDVPRmg4TnZ4ZkRzNURNRFVldVhrdTFid0U4VFU2N3R3enUxNWZFLVVvRjlrMEFoX0dfS2xMYWkzU0paX1VDN1FiYlc3dUNtV0tvR0tR?oc=5",
         "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMVpjYTFnRVVfeHBHVXVRbzdNTjRQb3hBSnctUy1LUUJrTWxQWmZiVGFWSnRNNVNuNV9jNm5fRHQtSk5idDZDYmhhVWoyZlBlT2ZwakcwM09WeXVKdDU1Mkg5VTduRGNRQkdDWTgtUUw4VExUYTRDWndsRlFqclBLRFFWakJLc3pOVnVJ?oc=5"
-      ],
-      "section": "global"
-    },
-    "CLUST_0065_a00997e3": {
-      "headline": "\u2018Follow IBM\u2019s lead\u2019: JD Vance praises CEO Arvind Krishna over H-1B visa move, urges US firms to hire Americans",
-      "normalized_headline": "follow ibms lead vance praises ceo arvind krishna over h1b visa move urges firms hire americans",
-      "first_reported_at": "2026-12-13T06:48:41+00:00",
-      "last_updated_at": "2026-12-13T06:48:41+00:00",
-      "last_cycle": "Morning",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdDlnN252TDYxa2RSNWFoNnpDakpKUlY2X0RUTUVUbHR2YkczNlF2UTJ3M3ByV1dLSW8wbEpvQjgySTR4ZTF4MTFpdXZtU2ZKc2RxYW54MklKQUhqai1tQjdZcVlrSjZsLWtiTTl5OFl5N3UyekxndnR3WFNOTjZPa3BQVUJENk5GT1pRREpuRktpMFZzVGVaSlUzcTU5ZUJKUF96VFZESko4aXlUNENpT2lKN0N6T0ZYdnNQaDFuTXVQTldMUDNWV3hPVzJWZzNrUGfSAdgBQVVfeXFMTnpEa1dhUENSTjVyaHM1cGl5YkkxNm92blhoMEZYS1NpNVdoc3lOandUNmNmU3FfaXZQZ2VRdWY3TDZzMExXNnZsSnhuZW5PdVZURXhJSzZ1STNNVkRsMkFEZGVRY1ZmbFplQTVvcnlSUUJsMWdzUUIwS2VQQjFwbVgwYm1mUFkxakRhaS1UbDJFeWdBcHZRMDBFR2thSE9FbkFYazZocVg5ZmI4aERHT1dXSWZwY1VTaFlaWVY3YXpBUzlYdm91Q3RFbDVIWHRsaUlXSUhhNFc0?oc=5"
-      ],
-      "section": "global"
-    },
-    "CLUST_0066_6b569942": {
-      "headline": "Trump says Milwaukee mosque shooting \u2018terrible thing\u2019",
-      "normalized_headline": "trump says milwaukee mosque shooting terrible thing",
-      "first_reported_at": "2026-12-13T03:33:57+00:00",
-      "last_updated_at": "2026-12-13T03:33:57+00:00",
-      "last_cycle": "Morning",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUkxOUWVJcTVsRmc5bG1HRm5OaktHWE4xeWV4YTFwZDFVRm82NlRqQmFIbkp1TkZsc196MmNPLUUtOHNhTVhYckwzdmM4c3RKWVZUcVpvOWJ1dHpXaWY4R3dNYmJmRjRJNUJXTnhtX0xoTVRoNVRtMTRVaGNWQlBkZEQ5aS1nSmg1UjlvZzBnVDdPaDcwRWtCLdIBngFBVV95cUxOaFc2dFBzNngwWHZkVUVGSC1QQzNUMTFIVGhJazFFRXVoSGxpQ0Q1MWFGY1MxNGhobkt4YWlTbFFrdHFlMzZ6Rm1SN1A0SkVMbEFpQnJ2c0R3NUh2Rmw3S1NLMm1zZ05lb2g1OE9YdnJBaWNUSkRXbW8xZ3ZqWlZWQ2xESFNqdmdMUFJXdnM1T3dRVUhmX2N5ZXBob3hKdw?oc=5"
-      ],
-      "section": "global"
-    },
-    "CLUST_0064_fbeb1602": {
-      "headline": "Trump Raises Voice In Tense Call With Zelenskyy, Urges Him To Travel To Moscow For Talks With Putin",
-      "normalized_headline": "trump raises voice tense call with zelenskyy urges him travel moscow for talks with putin",
-      "first_reported_at": "2026-12-13T01:46:26+00:00",
-      "last_updated_at": "2026-12-13T01:46:26+00:00",
-      "last_cycle": "Morning",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbUh0cjdBUlVxUndTTVB4a1BBOVJEZzR5LXg5NDcyWVlGX1RSQndDRm1IMUJlbkZKa1pQbDhQSWQ1bHhtcEIxVlFmUFk1eFcxVUxPaVpyaWFGR3BpdFBuLWdKbkVSVWg2NFJrU01tTTMxUDZ3eFIxOUpwaE80ZWdYVU5xY2lQemNYN1FCTjBkQjN0am1ZdDhVektyRHZyX3hTclE4WnBWMkY5Mk5rckVpaC130gG3AUFVX3lxTE9GU3IxTmtUNUMtd3VxMkRicXNmbnJ1NFEyd2xHVHFqcGN1NTVBMzFpVGRzMEhvSy1yc2xYUks1bnZhSUFzYXlKX2lyM1M0SzVVQTdPTzB1QXNEWEZ3WFV5Q1R0ZFZjVHNGSk44X2FYOThMT3dTS01qN1o4RktUVWJ6MjFqWGI4NlJ1RlhSdS1peHNadlRFNWZwY1J0UlFOVmYzR3RXUjFQYjA4NlJ4X2piVk5ZdkIxbw?oc=5"
       ],
       "section": "global"
     },
@@ -3121,18 +2177,6 @@
       ],
       "section": "global"
     },
-    "CLUST_0070_98028009": {
-      "headline": "Gas supply cut to Iran\u2019s largest shopping mall amid shortages",
-      "normalized_headline": "gas supply cut irans largest shopping mall amid shortages",
-      "first_reported_at": "2026-12-13T10:50:00+00:00",
-      "last_updated_at": "2026-12-13T10:50:00+00:00",
-      "last_cycle": "Evening",
-      "update_count": 1,
-      "urls": [
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUUxtd3Z0T1ZpcjNNblhHdllBNVNTWElyTmdNY2ctekR2NW93RkRmd3RaazUxNWVHQW9HaW51aENwaG9LSk1HUUdNeHNvMXEyN3kzYkhKcDlBQTM0OWdMdExBR3NES3RidDRQdlZRVXVrNXRJd05vc3UteDQ4dEIwcHBhRDFDY21Xa01LMURsUVg5c0hQNHNlSDZsYy1MSTVBYVZzNWNwSFJ6Ym54cjBwalpadThNUDVmQWVV0gHAAUFVX3lxTE9PSDRYMXV4VFlSQWNvdFJMelNYSjJIOWl0OTZ6Y3JKYllHT1IzTlV0SkxoUVBKTTZvak5MaEdhQjNobFRvX3IydGN2Z0F2ZW1NbHN4M2RYRVY4RGNFT2FsT3A2YUNJVjZiWU03Q1AycUd5Rm14T1k4eWlBSEZfaWRKeDZiTWtGU0NoSUJEc3JQMVdKMjY5UmpMVm04NTdEVlM1ZDk4YkRjTnZFRjhBSFhWMWVoQ3RMX0MzUmFpMmEzVg?oc=5"
-      ],
-      "section": "global"
-    },
     "CLUST_0002_58ab6768": {
       "headline": "Bengal assembly repeals 2 colonial-era acts, amends 2 others due to \u2018redundancy\u2019",
       "normalized_headline": "bengal assembly repeals colonialera acts amends others due redundancy",
@@ -3694,9 +2738,9 @@
       "headline": "\u2018Is throwing flowers wrong?\u2019: Viral Yamuna bridge clip sparks pollution debate",
       "normalized_headline": "throwing flowers wrong viral yamuna bridge clip sparks pollution debate",
       "first_reported_at": "2026-12-15T00:33:02.265064+00:00",
-      "last_updated_at": "2026-12-16T11:33:01.944809+00:00",
+      "last_updated_at": "2026-12-18T11:32:52.769367+00:00",
       "last_cycle": "Evening",
-      "update_count": 2,
+      "update_count": 3,
       "urls": [
         "https://indianexpress.com/article/trending/trending-in-india/is-throwing-flowers-wrong-viral-yamuna-bridge-clip-sparks-pollution-debate-11003986/"
       ],
@@ -6247,15 +5291,17 @@
       "section": "global"
     },
     "CLUST_0027_522bfc88": {
-      "headline": "Gold Rate Today, December 16: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
+      "headline": "Gold Rate Today, December 18: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
       "normalized_headline": "gold rate today december check and carat gold prices chennai mumbai delhi kolkata and other cities",
       "first_reported_at": "2026-12-16T04:47:48+00:00",
-      "last_updated_at": "2026-12-16T04:47:48+00:00",
+      "last_updated_at": "2026-12-18T04:49:12+00:00",
       "last_cycle": "Evening",
-      "update_count": 1,
+      "update_count": 2,
       "urls": [
-        "https://indianexpress.com/article/india/gold-rate-today-december-15-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-11007714/",
-        "https://news.google.com/rss/articles/CBMihgJBVV95cUxOejBmUXFybF9uWWJnM1M5UkdXT2I5Nk8wYV9JZzRxbkNSSXp3SE5GSHlBWl9kSjgxZWRmaDg4bUFfcTU2eUs4MndSanN1Y0ZqZDZGRndNZVotMi1obXA0b0VDblFUbU5DYm9KNExJTkxqYkZ3WXNiYnRMOExSaEE1NmRobXAxSlRkZHU5NVhwaEZLLU9VbVVkNnZHWGFXMHFxSTU5LWNvR2tIT2F2MTktbkR0NFlMbGxHWTM2aVFwRjVHQXB0dUNvSVhqakY4YmxkMk5iYlhHY0QwM1dGTU1zcnBSMHgwRlJlcGhMLXdYUDdaaTc4ZGw1UDcwY2c5SEE3WHlGOEVR0gGLAkFVX3lxTE5qbUphRDVOSXQwTjdiM3pqeHdjUjlfa3JQOExXQ1ByTllUbWtoMEJjUThJWTBWZTBNdzZjbV9sQXIzTVc2MGFFUWF4RlhTQl82UmFveV9qQlpxZGFvTldDU1JBTXhXSGM2NnlxRFFTVlhLN3BGWDh6b2tLOGxpcWlVczl1blFTNzdJWXJGcmR6aEgwUEF2bVVxMmdEZ2pDYXk3TVQyUXdBZ1VITy02bWQwRXV6VnVrVWw3aWdxME11WGlyOWVFWDQ0V2gydjBWb2NWMjJuTTVDUTJPRmhmeXdILXB6TDFIaFVmbHRJSTZfOFQwbGs0WC0yM0ZOQ1VhTnZmb0V2T0s4YTk1NA?oc=5"
+        "https://indianexpress.com/article/india/gold-rate-today-december-18-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-11010894/",
+        "https://news.google.com/rss/articles/CBMihgJBVV95cUxOejBmUXFybF9uWWJnM1M5UkdXT2I5Nk8wYV9JZzRxbkNSSXp3SE5GSHlBWl9kSjgxZWRmaDg4bUFfcTU2eUs4MndSanN1Y0ZqZDZGRndNZVotMi1obXA0b0VDblFUbU5DYm9KNExJTkxqYkZ3WXNiYnRMOExSaEE1NmRobXAxSlRkZHU5NVhwaEZLLU9VbVVkNnZHWGFXMHFxSTU5LWNvR2tIT2F2MTktbkR0NFlMbGxHWTM2aVFwRjVHQXB0dUNvSVhqakY4YmxkMk5iYlhHY0QwM1dGTU1zcnBSMHgwRlJlcGhMLXdYUDdaaTc4ZGw1UDcwY2c5SEE3WHlGOEVR0gGLAkFVX3lxTE5qbUphRDVOSXQwTjdiM3pqeHdjUjlfa3JQOExXQ1ByTllUbWtoMEJjUThJWTBWZTBNdzZjbV9sQXIzTVc2MGFFUWF4RlhTQl82UmFveV9qQlpxZGFvTldDU1JBTXhXSGM2NnlxRFFTVlhLN3BGWDh6b2tLOGxpcWlVczl1blFTNzdJWXJGcmR6aEgwUEF2bVVxMmdEZ2pDYXk3TVQyUXdBZ1VITy02bWQwRXV6VnVrVWw3aWdxME11WGlyOWVFWDQ0V2gydjBWb2NWMjJuTTVDUTJPRmhmeXdILXB6TDFIaFVmbHRJSTZfOFQwbGs0WC0yM0ZOQ1VhTnZmb0V2T0s4YTk1NA?oc=5",
+        "https://news.google.com/rss/articles/CBMilgJBVV95cUxNWHhKQk1ORmdnTGRYYllVRXh3Nzg1UWhPcXBmMXFoZVdUNFRqZFdIRFgwWmtCa1VrUVVxaEY1UVVFdXlCQlEwNXZZcDFsc283TVpjUWx3RnYzMmhERHlYMXdCUWtXQ0JoVlBtSnVjeVZHbGNFbEgtWlJZMWxCZGtZaFFYY0RaZVVmc3R6c28xZm9ZcVBMOGdUWWFSek9Wc3hHWEdUX0pZdGo3YUpxaGc0WHVIU2k4cXBGNHBVcnRXTFBVazVWWDFGMkhncm5tZWtLSGJ4RzRFOVFnN3F4N2RJTEJ6aFhYWlZaa2NWTzN0S0ozQjRpcTFDVVZlWGpIclV5WDJyWERVX0ZCTkMxbEZNYkt1WkVlQdIBnAJBVV95cUxOOXBqYTFlZmxINHRKTm9PZTFRUVR0Y0U4bEhuZnlZVS1TUHVYUlN1VzAtMjZSNlNLbFFpQjJlOS1vSnVjakRRVkpZbTRLNmtKZWZkdmxnbGFFSVRpajl5aTJzU0x5cVdEcGtnS015a240Y3VCTFk2Q2xSZlpvZ3U1QTl2TXhKX1B4czYyMG9YRlpVUVdoZFpMQ1ZjVEdqek4yQXVWSU0xUFhfR1hFSU81eGRZYV81dmkxT1B6WGhIcHdjTUtJdTIxX191bDA0QmR5Vkk5MlFZaXB1ZEw1SjFqN3hZM0lOVDl6VG8wRkFnR0ZPZUFmNTl5eldqNEdGdlVjdW5VV05acUJUejAzV1hGLWtsMFVISERMTjl6MA?oc=5",
+        "https://indianexpress.com/article/india/gold-rate-today-december-15-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-11007714/"
       ],
       "section": "indian_states"
     },
@@ -6686,9 +5732,9 @@
       "headline": "Viral catering reel sparks aid for one-handed woman; Anant Ambani steps in",
       "normalized_headline": "viral catering reel sparks aid for onehanded woman anant ambani steps",
       "first_reported_at": "2026-12-16T11:33:01.944809+00:00",
-      "last_updated_at": "2026-12-16T11:33:01.944809+00:00",
+      "last_updated_at": "2026-12-18T11:32:52.769367+00:00",
       "last_cycle": "Evening",
-      "update_count": 1,
+      "update_count": 2,
       "urls": [
         "https://indianexpress.com/article/trending/trending-in-india/viral-catering-reel-sparks-aid-for-one-handed-woman-anant-ambani-steps-in-11007762/"
       ],
@@ -9388,14 +8434,15 @@
       "section": "kolkata_bengal"
     },
     "CLUST_0013_ae37e498": {
-      "headline": "Building houses state CEO\u2019s office; focus on damage, data",
+      "headline": "Building houses state CEO\u2019s office; focus on damage, data | Kolkata News",
       "normalized_headline": "building houses state ceos office focus damage data",
       "first_reported_at": "2026-12-18T00:11:00+00:00",
-      "last_updated_at": "2026-12-18T00:11:00+00:00",
-      "last_cycle": "Morning",
-      "update_count": 1,
+      "last_updated_at": "2026-12-18T10:23:00+00:00",
+      "last_cycle": "Evening",
+      "update_count": 2,
       "urls": [
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa2QzTkxTd1JjbGJGRGM1TEgtdkdKc3hCTGdJRzRsdHdNMUxJckxhWURLUnJpUDdrdUppYXAxdjYyRDFseXRDNVRYM1pPalM0NXZYTTlpcHdsZjVLZDBja0Vha2REWmI0M1dHNlFqRGdESUtsNWlNQUdWZU5QVjB5WnBfNTg5cmFyeElMUXFTR3BLVHdqSzRETDBXVFF2Q2RXYWo4LXNMX1RSdmFRU3dkT3VLTFFiR1JTeXJfQWU3UXZqRXNMSFpZYtIBzgFBVV95cUxPVlZpWEtVZFREVWNoX3kxanJCUjE4X0hxNHN6UzFrQUptb09zZmplR1BDVFVRdU5nYkVmVmtGaDdCNXQ0QVZVam1ybEhmeGYzYXJvN3ZQckVXVW9IOEExWENaUE13NWxUTEc2azJaQXdTSkVnNURpYVR6ampremRwSG8xcnQyem16MnlZZFBsdTlZM09EamJOeFN0b3JGY3ZUUnVrMDVZdFpHS3RYdWVPWUoxSDlZMHNsU3lsVHZLT0Y3VFZBbmpkRlkzMlUxUQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa2QzTkxTd1JjbGJGRGM1TEgtdkdKc3hCTGdJRzRsdHdNMUxJckxhWURLUnJpUDdrdUppYXAxdjYyRDFseXRDNVRYM1pPalM0NXZYTTlpcHdsZjVLZDBja0Vha2REWmI0M1dHNlFqRGdESUtsNWlNQUdWZU5QVjB5WnBfNTg5cmFyeElMUXFTR3BLVHdqSzRETDBXVFF2Q2RXYWo4LXNMX1RSdmFRU3dkT3VLTFFiR1JTeXJfQWU3UXZqRXNMSFpZYtIBzgFBVV95cUxPVlZpWEtVZFREVWNoX3kxanJCUjE4X0hxNHN6UzFrQUptb09zZmplR1BDVFVRdU5nYkVmVmtGaDdCNXQ0QVZVam1ybEhmeGYzYXJvN3ZQckVXVW9IOEExWENaUE13NWxUTEc2azJaQXdTSkVnNURpYVR6ampremRwSG8xcnQyem16MnlZZFBsdTlZM09EamJOeFN0b3JGY3ZUUnVrMDVZdFpHS3RYdWVPWUoxSDlZMHNsU3lsVHZLT0Y3VFZBbmpkRlkzMlUxUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa2QzTkxTd1JjbGJGRGM1TEgtdkdKc3hCTGdJRzRsdHdNMUxJckxhWURLUnJpUDdrdUppYXAxdjYyRDFseXRDNVRYM1pPalM0NXZYTTlpcHdsZjVLZDBja0Vha2REWmI0M1dHNlFqRGdESUtsNWlNQUdWZU5QVjB5WnBfNTg5cmFyeElMUXFTR3BLVHdqSzRETDBXVFF2Q2RXYWo4LXNMX1RSdmFRU3dkT3VLTFFiR1JTeXJfQWU3UXZqRXNMSFpZYg?oc=5"
       ],
       "section": "kolkata_bengal"
     },
@@ -10237,6 +9284,921 @@
       "update_count": 1,
       "urls": [
         "https://news.google.com/rss/articles/CBMiswFBVV95cUxONl9HUG92RldyVjBnT1ZuM1hFelVHY3FPSlRTdldTLUJOQlJkQmU5bGI5dWxtLXJtQVdBZlgwWEdrUlN5SlQxMzdIVFNRREczczNuWlNsUlhhZG9SUGp2Vk9aOU9DcnUtOWFBc3lCS1FPYzZyLUhGNlVrRFpZanh0NHhrd09mbUtIZlc0RW5jRE9iM19hZXVSZGNWTkZWYllKQ3dxVm9RQ2VOYnJEREZDZUtHVdIBuAFBVV95cUxPai1PbjdkVmVkRm1xMzE3X2wyZ0liSnNlODdPR3ZlTmZHc2ZCM255Qm5lQ3RYR3BMVVBidmVZUkVpNExnOXBuNXRwUTZFN010a3ZqbkFDZGx2OXVxM00wZUdLd1E5ZlRjRGtFaGI5SXFRTm92MV9mS1o3YU16UXR5MTlMMFVVcDIwLUxtN2tXbHZHSmk0X2xBWTV2XzNCMWhnNk43Q2FmbnB3NXhxNkhtWEVqSFdKa1lL?oc=5"
+      ],
+      "section": "global"
+    },
+    "CLUST_0014_956b69fa": {
+      "headline": "Anupam Kher reveals why he changed into trackpants to meet Rajinikanth in Kolkata",
+      "normalized_headline": "anupam kher reveals why changed into trackpants meet rajinikanth kolkata",
+      "first_reported_at": "2026-12-18T09:41:41+00:00",
+      "last_updated_at": "2026-12-18T09:41:41+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiogJBVV95cUxPQmZNNmpNa2hBQUxMWUtOUHJidEt2V3J6S19EeVBUYm1TSUlIclA2bFdHS2Q0YUpBTnNkV0pQLWk0c3Y4NDZrQzNGbEF0Q1g3RGM0U1Z4aFdpR2wtRTlPc1VnWE9QejViekNVc1c1SFNHWkNCaXFaT3BET3owVFVOajJVLW53SmRlMWFrR0ZRTVhEaS10QjVDX0c5aDRJWnVPd2VJMUkybHlRVEhvZkwtVkZoQ3Zhd1docnVmXzYwcUN2UTRPSVVub3BuWGJUc3VvVVcyZWVGdW5lNll3QkxTcm41Vi1MZE5JeUF6em9WenFaaUQwZGN1d0lqY0Y4Z3Flc2VtY3B6SHlIbUxLQzlUbGFtZnNkX2V2Vk5tS01RSk5SZ9IBogJBVV95cUxPQmZNNmpNa2hBQUxMWUtOUHJidEt2V3J6S19EeVBUYm1TSUlIclA2bFdHS2Q0YUpBTnNkV0pQLWk0c3Y4NDZrQzNGbEF0Q1g3RGM0U1Z4aFdpR2wtRTlPc1VnWE9QejViekNVc1c1SFNHWkNCaXFaT3BET3owVFVOajJVLW53SmRlMWFrR0ZRTVhEaS10QjVDX0c5aDRJWnVPd2VJMUkybHlRVEhvZkwtVkZoQ3Zhd1docnVmXzYwcUN2UTRPSVVub3BuWGJUc3VvVVcyZWVGdW5lNll3QkxTcm41Vi1MZE5JeUF6em9WenFaaUQwZGN1d0lqY0Y4Z3Flc2VtY3B6SHlIbUxLQzlUbGFtZnNkX2V2Vk5tS01RSk5SZw?oc=5",
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLURRMTctdUcwWTdxd1VUcmNXMWhTWWJKT1k0VEtjMEZCY3F0c0Rvc1hBT01VaWp5ZlFhOXh3czFEWHFRTFlBTXh2cVA3SUxTOVlwUkh6Y0paZ0J3emFLLVFhaFA1OWJFZHRyVW5XWndzUWdWU1UwWHNTQl9EVlExUXNwNlBqV0lFMkwtSU52cmhXdFVSWWJiMmhyZDRCd2pnYTBrSlB3Ui1CaUNRZlBPQmtXRVp0YThiVktXenp0czJjVjlCT29YV2YyWDlQY3JPMXFfddIB5wFBVV95cUxQY0t6OUFSUlFadnY5dEhjODlKRGVyRW95eTdsOThBX25PNjBxS2NteXd0UmhCdGtWd0RtcmhmMXlfX1BmZ0s2RXZiQmFqSXBfc2FOYXlQb0Q0bkxRRk1TeGx0NjJUWnQ2amhKYzRYMDZtV1FfMUlnZjBGeWdya3FMOVN4ejVkMl9vamVra3VadndhUF9WSTQ3am9leDVqTFZoS3pNSThhUEJmSk8yeGpYdkZRZDhYMXRiODhzejhaaGFRTUtPTk1LaDdvbGJhQ3h5Q0JXcG8zcy1fLUJqaWRiVTdwd2l5ZWs?oc=5"
+      ],
+      "section": "kolkata_bengal"
+    },
+    "CLUST_0024_19047cfa": {
+      "headline": "Bengal mine blast deaths rise to 42; rescue work runs into more challenges",
+      "normalized_headline": "bengal mine blast deaths rise rescue work runs into more challenges",
+      "first_reported_at": "2026-12-18T09:10:05+00:00",
+      "last_updated_at": "2026-12-18T09:10:05+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://indianexpress.com/article/india/bengal-mine-blast-deaths-rise-rescue-challenges-equipment-11011103/",
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5"
+      ],
+      "section": "indian_states"
+    },
+    "CLUST_0039_7b981dbf": {
+      "headline": "Centre calls all-party meeting on December 20 ahead of Winter Parliament Session",
+      "normalized_headline": "centre calls allparty meeting december ahead winter parliament session",
+      "first_reported_at": "2026-12-18T08:18:08+00:00",
+      "last_updated_at": "2026-12-18T08:18:08+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUmQ2UGt5T1V1RW5VMGRtWWdqc29pRmpuX2xGQ3ltOE90N2w4alNiN0ZXRGFvUC1BRFdqTWx2ejdwaXVpS2x0anBoR012TEpobWZZNl9CNjlFa1AwX3RmMjBlVzZaaEEzQllmRURGYW80YmpZNDdDaS13R3lOQU95bzhQWjNNV3RDWE9Tc2FaeVBuZTQ5QXRCWS11Qy0yTlczdkY3MWZDck83MFV3M2JNckpCRHRuSHZieXZOTEcxQlBwY0E0Z3RhNDhJMA?oc=5",
+        "https://www.google.com/search?q=gst"
+      ],
+      "section": "national"
+    },
+    "CLUST_0000_78f0a9fc": {
+      "headline": "Harley-Davidson Iron 883 Price in Kolkata",
+      "normalized_headline": "harleydavidson iron 883 price kolkata",
+      "first_reported_at": "2026-12-18T10:01:26+00:00",
+      "last_updated_at": "2026-12-18T10:01:26+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZTExNQlNfNnlrQVNpRVJvN1V2TWhwRnJPc1NNVlRud2VIWVpOYkxyeHZpQ25nelptcDlPcXcxSE8ySkUxNEcwWHNQLVlpVEtUZ18yYWE4c0VkemlDNWh2X1RHeTdmSmF0SVBtenZWLVlVUmdsQldodENHNkQ?oc=5"
+      ],
+      "section": "kolkata_bengal"
+    },
+    "CLUST_0005_f8067627": {
+      "headline": "\u2019Tis the season to feast! Kolkata cafes and restaurants lay down the red carpet for Christmas",
+      "normalized_headline": "tis the season feast kolkata cafes and restaurants lay down the red carpet for christmas",
+      "first_reported_at": "2026-12-18T10:46:41+00:00",
+      "last_updated_at": "2026-12-18T10:46:41+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQ1ZGRHdDS0R0LWg3QnVXUXlhckR1Zjk3b0tjWEZxVEVNUjBTZ1p5cktzSkJKbFBGblNPY2tzVEg3TDFIb1VLU2lPcVBGcFBjb2VJNjByME5UdzA2ZnNpR2R0Nk9kYlFJWk9KRnIyNEYxRmR1QjN5c2dvQVUtOGVEdUZOOXRfUWZvNjJwOXdXZmVoUWtOZjM4M3lNbTg2T2dxc0FVc3l3NzVJMHE4eXA5WGJzNmZ6THZ3TEpqdkZIU3RobF9MOFNKczdsZGNaZ19HS1AyQUlsMGswVHlUWXM3RTBnTnrSAeoBQVVfeXFMUGh4cG5LamNOOWNfUzRBbGZQQ2FVX2xVaWdaeVI0QmRvQTRZNjB0V2dDdUpQZkRsQVptYUVtNTR0SkJrY0ZLNmFwbkFxU2dKMnQ2SWxoNUdQOW9iMmZRdks1UzdJcDBKVHNodmtoejBKZ2NjQy1QSVUwN2FJbjIxdTdYQUNOYU9fS1FLbV9VQzRWdnoxbVV4cC1CcGZIdXpzdVBxQ3otUWNwRFNvbDQwTjdxYmlJTy1fVVRGSFRqeEtpRzBsMnBMZng1YXUtcU9FeC11X2g0TVkyNVZWT25Pb2ppX1JTdXc2Zldn?oc=5"
+      ],
+      "section": "kolkata_bengal"
+    },
+    "CLUST_0008_847d4f47": {
+      "headline": "Eastern Command celebrates Vijay Diwas 2026 in Kolkata",
+      "normalized_headline": "eastern command celebrates vijay diwas 2026 kolkata",
+      "first_reported_at": "2026-12-18T09:35:25+00:00",
+      "last_updated_at": "2026-12-18T09:35:25+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcThzT21zd0pDbXBlZ0xxNXlSLW1TUmNGV1NsTXl3YVZPYmRwT0VpbnB2aXBaekdQMlcybG03YTFuaUZ4anM1UmwwUlVaNkgtcUFnMXlvU1Y5NjhURWY1VWd1MXpuMTFpNFFNa2UzTHc2ZlRCX0tUY0FWaUIzd2thYWQtb0J3dE0?oc=5"
+      ],
+      "section": "kolkata_bengal"
+    },
+    "CLUST_0018_aa0cd04f": {
+      "headline": "NERVO opens a Tomorrowland Foundation DJ Room in Kolkata",
+      "normalized_headline": "nervo opens tomorrowland foundation room kolkata",
+      "first_reported_at": "2026-12-18T09:44:27+00:00",
+      "last_updated_at": "2026-12-18T09:44:27+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMXpjN3FRNnBlWjdwWFowaDVRaXI4cG1TY0F0TXNrYWJYNXJuM3cxdi00b0d5bklEUTJUaXNRX0lRN2o4QWNGMFJyU3ZtSUhHTlcwSTBkVXR0R1lvY01vX3Y3Y3Y0RHAyTXFURVJiOVB2OHBWYUs3ZUJjVkFCV19JcFdR?oc=5"
+      ],
+      "section": "kolkata_bengal"
+    },
+    "CLUST_0045_4bd5e63f": {
+      "headline": "\u2018Raped by over 100 Pakistani men\u2019: Grooming gang survivor recounts abuse at UK inquiry",
+      "normalized_headline": "raped over 100 pakistani men grooming gang survivor recounts abuse inquiry",
+      "first_reported_at": "2026-12-18T06:46:00+00:00",
+      "last_updated_at": "2026-12-18T06:46:00+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVG02eWZST0M4d3NGMXctTGdtbmZtSnU3OWFuc3dTYm1kUlJRdklhNG1tMGpGb2VCS0dNQUI3RDJWU1VicHJfMmMxQ3pENFJRamRSUG1nU0NBSnl2ZlljbllNWHBCbWgwbktINURFcVZJTXU3SXRfd1JFNDA0LU1jRmNmbmRJM2htaUlmMEthWkk4WW51b2VfbmlwN3V4TF9VRml1alRQTHFrendzR181YnkyajJjRC1XcXRHeHA3NkJlWDM0WUgyMDBnOWNnakZEWWhhUDlaRS11b3V0SkJnTkFmV19ZdkN1YVE?oc=5"
+      ],
+      "section": "national"
+    },
+    "CLUST_0010_5913f5e6": {
+      "headline": "Anupam Kher calls Rajinikanth a \"phenomenon\" after emotional reunion at Kolkata Film Festival, reveals actor\u2019s wish to work together",
+      "normalized_headline": "anupam kher calls rajinikanth phenomenon after emotional reunion kolkata film festival reveals actors wish work together",
+      "first_reported_at": "2026-12-18T09:19:00+00:00",
+      "last_updated_at": "2026-12-18T09:19:00+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMipgJBVV95cUxOOC1YcmZVMU1lQVhoMWEyYVBidWJaVUpKMTk1STBWYXhWcVNzb1JUdlphMUtjOHVFcHlHdlhwc25HRHQwLVh1WU5KbUNkUHhZY3hKZ1NJNUwwUS1IM3NXMDVUZzV2T3M4OERCbmJ6MG52SlR3dkp6aHFjbmd0enFTczNhc0JCZkJoenVtX2pTMUotTEtaVVhtVVpTdGhlVjdGVjVPc19ldWJSSWRnNU9PTVBLeUtQVGZLeVNYd2FBZndjZDYxM1l0b0FmWVljbzBzc2kweDhKcnkzOWN4MllrbnJiT29tTTVBVm1WcDh2Um1WZ2lNTHB2N3ZXd25xeFBQa1Y4dFFTUlBoTGlLUWFFRzlUWTd3bzZnSUpuOWI2Nno1ZDNJYWc?oc=5"
+      ],
+      "section": "kolkata_bengal"
+    },
+    "CLUST_0003_2604ae92": {
+      "headline": "Class 8 Topper Dies By Suicide Over Exam Cheating Allegations In Kolkata School",
+      "normalized_headline": "class topper dies suicide over exam cheating allegations kolkata school",
+      "first_reported_at": "2026-12-18T09:02:25+00:00",
+      "last_updated_at": "2026-12-18T09:02:25+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd1hvSVpseE41WDFLVlVMWTU2OFpIUHBPNkw0U0xDYVRXUHcyRVktSEpiR0FNYS00bV83Wlcwb015b25aVkRFZ1VLWFpoYWFvWjhqTk5wSkVuUC1JMEREbExhb0Y0c3VVSlI3X3kwRThGdUc0R21xS1RCcjJOMVFyZWZabUVZajRqN3RVS0hHV1M0UXplUVpzN2Rwak9aWWFtR29FbWMzTG4yQ0lDRk5IVzZR0gG6AUFVX3lxTFBqTTQzcTFLMWFXLVpHM3dEOXRqRkZmcTdMZWJQaHVOMkVlN1dpZGZUVWxiU3lJTEFOandrVkphaUQ4MUhVbjh6dUppSmhNVG1mdFliVFQ0WGpaLURGMk5Yb1c1RUtlZzAzSVYxWjFEa2ticHlOUmVFdjB5ZV9TczVrY2NuR0MwdmFYOE1oS2IycG5tR285NWpHQllBZDY2dVMtcFNsLWRHRUxROXI1RXVoQ0pqT0xyRGstUQ?oc=5"
+      ],
+      "section": "kolkata_bengal"
+    },
+    "CLUST_0009_976e0826": {
+      "headline": "What\u2019s up with Amul butter in Kolkata? Apparent shortage has bakeries, foodies in a jam",
+      "normalized_headline": "whats with amul butter kolkata apparent shortage has bakeries foodies jam",
+      "first_reported_at": "2026-12-18T08:54:31+00:00",
+      "last_updated_at": "2026-12-18T08:54:31+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNVptNEd4T2txNDF2Q0lmMERUSWQ1cHIzT184SmxSQUNuckRpaWFnelhQY0hRR0pua1ROTWtxUEdTZmx2azVhcXV0X0hOOTJfN1QxaXBrN3hKV0oyTzg2Yi1wdHNNQUZDbFdMa2cwd0ZJeWo4ZHJDWW5WZm1sbEtoN0V0WnFUaGNaRUppM1dTVXVRMGtfay11VFZacnNHbVBJN3M1bjdlWkg2eFc1Sm5YbVhTS1I1cnfSAbwBQVVfeXFMTzdMZHZmVzBEMkVrNzFfRm0zUmlaUlRKQXdYcGZhMi1taWs0M2VETF9oNmduM1N3Smc4STR3QnlWblU1QmdUMHF1ZXp6MVhxOTUxcmx4UXRuZEplenU0TUFYckprOVJ4a0NIbjBEZWVtZWl6RGMtTXRSenZiTkV1ZHVVVnZwU0w0YlBDQjVtYUlPREFGYk5ZTy1FQ1RaN1VGZEt2VmhHbnhDMWdqREpwSXdxWlpOVGlaZ0lZWDk?oc=5"
+      ],
+      "section": "kolkata_bengal"
+    },
+    "CLUST_0001_000d8522": {
+      "headline": "Pics: Visited the auto show at South City Mall in Kolkata - Team-BHP",
+      "normalized_headline": "pics visited the auto show south city mall kolkata teambhp",
+      "first_reported_at": "2026-12-18T08:40:11+00:00",
+      "last_updated_at": "2026-12-18T08:40:11+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdmZ2X1A0cy0xUVhHczZvejJDdXY3UExRdkJJVTJwZUEzMlFVSXptNmI1RXVQdm55UWtOQVUybWpDZGZyaEFHTjg1ZlRpN3UwSDV0dG1RTFVNMHQ0V3FuSk8tQnQwSzdBQ1lVZUZkaEF1VVFqUGtWU2VOMFBGbjZkN0lR0gGHAUFVX3lxTFBwNFlUNU5rNlNYYmxCOXNhTmdETTlBSXFKY3hUb2pDUW9oUVR3cV9uZzZpM3p1RUpzZ0h1YVNBTUE0cERsNHlLMFJkVWZLa0ZSekpBRnlUOUZtd2tzU1ZQUW1ldmJnb3pGakJDMlZtTVNwNGwzelljeTMxd2FUUDhCRTRGQVJuUQ?oc=5"
+      ],
+      "section": "kolkata_bengal"
+    },
+    "CLUST_0016_b0c8f1be": {
+      "headline": "Diljit Dosanjh\u2019s \u20b91 Crore Audemars Piguet Watch in Kolkata",
+      "normalized_headline": "diljit dosanjhs crore audemars piguet watch kolkata",
+      "first_reported_at": "2026-12-18T07:39:34+00:00",
+      "last_updated_at": "2026-12-18T07:39:34+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTFByQUc4b2hMdHg1RDJrckF3RnZWYnRMQzRXM1ZPYXQ2RFRLbEFfS0pDNEpXZkR1NGNkZUV4X1Q5Z2pDTTFlcjJ2V0JhVW03RjBKMTkyUWVLRWMya2lxemZCbFN2d2stNGlDa3pKaEwtWEFRZHBGNVpZ?oc=5"
+      ],
+      "section": "kolkata_bengal"
+    },
+    "CLUST_0004_f9908832": {
+      "headline": "Kolkata Metro adds late-night trains for Diljit Dosanjh\u2019s Salt Lake concert tomorrow",
+      "normalized_headline": "kolkata metro adds latenight trains for diljit dosanjhs salt lake concert tomorrow",
+      "first_reported_at": "2026-12-18T07:33:21+00:00",
+      "last_updated_at": "2026-12-18T07:33:21+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZG8yOTg3T1U4RlNYWDRKSUFCNVpqTlZnMDZPWUF6blRQa3U0ZFlqb1R2em1aZnE5RXR2ZmlRdjcwNXhjb3Y5cTJOQXc4b3RnRGdkOEg4Z2preEhtVWo5bUpvZ2dzUEpXUnYyX29sWmxXUThiS2pseHJmMWxwRHliVTJJZ1o2Mk9CaHRXT0ZrZnJvX1F6NGpiTDRaX2ZNVVR4MnBxVW9ZN2NpRmpkVXZ3dDV1dm9abVRWa1VvYXgtM09xS3ds0gHLAUFVX3lxTE9HVmNUSF9oZlA2amVZcWNHaWxsazlfbllSdG1VaDEyVHliMUpYdVV1b2dkWmIzbkxBNTJvTWEzQXRvc1Z2a0NmcU05UEpiZTBhNXBWamM2WGVEWFFoTGtCaUxrTGUxRk1EYmFEYXVuRHUwMU8zYWxVY05QMVVIeWVsZ2pLd2hPYVdQb2dtaF84dkFyclN4elFYQjFnUVRwWlZzZzZvWjNqQ1lmNFp6VFhaSm84cVUydEtDSllPcVM4MGZsbWs1M29VRDBZ?oc=5"
+      ],
+      "section": "kolkata_bengal"
+    },
+    "CLUST_0017_0a17c1b4": {
+      "headline": "KIFF show on Bengal\u2019s gift to cinema",
+      "normalized_headline": "kiff show bengals gift cinema",
+      "first_reported_at": "2026-12-18T06:26:49+00:00",
+      "last_updated_at": "2026-12-18T06:26:49+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTXNDX3U5dFg4UTUwQTZ1d3JYOU5IZE5UMTVIajlVdDRNa1p3QkY5WGxkdUNvU21EQTdlNFpIaExuaUJLMEpoSmpLNndoRDJ6SVNUdE03N2pxaUdHa2s5b3IteGhHazFaRGgwLTBVZmNsTmV6amphVGdNQ2NvbFJmLVM1QUtzbXBkZmtIWHZPZUgwaU9sQjFCZUl0cmZlbWVseklz0gGoAUFVX3lxTE9hbjdoVW1CNWY4QXYzLUstaW1lUWtIV25kT2JGZHp5QVA3aHNSNDE2MHRLTHkwdXlvYzVnZ2UzUjhUTjNEanhkQXdHaGZxLUItaDlfcDduVmV1elV6Y0tENkI1QklocXBlWkc0OWF3Z3FURDNkdElLLXJaekRLMGNydkwzUkExRXZDQ1dxODlESnlYNGo1MENaZ05QTTFQM2lQbGFTZ0dwRA?oc=5"
+      ],
+      "section": "kolkata_bengal"
+    },
+    "CLUST_0006_9ade8b61": {
+      "headline": "Kangana Ranaut's Jamdani Saree At Kolkata Film Festival Celebrates Bengal's Weaving Legacy",
+      "normalized_headline": "kangana ranauts jamdani saree kolkata film festival celebrates bengals weaving legacy",
+      "first_reported_at": "2026-12-18T06:25:14+00:00",
+      "last_updated_at": "2026-12-18T06:25:14+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVHBXVFI5M2lyM0Jxc18wbVdDeU9WMmluMnh1M25iRkRhMEtsWlNfZE40a1ZZcVdfcXZVVTQyMUNlV29FYWV0dGRfVlZrQ0hfbVlWLWpJS2pmZGVNbXZMNFp4bVJLU0dGQVFlOGNiLWNJRk1NN2M2eEZSR2FXVS1MX0VPWGpUY1pGbnVJeGs3YjdlM0hsTjVINWlnX2lyd2Z2U1VYempHVlhBWWtjZW9KcVNBcm0yZmhuYmxwWmJKWnJCUV9fc1NF0gHPAUFVX3lxTE1sVlFUeXZZcjc4cWRpZGdxR0VCUmh0THI5MGhJR3hrYWxuTnVObF9lV0RZMnIxbFlaa1pwTkdfWDR0Z0xEdmlPVndsQWczZTVLTnhSNHRiM2VRQWRwSVp5QnUxRENDYVh2aml6T3VuZHVVVGdRLWZGRTRGRXdQVEpuRkdjcnFiZWVvaTBzdVpITUpwb1dtZE5wZm1rVFljYkF2TGszV1VPcGRDOGM2WVZkQVBPNVBKaGxCOWlUTU9US04tNk9WLUgxNE1sRDhVTQ?oc=5"
+      ],
+      "section": "kolkata_bengal"
+    },
+    "CLUST_0046_664fd1b3": {
+      "headline": "Grabbed by neck, bitten: Pak media tycoon Salman Iqbal accused of raping woman at US hotel",
+      "normalized_headline": "grabbed neck bitten pak media tycoon salman iqbal accused raping woman hotel",
+      "first_reported_at": "2026-12-18T03:18:08+00:00",
+      "last_updated_at": "2026-12-18T03:18:08+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZFZCcjBMMDY3SXdPRjN0enVsc0JVOVJHblAxZEZfcDl5T0tNLXBwQTVCTGs1N3h5V2daaS1RbDUwWWxLbHhqUUpic2ZwS0FOcTNDSnVEbm1wZjN5eDhGdTBzRVlHazQ4N19EQ3pYVEtncHVYOGl2dmNsc0JUTi1MZUw4TDhpNUVWRy1PUFpuTGRYdU5pdlh4LWUtRm94SnZabUZEWVppZFkySXRSMUNCQU5VWTZ0YkR3R0tJbld0WkZZNU8yRHdXLWY5Wlh0Q0pUam5Ra2VpTEt4VVJQanpELUV1Tm1PaXB6anVLeHY2elV1WnF2LWlEVzExY0hOSHpGVG1j0gGIAkFVX3lxTE1GV2l5dGxFbTNYODd2VEpHQzROSzlnd0hKbWdnYW5NSjQ2a0loU3NoZjB3Z1pUMlphc05xemptNHoyVGJxN1J0QTlZc0tRN3lseUtQTGZDTUtGc3d5MlcyaW5QQlZZeWo5OUNOaXNNeWJoODM2d3hXX1c2VTZYTXlrWUplZ1lGa3JhSHVhMGlIVVpyWW54eVoyOUlWeGNuM05tWnN1blVlM3ZGUGJ2MnhpQjhaRTJLdEFfVXNWUTBRZ2cwRnVyWmNRRmJSZWIyRGI5QmlqeGdXN2xLMnY0RHdkaEc1eFNFOVpnYXNfQUZBNms0WFFxWFZ5UEhsUl95VUtvTDBLaFBUdw?oc=5"
+      ],
+      "section": "national"
+    },
+    "CLUST_0011_b33ff550": {
+      "headline": "Meet Abhishek Sharma, a Kolkata resident who named all his dogs after his first Pom Mickey",
+      "normalized_headline": "meet abhishek sharma kolkata resident who named all his dogs after his first pom mickey",
+      "first_reported_at": "2026-12-18T05:12:31+00:00",
+      "last_updated_at": "2026-12-18T05:12:31+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPY1Q0N04xYkhWX2Z0VXhsNDNmMVFpTzl6SnZ5SVpjdm5NYmJNMmNkbjZBaUlCazFMcXNBWVlheWIwUEE2V3JSWUZnSElqdldZUzFmb25ETW9ieE5vV0lSWUZ5R3JORVFJY1R1SWpKR0QwY0VPaUNPN3otRDNzTlVVQjIzOE5kbkhVak9aN3hpZzRjaEgyNlk2ek1MZHpqYXVKUGRUWm5wbTlYMnVWeHZuNEtsQ1UtamVrSENFb2lGVFNYQS1EdGRzUE1xMmkxYk9td0V1WXk4a3lrMjNfSmdpdE5R0gHnAUFVX3lxTE9admwtVlRNQ1RvV2hzZWw1VXBERkpJamQ2OTdCSUNDLVBLU3djOGtfVHp0WDEteXJ6d3g1RnptYmgxZHl5eG4td3NzbjE2OXE5aGxhZzVTX2RNXzNpNFMzMUlHeVlsNy1OakZvRnpDVVU2UC0wTG80dFFXOHg4TTFrZXp1LUdtcW9QMWRGTnRTby0xR0xUVUx1clNIUmdtOGFodnI2eFZBQkFfd0RGSkV4OTF1bHBhVUVKYXJWZ1JBUWQ5QWY0VWdLUGY5U3VZeE5KUWNfWlNSMHRXT21EUGM4RFpfRGNzbw?oc=5"
+      ],
+      "section": "kolkata_bengal"
+    },
+    "CLUST_0048_88768be5": {
+      "headline": "'Who could beat that?' Trump backs Vance-Rubio ticket for 2028 US presidential race",
+      "normalized_headline": "who could beat that trump backs vancerubio ticket for 2028 presidential race",
+      "first_reported_at": "2026-12-18T01:47:00+00:00",
+      "last_updated_at": "2026-12-18T01:47:00+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVFBkejNGU0VhWXJDTW9WSEVJUHlTSlNtNi0ybUdUVUhIM0YteF9CVWZkanFldkpFT1FxUXpudmZnMVZKMExyUmJfLWpScFIxWEhaOWUyMmozeUJrbC16NWZvMlhLVnJORE4tVXV0Rk5IaDVmWDk4SEJrWGQ0VzhTeFBWSkxLWExoaW9FWnFrNXlPU05CZTdjN2tQdU90eGVVX3VDYWxQeS1JTi1CdVBLM3hjWFpYY0tmQUhrb3E1NGJ5YVprRFNyYnV2M1ZXUHhPVVNRSVdGSnZwNFFiR0huaWx5bTYtQQ?oc=5"
+      ],
+      "section": "national"
+    },
+    "CLUST_0047_ed05d601": {
+      "headline": "US military discusses possible Cuba operation as more troops head to Guantanamo Bay: Reports | Hindustan Times",
+      "normalized_headline": "military discusses possible cuba operation more troops head guantanamo bay reports hindustan times",
+      "first_reported_at": "2026-12-18T01:32:16+00:00",
+      "last_updated_at": "2026-12-18T01:32:16+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOekJUeDg5STNMSTFrX1FmZzJ4T2NLTTZGdHc1ZzhfSHNXSHVvbjhCSk92TWNMb1VqVDNVc196cGhTYmpEZXg3YzRXeDRCb29wZTJQU2cyUXUyd3JrbkpvMkozektCUjQteS15dU80dl9fVmRjemVkWGNwLWUySHRGaW0tNGZIcFY1UDMxRHpKV2lmdEhwd3ZYUXZCT2N4SVRLRkhxYm5weW51OTVqc2VPdU9IMXNSb1ctUXc2TUJZT3RGU3FiTFdOQms1QnJaOU5RcFFmbElidVdNLXJMVzAtcTQzWFRSeU5zWWVoeWNfTktGbl8w0gH6AUFVX3lxTE5QVGFyMHhjQ2JyMkF3T0N1dXdTYVJ6VmQ4ZWREZDJVXzNBc1lqWU5VcG9jREVnbjByT1lMb1d0V2NUMHhOYnNya25aOGU4Vm5uTkdoNFVLWl9jdjZVQUhNUW9LY1VWWS1JcjR5OGNkNWg0UlF5dk9uekFQQVZhNXVJUEFFRWF0bWxiSmdqMFpJeWp5alJsWnJpMlZuY2VNbGppVi1oNHcyT3E5QUJpRjJabmJ4dm5LV3dXN3ppalgxdW93bzhsN3AyYXZFSlUwaG5XTlBQM1NaZ0lOcFZzZEpZejR4djR5a0wtVjRyNWp3ZEY0OXJmTWFBNkE?oc=5"
+      ],
+      "section": "national"
+    },
+    "CLUST_0019_2b09eda0": {
+      "headline": "Ekta Kapoor firing case: Saree shop owner held; had surveyed Balaji Telefilms\u2019 office",
+      "normalized_headline": "ekta kapoor firing case saree shop owner held had surveyed balaji telefilms office",
+      "first_reported_at": "2026-12-18T11:02:19+00:00",
+      "last_updated_at": "2026-12-18T11:02:19+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://indianexpress.com/article/india/ekta-kapoor-balaji-telefilms-firing-badlapur-saree-shop-owner-recce-11011566/"
+      ],
+      "section": "indian_states"
+    },
+    "CLUST_0020_ea70c6d1": {
+      "headline": "\u2018India was of Hindus and will remain so\u2026 we need to be unapologetic\u2019: Assam CM Himanta",
+      "normalized_headline": "india was hindus and will remain need unapologetic assam himanta",
+      "first_reported_at": "2026-12-18T10:37:39+00:00",
+      "last_updated_at": "2026-12-18T10:37:39+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://indianexpress.com/article/india/himanta-biswa-sarma-assam-hindu-population-decline-mumbai-11011507/"
+      ],
+      "section": "indian_states"
+    },
+    "CLUST_0021_a3d7fd6b": {
+      "headline": "Jharkhand Minister Deepak Birua, who was airlifted from Ranchi to Mumbai for treatment, dies at 58",
+      "normalized_headline": "jharkhand minister deepak birua who was airlifted from ranchi mumbai for treatment dies",
+      "first_reported_at": "2026-12-18T10:19:30+00:00",
+      "last_updated_at": "2026-12-18T10:19:30+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://indianexpress.com/article/india/jharkhand-minister-and-four-time-chaibasa-mla-deepak-birua-dies-at-58-in-mumbais-kokilaben-hospital-after-his-health-deteriorated-11011456/"
+      ],
+      "section": "indian_states"
+    },
+    "CLUST_0022_7a7ae716": {
+      "headline": "Congress targets PM Modi over \u2018calfskin\u2019 shoes; Rahul Gandhi questions Mohan Bhagwat",
+      "normalized_headline": "congress targets modi over calfskin shoes rahul gandhi questions mohan bhagwat",
+      "first_reported_at": "2026-12-18T10:12:52+00:00",
+      "last_updated_at": "2026-12-18T10:12:52+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://indianexpress.com/article/india/congress-targets-pm-modi-calfskin-shoes-rahul-gandhi-mohan-bhagwat-11011489/"
+      ],
+      "section": "indian_states"
+    },
+    "CLUST_0023_61da810d": {
+      "headline": "Kerala\u2019s twin Catholic priests, already in eye of storm, now face another FIR",
+      "normalized_headline": "keralas twin catholic priests already eye storm now face another fir",
+      "first_reported_at": "2026-12-18T09:39:14+00:00",
+      "last_updated_at": "2026-12-18T09:39:14+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://indianexpress.com/article/india/kerala-twin-catholic-priests-now-face-another-fir-sexual-abuse-kanjirappally-11011391/"
+      ],
+      "section": "indian_states"
+    },
+    "CLUST_0025_72631111": {
+      "headline": "Mekedatu survey, project in Amrabad reserve among proposals recommended by wildlife panel",
+      "normalized_headline": "mekedatu survey project amrabad reserve among proposals recommended wildlife panel",
+      "first_reported_at": "2026-12-18T09:09:49+00:00",
+      "last_updated_at": "2026-12-18T09:09:49+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://indianexpress.com/article/india/nbwl-mekedatu-survey-tadoba-tiger-corridor-amrabd-dindi-reservoir-11011393/"
+      ],
+      "section": "indian_states"
+    },
+    "CLUST_0026_8ced0510": {
+      "headline": "Ahead of UP polls, CM Kamal Yojana for women gets Rs 60,325 crore push",
+      "normalized_headline": "ahead polls kamal yojana for women gets 60325 crore push",
+      "first_reported_at": "2026-12-18T09:09:28+00:00",
+      "last_updated_at": "2026-12-18T09:09:28+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://indianexpress.com/article/india/uttar-pradesh-second-supplementary-budget-2026-27-yogi-adityanath-11011327/"
+      ],
+      "section": "indian_states"
+    },
+    "CLUST_0027_ee301213": {
+      "headline": "\u2018Demonic forces\u2019 watching Hindu rise will meet their end in India: RSS chief Bhagwat",
+      "normalized_headline": "demonic forces watching hindu rise will meet their end india rss chief bhagwat",
+      "first_reported_at": "2026-12-18T08:02:49+00:00",
+      "last_updated_at": "2026-12-18T08:02:49+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://indianexpress.com/article/india/rss-chief-mohan-bhagwat-world-hindu-congress-vishwaguru-11011253/"
+      ],
+      "section": "indian_states"
+    },
+    "CLUST_0028_8d357633": {
+      "headline": "At Hindu event, RSS chief\u2019s line on \u2018apology\u2019, Assam CM\u2019s on population",
+      "normalized_headline": "hindu event rss chiefs line apology assam cms population",
+      "first_reported_at": "2026-12-18T07:28:55+00:00",
+      "last_updated_at": "2026-12-18T07:28:55+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://indianexpress.com/article/india/rss-chief-mohan-bhagwat-on-sanatan-dharm-himanta-world-hindu-congress-11011208/"
+      ],
+      "section": "indian_states"
+    },
+    "CLUST_0029_0cad7942": {
+      "headline": "A life spent fighting for Adivasi land rights, a death that has left Madhya Pradesh angry",
+      "normalized_headline": "life spent fighting for adivasi land rights death that has left madhya pradesh angry",
+      "first_reported_at": "2026-12-18T06:31:15+00:00",
+      "last_updated_at": "2026-12-18T06:31:15+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://indianexpress.com/article/india/madhya-pradesh-adivasi-activist-murder-11011071/"
+      ],
+      "section": "indian_states"
+    },
+    "CLUST_0030_3feef4c6": {
+      "headline": "Environment Ministry eases afforestation norms for faster processing of clearance proposals",
+      "normalized_headline": "environment ministry eases afforestation norms for faster processing clearance proposals",
+      "first_reported_at": "2026-12-18T04:56:31+00:00",
+      "last_updated_at": "2026-12-18T04:56:31+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://indianexpress.com/article/india/environment-ministry-afforestation-norms-faster-processing-clearance-proposals-11010882/"
+      ],
+      "section": "indian_states"
+    },
+    "CLUST_0031_9fca7eee": {
+      "headline": "India News Live Updates, 18 December 2026 | Third accused in Ekta Kapoor firing case arrested in Thane",
+      "normalized_headline": "india news live updates december 2026 third accused ekta kapoor firing case arrested thane",
+      "first_reported_at": "2026-12-18T03:40:45+00:00",
+      "last_updated_at": "2026-12-18T03:40:45+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://indianexpress.com/article/india/india-news-live-updates-18-december-2026-delhi-mumbai-lucknow-weather-fog-modi-asansol-mine-punjab-up-elections-breaking-news-11010817/"
+      ],
+      "section": "indian_states"
+    },
+    "CLUST_0053_e13fa845": {
+      "headline": "Watch: Bedridden Indian Woman, 82, Uses ChatGPT Skydive To Make WhatsApp Calls, Order Groceries",
+      "normalized_headline": "watch bedridden indian woman uses chatgpt skydive make whatsapp calls order groceries",
+      "first_reported_at": "2026-12-18T09:18:34+00:00",
+      "last_updated_at": "2026-12-18T09:18:34+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa19BODgyR2ROTlU1N3pGYU4xUXExN2xjU0Z6cnRQcEVOOXNxanJFSEUycEh0QU1WR0o3WHM4R0VDOXloQXAwcmxKZHp6YjJETkd5Z1JUV250NVc1Qkx5Q3FqMHBkYUNZV3BVc2o0YnpQbC0yenZKMXJ3a2p3REhXYWJVOFFMMmRwbzRtOFJ5MlZVa19GMWN1X1NkSWdsMFRGQXAwLTZ0WlBVWkJZQWktcG1uUW5aQk9QMGZiMnRlS2hnSlNLMlRaQQ?oc=5"
+      ],
+      "section": "national"
+    },
+    "CLUST_0041_ec044c6b": {
+      "headline": "Waiting for your reply: Rahul Gandhi has a question for RSS chief on PM's US tour",
+      "normalized_headline": "waiting for your reply rahul gandhi has question for rss chief pms tour",
+      "first_reported_at": "2026-12-18T08:34:04+00:00",
+      "last_updated_at": "2026-12-18T08:34:04+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa09kQ0dLWU5sanozNzJLeE1LZmV3QWU3WngzQ1NrR29ldmxWcGZya3VKWlgxMlVHR29Hd3hsWUxVcng1eXVMNS1wZE8zRjdidURIR2x0WW0yVXN4Rkx3UmxhRG1JZVYwTFpUTTdSVFFDVUJ4TU55VkpYbGRORXYzVDVGWWtWRV8xc3BHaVlSZi1ueEphempUQkJQY3VrSjE4SnV4a2JjRWRGS0lQd2JKUXN3Y09BTXNmeDZfZE5yMmZUY19wemVnWtIBzgFBVV95cUxQRkw1S0o2blhuQWpOSlhFM2Z1bzBUak9zWC1XdmRQYjVqVDdyTnIxQmVOa3gwQUNiQVZnX0hPbVBTYi1XNEpxcnVoUnhITGZ2RlJWUW1YZG44eTFuUUVtOVVQUklzM1JybTFKWkN1cmZMaFZjVVNGZDZUb2xsdnlDRXZseXJMQWV6bzVzTXlYR2N4ckJXSzk0c3lBaG5IbjlFeWlaamxsOV9ZYU5KaDJDNUhyWXlncEI2Vl9TNllUUzVZOWNaSy1vTjBER1hPdw?oc=5"
+      ],
+      "section": "national"
+    },
+    "CLUST_0044_a625a57e": {
+      "headline": "Andhra Woman, Lover Plot Husband's Murder By Electrocution, Power Cut Saves Him",
+      "normalized_headline": "andhra woman lover plot husbands murder electrocution power cut saves him",
+      "first_reported_at": "2026-12-18T08:15:12+00:00",
+      "last_updated_at": "2026-12-18T08:15:12+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaFhKRDM4Q0l6b2tzS2g5ZFo5QVhIemthcDBFaFU3WmR3MThqZEx0dURlX3NHRzR0OS1NbzBRcUNOUGFrSFIxdW02Vk80dEYyVVN1M2xTN0NBSUhfQnVmNXRyT1BLenhGcVE2bTVlRUtoMVZfaWVzR1U0QlNJWlM5TEc0c3AzSTRtdXpyUXZWT1ZOU1lMWmVQQUxqQ2xpZENpRW9KcjM2YkNTRTctZnFnN1dCTEx5aGRN0gHAAUFVX3lxTE5wV0hRM0E3ajlUOVo4YzR1OUcxcFB5dDN3U3hWSzg4VTJ3ZkNaU0ZhTGtoeElONVo4Uk41aFVxR2hpSGNzbE5aQ2FvcTVWUUZoYkdJd1pHeDN6aEFJVDFiX3Q5eXE1aGhlZWlDaTFyYV9QRGIxRjdjdEdNX3JVLVFBNTh0bUxGelRrR2VTX3VudHZRdGlfbVBhQUt1aGpXd2d2YktLOW82OFZNVEtmR1JBem5fcDlKeEdLamd1ZlM1NA?oc=5"
+      ],
+      "section": "national"
+    },
+    "CLUST_0050_8467a6a3": {
+      "headline": "Mercedes-Benz cuts imported car prices by up to \u20b965 lakh following India\u2013EU FTA",
+      "normalized_headline": "mercedesbenz cuts imported car prices lakh following indiaeu fta",
+      "first_reported_at": "2026-12-18T08:14:17+00:00",
+      "last_updated_at": "2026-12-18T08:14:17+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZEtMc2o1dUVFaUZ1QTJuWXhwbk5EVk5PNzhWem9SUW50ZkI0MkNmaW9DQlBJQS1heDFsVWQteEJwVkUyRUlEeDd5SWtPUzZfejB3c0hEYmJmbEF1Zkx5cXVwZ3NuTFdpVHRiWlhmaHpCNk04V1NTcWJjcEZVUEFXUUcySHp2WVZOX2dYTTRyTm4wOWVoRWVZeG9DTDBHUFBReEhUR1REZmZkN01Hd1pjZFhqendiUno5Y09GUFdXV2g0bUFfejZjYUNScGxVVFRJdlJiVkRR0gHcAUFVX3lxTE1WWDBQbk5yVDRJaHlMN3F5RWRxY3VmLXZERTF4bHFsbHM3LURhLVRxWloxNFEzWm14eGFnZFdzUDZyVHJrOFE5Rm1zeDFqZUs4SHc0ZXFEbzZFUkdXUUI5ajA5ZUpzRE5SVS1OOVlUZ1BHbHNqQ01aQjlMeWVSRXY3XzhpOHF6MXdMS096VFFCOUhyTjcxX3hwMVU2S2NPLUlVdl9PUk1BaVlLOUgyclVkamEteUF5Mjh1WFUwZEZYMFBmRnZrU045WjFtZ2VEMU5MQlAxbTlwZFZhcW4?oc=5"
+      ],
+      "section": "national"
+    },
+    "CLUST_0052_6fbfb354": {
+      "headline": "Google Issues Second Emergency Chrome Update This Week Over 'Critical' Vulnerability",
+      "normalized_headline": "google issues second emergency chrome update this week over critical vulnerability",
+      "first_reported_at": "2026-12-18T08:05:00+00:00",
+      "last_updated_at": "2026-12-18T08:05:00+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TMGs0V0RlTkFhOWdITlliRFhvdk5PeldzenZ4MnBwallDN2V0U0RnMEQ3ZmM0NkpUWHRFTmVSTlJvLVJUb3JuM2thM00wVGo2WHI4SDhLSjdxS3dqcEVwdXQ1Z1kxTlc4S3QyandfSzVVUUpkNGc?oc=5"
+      ],
+      "section": "national"
+    },
+    "CLUST_0056_90d84c40": {
+      "headline": "Nagarjuna clarifies remark about buying Tabu a house: \u2018Netflix is using it as clickbait, she was doing a",
+      "normalized_headline": "nagarjuna clarifies remark about buying tabu house netflix using clickbait she was doing",
+      "first_reported_at": "2026-12-18T08:03:00+00:00",
+      "last_updated_at": "2026-12-18T08:03:00+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMivgJBVV95cUxNODRLSzlYdWItSDFMZ0N1TERCY2dVVnFxRXplTXpWRk9vM2U4QWd0aldfVFk5dE5xTlBtbkVhRGtFcm9ONjdtVlBvRm1pSWJJSHliRFZGTjBJdVNEYjdSbEg3SUk5Q3BQaEJmV0F5XzFkZ2poX2RiUkpMOG9OeHp1V205WTluWkE0OGhsR0NuZ2NnY3ZHTjNLcTR4b3kwU19ld0kxT2xtekF3dGdEZjdGc0RDZUtnZ2o2REVuYzEtX1hKQUhUWWl0eFU4S0d5akUxSXRhSFNiWFpmMnNFZExsN1lBR3pJWEhZTTdZSnRaZVcxd1h2MjNKd0RfLXN4c1BPaHcwTlY0bFVWMDV5dm1LbDJCbDJodWRSeDI1WUM3R3o1dVVfTEltTjJQTGt1MEgzSjB1aldTWno3bURNUUE?oc=5"
+      ],
+      "section": "national"
+    },
+    "CLUST_0055_fa9f4893": {
+      "headline": "'Golmaal 5' trailer out: Akshay Kumar's villain role, Ajay Devgn's 'bolo zubaan kesari' and Rohit Shetty'",
+      "normalized_headline": "golmaal trailer out akshay kumars villain role ajay devgns bolo zubaan kesari and rohit shetty",
+      "first_reported_at": "2026-12-18T07:40:00+00:00",
+      "last_updated_at": "2026-12-18T07:40:00+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPNVp0cGI5b0ZnRXJ6MXVwLWIzNEh4V3RiTGhKTE1KM3ItUUNHVkFxSnNIRlY0d0NhQTRyMjJmR2VnU0MwMERURnI5MktRc3ZHZTMyTEVzRUtaWmh5R05hLW4xdUVudGF4d2NtbUxDUzYzVEVxVWNjMG94dTIyajVnRUZySGl6WGtjbnFTMm1fQ29walJfejBmZm1fc0dBV3NHemo3bGNyVkJlZ3VxQWtnc2RpUm9tNUZSTEsxaFZZSnRYZkxkVkhWcFpPMlk1dGVlOTFrcEdCZUViUk1RWmh3LVFycktIN0s3V01lY0ZnRHdEa0QzbE5zMklvRnllQTYzbngyZ01ybjZKMy1kLU5ZUkpJY040MVRYV0I2NlFEcS1Ib05kYUdicHFGQW1oQTJsRFN2bUJUeWRmaE1ZVDJIeXpR?oc=5"
+      ],
+      "section": "national"
+    },
+    "CLUST_0032_d0ef0d44": {
+      "headline": "Chhattisgarh CM Vishnu Deo Sai claims protesters came from 4 states. Congress has a question for him",
+      "normalized_headline": "chhattisgarh vishnu deo sai claims protesters came from states congress has question for him",
+      "first_reported_at": "2026-12-18T01:20:31+00:00",
+      "last_updated_at": "2026-12-18T01:20:31+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://indianexpress.com/article/india/chhattisgarh-cm-vishnu-deo-sai-protesters-vandalise-assembly-came-from-4-states-11010617/"
+      ],
+      "section": "indian_states"
+    },
+    "CLUST_0033_92abcf56": {
+      "headline": "Man vs nature? Or a misunderstanding? How a bird video landed a tribal vlogger in jail",
+      "normalized_headline": "man nature misunderstanding how bird video landed tribal vlogger jail",
+      "first_reported_at": "2026-12-18T01:10:35+00:00",
+      "last_updated_at": "2026-12-18T01:10:35+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://indianexpress.com/article/india/how-a-bird-video-landed-tribal-vlogger-in-jail-11010604/"
+      ],
+      "section": "indian_states"
+    },
+    "CLUST_0034_9f34986f": {
+      "headline": "Four months after mega stir, students back on Ranchi streets; several detained",
+      "normalized_headline": "four months after mega stir students back ranchi streets several detained",
+      "first_reported_at": "2026-12-18T01:00:42+00:00",
+      "last_updated_at": "2026-12-18T01:00:42+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://indianexpress.com/article/india/jpsc-jssc-maha-andolan-students-detained-bjp-slams-hemant-soren-government-11010600/"
+      ],
+      "section": "indian_states"
+    },
+    "CLUST_0051_adafd90d": {
+      "headline": "PSU bank stocks rally up to 3.5% on proposed FDI limit hike to 49%; SBI among top Nifty gainers",
+      "normalized_headline": "psu bank stocks rally proposed fdi limit hike sbi among top nifty gainers",
+      "first_reported_at": "2026-12-18T06:26:55+00:00",
+      "last_updated_at": "2026-12-18T06:26:55+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPV29IZWk4Mm1hSFR3SVlsY2VPV3hVaHpFYWduZ2FYcFJTQ2ZiUkFfVDhNeVBrSWdpb21Va1hVOXdIWDRXSWRJbHJOM1Axc29ZbmcxRTZmMU93bTJGb25Xb0QtUHBRZE5qc3JfWVoyRnlwdXNXLWdZWTl5Wk11clBzdVJwc2NqeXQ1X3NLWnJubldCQWFaMDYyNzJjSHVBcFcxLXR3Nndwc0FkeGo2ZS1NOWxEd2ExQ3o0YUl4MHp3bzcxbVZrTEtJT2t1dWp2YmwxU3pBYXhuQk40QWtzTkRqaWtMY0xHbDdvQVVET0dR?oc=5"
+      ],
+      "section": "national"
+    },
+    "CLUST_0042_f9cedf8b": {
+      "headline": "Bilkis Bano Case: Supreme Court Dismisses Convict's Review Petition Against 2022 Order Upholding...",
+      "normalized_headline": "bilkis bano case supreme court dismisses convicts review petition against 2022 order upholding",
+      "first_reported_at": "2026-12-18T06:25:51+00:00",
+      "last_updated_at": "2026-12-18T06:25:51+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUHh5Q0IwS3lfalRRZlJITnVYMnNUcDdQa0hIRnI2R3JqVnV0U0F0UUFoNy1sV0gxYWFTdUhwYWRmd0xhb3VTZU10TGx5TjBOaGdHX2VaQTRtUHAwa095aXByRTRlRDdYQmFtN09xSXM3d0hFTGRLeU1USWNCZElONW1pMzdySFM1b3Q0Sl9FWTNMczJNbkQ3RVEtY2FMYjBmaXl5UlR4V1lwaEE1Z2E0YzY4SVJrSnRKZF9vNkxBU3pKbVh3b3ZaMWJNR1lVcGU1aF91ZjVKc0dvZlZVQmVBQdIB5gFBVV95cUxPVFpWSUFtaVpVYm1lUUp2ZHpsZVE3ZGw2aFFIcXRZaXF0ZzBSZEJjc3pBSnlrdWFoSXpESllXLURaTjdtYTh4b2dFRHB5Nmk3dE9LaHZPY3NTVUotb3htYTFyNEd0ZjAxeUkzM2F3LThybGFjdnhuR0xhUERSQl9rbWh3NmtVQmJaZzl5NEw1Z3VLUUlUMktTbC1xN2c5OHlua2p2NHpRUEkxN015ZXlWM0wzY0JjOVNFTzJDTnp2Z1hFWDU4UWJ1dG1La0VqeDdPNEpzSG14emRGdHFmZC05SkdtM3pidw?oc=5"
+      ],
+      "section": "national"
+    },
+    "CLUST_0043_e38a21fc": {
+      "headline": "6 Bullets Fired At Guru Randhawa's Ancestral Home In Punjab's Gurdaspur, Probe On",
+      "normalized_headline": "bullets fired guru randhawas ancestral home punjabs gurdaspur probe",
+      "first_reported_at": "2026-12-18T04:46:43+00:00",
+      "last_updated_at": "2026-12-18T04:46:43+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ1JpeHpJRVAzVlVOUXhud0c0YUc2cDAzaVlwUkZvRUJpeG1KQnRsTFZyLUlHb21LaGMxakVJT20zX3V4Z3BIOEV6eWsya1pJekRnT0ZwV1VnaTRRS3VaNFJQZ1dIQXgzZ214VkgtZzR1LWxSdFRDY0UwTTdDUHFvYVlZdnEybFRRYnFNWE4tUW1ZVi1kaWNDUmxJbnNMVDZGNktOWnc4TDF1ZXNWdGxka2hJbHRlY09UaDl6VG9fNUctSTE1?oc=5"
+      ],
+      "section": "national"
+    },
+    "CLUST_0049_b158d160": {
+      "headline": "Atomberg shares extend listing gains to 49%; should you buy, sell or hold?",
+      "normalized_headline": "atomberg shares extend listing gains should you buy sell hold",
+      "first_reported_at": "2026-12-18T04:31:11+00:00",
+      "last_updated_at": "2026-12-18T04:31:11+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiggJBVV95cUxOd1AzVDVIN2ZsMmhPWTV4S01VRXNoMWRWeC1sRHBMajdPVFgySEpNaUNQSVR0TTJzdERKTUNfWHBsQ3lpZTZ6SFZVaDlISllUSWs3SnkwN0xpcnlmN0wxelBsaER2X3RVMzNDODJVRjZqeTZnaGkxaVFpdnVvRlVXZGh3Q1hoYS1rMVVoZGZuaURwcG05M0Q4QWxmVW9YV055QmdHY2pkb2JjME52aXpvOWpmeHJfQWZuVjJtSWlwUzhkSnBDclBVOTdrbXA2TWRHUzlBc3NHaDF0blRBMEtmUktYRWc4ODZHVWlkWVVKRHBvQzUxTlJkUGlnQ2x1MEZsVkHSAYcCQVVfeXFMTlltcWN4Qkw1NElrNEVkWkJKZDBWWGV1SkV5b1NHMUtacVczNE5vWmExWDE1S0JpTmRNc2NUb0tyajdiOXgwRkFmS215ZldlTHRrSE50dHktRU1DMVRZT2V5dG16REJiSVF1VnJvQnJnTHdYVEgyTmYzeDRydDI3ZmkyT0lHWVNDOEllZkNHLVdrS1Q3UTFWOGZ1Um11NEJJNjNrMDRfWkVqMWV3QWt4U0thRkJnc0lXa1J4MTByTmF1WW9uZlExVnNRWDlUWEhzb0xaZWZlZWFKS1RUWUtScFZucUJoczdSc2lObHRwWlQxZFF4NzlsNldwTVBSYkNjT2Ftb0ZRSDg?oc=5"
+      ],
+      "section": "national"
+    },
+    "CLUST_0035_515966cc": {
+      "headline": "Bangladesh PM Tarique Rahman\u2019s India visit back on table, efforts on to calm waters",
+      "normalized_headline": "bangladesh tarique rahmans india visit back table efforts calm waters",
+      "first_reported_at": "2026-12-17T22:30:01+00:00",
+      "last_updated_at": "2026-12-17T22:30:01+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://indianexpress.com/article/india/bangladesh-prime-minister-tarique-rahman-visit-to-india-11010623/"
+      ],
+      "section": "indian_states"
+    },
+    "CLUST_0036_70b0f66a": {
+      "headline": "Mahua Moitra once asked me to join Congress: TMC MP Kirti Azad",
+      "normalized_headline": "mahua moitra once asked join congress tmc kirti azad",
+      "first_reported_at": "2026-12-17T22:08:40+00:00",
+      "last_updated_at": "2026-12-17T22:08:40+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://indianexpress.com/article/india/mahua-moitra-once-asked-me-to-join-congress-tmc-mp-kirti-azad-11010630/"
+      ],
+      "section": "indian_states"
+    },
+    "CLUST_0037_b637e60e": {
+      "headline": "Modi meets Belgian King day after strategic ties pact",
+      "normalized_headline": "modi meets belgian king day after strategic ties pact",
+      "first_reported_at": "2026-12-17T21:58:35+00:00",
+      "last_updated_at": "2026-12-17T21:58:35+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://indianexpress.com/article/india/modi-meets-belgian-king-day-after-strategic-ties-pact-11010632/"
+      ],
+      "section": "indian_states"
+    },
+    "CLUST_0060_e0ee9b71": {
+      "headline": "Debt, visas and a ticket home: India\u2019s study-abroad graduates return home",
+      "normalized_headline": "debt visas and ticket home indias studyabroad graduates return home",
+      "first_reported_at": "2026-12-18T10:38:13+00:00",
+      "last_updated_at": "2026-12-18T10:38:13+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOamJva3JUVE1OclBFa1g4dnpWUFhDc2NBTk5qYjdYRVI1eUQ4Y1pCV3NxbTBCcWdrbjFrZjcxOTFRMEVRN1pQdXphZEUwaU5uZTRiLUp4b0s0OFZWdDg3S25IV1d2Z1RkUWVFd2NxYWdYdjYwd250YkoxeG5DcnJZY0FUWGJINGZSekM5VV9ra2VORXlPT0pnaXlTRVRDSG85bU1udGxpNE5rcGJnWVVEOGpCYzNpRDVDZWlKM1pWc3FvY0HSAcoBQVVfeXFMTTJKR1dQYkVuWGtUT21HY2dBU29RbVNSR0dyM0Fna29hX0ZCMVR3WDdod3Rld290Q0d0SGtJYUNVNll4b0N2WkdfOXh6MlQ0UVFLeXFTNjBBd1QxVDdGUGVjUDBvUWRIV3JHNTJyU3RHU0FXNlFIVzR2THh2cHVPTjFEWmlWQ3ViX1liSWJ5TE1Hcm13aHZZSlN5VjNoSXZ6UWNsRHRsQzNyUXRkeXZKR29oQ2ptMHExazd0NUM1X1FTaC1wSTMwX1V3dw?oc=5"
+      ],
+      "section": "global"
+    },
+    "CLUST_0073_e7208f6b": {
+      "headline": "IAF clears Tejas Mk1A for induction, first five jets likely by December-end",
+      "normalized_headline": "iaf clears tejas mk1a for induction first five jets likely decemberend",
+      "first_reported_at": "2026-12-18T11:32:52.604765+00:00",
+      "last_updated_at": "2026-12-18T11:32:52.604765+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://www.google.com/search?q=iaf"
+      ],
+      "section": "trends"
+    },
+    "CLUST_0074_3c144516": {
+      "headline": "Kerala lottery Suvarna Keralam SK-82 result today 18/12/2026: \u20b91 cr first prize for RZ 810864 | Check complete list",
+      "normalized_headline": "kerala lottery suvarna keralam sk82 result today 18122026 first prize for 810864 check complete list",
+      "first_reported_at": "2026-12-18T11:32:52.604765+00:00",
+      "last_updated_at": "2026-12-18T11:32:52.604765+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://www.google.com/search?q=prize"
+      ],
+      "section": "trends"
+    },
+    "CLUST_0075_31ebe76a": {
+      "headline": "Kirti Azad defends vote on delimitation-linked women\u2019s Act, questions Mahua Moitra\u2019s conduct",
+      "normalized_headline": "kirti azad defends vote delimitationlinked womens act questions mahua moitras conduct",
+      "first_reported_at": "2026-12-18T11:32:52.604765+00:00",
+      "last_updated_at": "2026-12-18T11:32:52.604765+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://www.google.com/search?q=mahua+moitra"
+      ],
+      "section": "trends"
+    },
+    "CLUST_0076_e2d2aee2": {
+      "headline": "Sensex declines 383.74 points in early trade; Nifty down 101.25 points",
+      "normalized_headline": "sensex declines 38374 points early trade nifty down 10125 points",
+      "first_reported_at": "2026-12-18T11:32:52.604765+00:00",
+      "last_updated_at": "2026-12-18T11:32:52.604765+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://www.google.com/search?q=sensex+moneycontrol"
+      ],
+      "section": "trends"
+    },
+    "CLUST_0077_7fbe969e": {
+      "headline": "\u0d1c\u0d28\u0d2a\u0d19\u0d4d\u0d15\u0d3e\u0d33\u0d3f\u0d24\u0d4d\u0d24\u0d24\u0d4d\u0d24\u0d3f\u0d7d \u0d2e\u0d41\u0d28\u0d4d\u0d28\u0d47\u0d31\u0d4d\u0d31\u0d35\u0d41\u0d2e\u0d3e\u0d2f\u0d3f \u0d1a\u0d32\u0d1a\u0d4d\u0d1a\u0d3f\u0d24\u0d4d\u0d30\u0d2e\u0d47\u0d33; \u0d21\u0d46\u0d32\u0d3f\u0d17\u0d47\u0d31\u0d4d\u0d31\u0d4d \u0d2a\u0d3e\u0d38\u0d41\u0d15\u0d33\u0d41\u0d1f\u0d46 \u0d0e\u0d23\u0d4d\u0d23\u0d02 13,152, \u0d2e\u0d41\u0d7b \u0d35\u0d7c\u0d37\u0d24\u0d4d\u0d24\u0d47\u0d15\u0d4d\u0d15\u0d3e\u0d7e 830 \u0d2a\u0d3e\u0d38\u0d41\u0d15\u0d33\u0d41\u0d1f\u0d46 \u0d35\u0d7c\u0d26\u0d4d\u0d27\u0d28",
+      "normalized_headline": "\u0d1c\u0d28\u0d2a\u0d19\u0d15\u0d33\u0d24\u0d24\u0d24\u0d24\u0d7d \u0d2e\u0d28\u0d28\u0d31\u0d31\u0d35\u0d2e\u0d2f \u0d1a\u0d32\u0d1a\u0d1a\u0d24\u0d30\u0d2e\u0d33 \u0d21\u0d32\u0d17\u0d31\u0d31 \u0d2a\u0d38\u0d15\u0d33\u0d1f \u0d0e\u0d23\u0d23 13152 \u0d35\u0d7c\u0d37\u0d24\u0d24\u0d15\u0d15\u0d7e 830 \u0d2a\u0d38\u0d15\u0d33\u0d1f \u0d35\u0d7c\u0d26\u0d27\u0d28",
+      "first_reported_at": "2026-12-18T11:32:52.604765+00:00",
+      "last_updated_at": "2026-12-18T11:32:52.604765+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://www.google.com/search?q=\u0d1a\u0d32\u0d1a\u0d4d\u0d1a\u0d3f\u0d24\u0d4d\u0d30\u0d2e\u0d47\u0d33"
+      ],
+      "section": "trends"
+    },
+    "CLUST_0078_87618f21": {
+      "headline": "Viral Topic: \u0c97\u0c82\u0c97\u0cbe",
+      "normalized_headline": "viral topic",
+      "first_reported_at": "2026-12-18T11:32:52.604765+00:00",
+      "last_updated_at": "2026-12-18T11:32:52.604765+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://www.google.com/search?q=\u0c97\u0c82\u0c97\u0cbe"
+      ],
+      "section": "trends"
+    },
+    "CLUST_0079_6528fd9b": {
+      "headline": "Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start",
+      "normalized_headline": "kevin feige confirms avengers secret wars already filmed scenes ahead 2027 production start",
+      "first_reported_at": "2026-12-18T11:32:52.604765+00:00",
+      "last_updated_at": "2026-12-18T11:32:52.604765+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://www.google.com/search?q=marvel+avengers+secret+wars"
+      ],
+      "section": "trends"
+    },
+    "CLUST_0080_2e87a994": {
+      "headline": "IPO Subscription Status Today highlights: APPL Containers at 3.25x, Silverton at 1.91x; Carlsberg India at 0.76x",
+      "normalized_headline": "ipo subscription status today highlights appl containers 325x silverton 191x carlsberg india 076x",
+      "first_reported_at": "2026-12-18T11:32:52.604765+00:00",
+      "last_updated_at": "2026-12-18T11:32:52.604765+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://www.google.com/search?q=carlsberg+india+ipo+gmp+today"
+      ],
+      "section": "trends"
+    },
+    "CLUST_0081_ed07dfa2": {
+      "headline": "\u0b95\u0bbe\u0ba3\u0bca\u0bb3\u0bbf: \u0ba4\u0bca\u0b95\u0bc1\u0ba4\u0bbf\u0baf\u0bc8 \u0b86\u0baf\u0bcd\u0bb5\u0bc1 \u0b9a\u0bc6\u0baf\u0bcd\u0baf \u0b95\u0bbe\u0bb0\u0bcd \u0b89\u0ba4\u0bb5\u0bbf\u0baf\u0bbe\u0b95 \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd: \u0b8e\u0bae\u0bcd\u0b8e\u0bb2\u0bcd\u0b8f \u0baa\u0bb2\u0bcd\u0bb2\u0bb5\u0bbf",
+      "normalized_headline": "\u0b95\u0ba3\u0bb3 \u0ba4\u0b95\u0ba4\u0baf \u0b86\u0baf\u0bb5 \u0b9a\u0baf\u0baf \u0b89\u0ba4\u0bb5\u0baf\u0b95 \u0b87\u0bb0\u0b95\u0b95\u0bae \u0b8e\u0bae\u0b8e\u0bb2\u0b8f \u0baa\u0bb2\u0bb2\u0bb5",
+      "first_reported_at": "2026-12-18T11:32:52.604765+00:00",
+      "last_updated_at": "2026-12-18T11:32:52.604765+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://www.google.com/search?q=\u0ba8\u0b95\u0bcd\u0b95\u0bc0\u0bb0\u0ba9\u0bcd"
+      ],
+      "section": "trends"
+    },
+    "CLUST_0040_699a073d": {
+      "headline": "Iran releases first footage of naval mines in Strait of Hormuz, warns shipping",
+      "normalized_headline": "iran releases first footage naval mines strait hormuz warns shipping",
+      "first_reported_at": "2026-12-18T03:14:20+00:00",
+      "last_updated_at": "2026-12-18T03:14:20+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdTBNZnF1TC1hX29qcGJTZXBtM2EyMHc3SndiSk5CVDF0Y2VzcmpHOHZuYTRjMzJJMFFrWC0zSW1ReHlFaVZnbEx6X1pDc1FPMkZmSEVNWU5LeHZtd2poaDRUWXh6Vkl0bVI0NC1GQldlSG1Lc0twcFNPdmx0Zlhia1RYbUFVVlY3R2JPM3RXUDRacXZhX1ZwNFBhbUh2UUx2RGl1bFNVVnZGczJ6emtTWmViWkZEWFplUkh5cUN5WEc0aHPSAdYBQVVfeXFMUEM3ZGg3dmYtbFJmMW0yTDdZdEFBRHhrMDJ6RGxzQ0RkejBhYkVvNk41VTBuRG1RRzNBUlB4N2JFcW1oZkt4UWJ6TGxXMGdYRHlYeEdxVC1tRWJRMUhQRWE0VGt5cS1MTTdTLUl1Q3NtbkRpRDBOdmZubFF0SF9yZ1VLMk95LTlNeEQ5V2E0ZEFwdmJPTjZXY1N3YUNaUkVHUlRoaG9zQTJNTlhycU1oR013VDM4eHctaUxocHJ6LUw0MXYxblZGRThvVWJ5Sm1IbTZwbnRuUQ?oc=5"
+      ],
+      "section": "national"
+    },
+    "CLUST_0061_d5cf2be5": {
+      "headline": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
+      "normalized_headline": "rightwing pronetanyahu protests turn violent israel arrests",
+      "first_reported_at": "2026-12-18T09:13:11+00:00",
+      "last_updated_at": "2026-12-18T09:13:11+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxObTVpWm81ZWc1REVRaXQ1UDlLTGxwcTJ0aFpFYzg4TWtpRG51MW85VGhQaWtITXhEcW5hb0xoSllJN0NlU3dlSzhldmNlUlRUUjVkdVRJLTVTakREQXRhdXF0VTVKRmNGNjhFNmNibmQ1TVdQMDY1RlVHZFZYMHdyV1dkdEgxUUxDa0J6SXFRYWR4dnExZFJZbjNrc9IBoAFBVV95cUxQUEVQNURud0pJSzRHQjhvOEVlUFNvdWFmNmkwUV9weW9iRnNGdHVnczRyZVY0b2NhSE4wQ0hCZFNWNWhERF8wU1owU1VGSjJNVjQ0VlpIQXpiVE56bHdKQlkzUUlrc2YwNzdmTU5rVWdscHVHdkZhajNOV1dXR1k5ZXNjY0RNaTBOZC1iTjhHdFY1dGJoTi10S1BGeWljbWV5?oc=5"
+      ],
+      "section": "global"
+    },
+    "CLUST_0054_90838af7": {
+      "headline": "'Avengers: Doomsday' Scores Big With Audiences on Rotten Tomatoes: \"Don't Believe the Critics\"",
+      "normalized_headline": "avengers doomsday scores big with audiences rotten tomatoes dont believe the critics",
+      "first_reported_at": "2026-12-18T01:08:00+00:00",
+      "last_updated_at": "2026-12-18T01:08:00+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE5QZHk2ZFByd2NiQmFyV0FqNEczbU9hNjFQdnk4ZTZ1TU1uU1NjMEtpYlNEalMxRFJxdmEtR0FNVUhXYUdTS2VIWlE5V2RhSkhKcTRkOFlIRjl0ci1QdzJrdWFZODNpcUV6eTRJazBsVEc0VGNFYm00MW9n?oc=5"
+      ],
+      "section": "national"
+    },
+    "CLUST_0067_d25d216c": {
+      "headline": "Woman Who Wanted To Turn Gaza Into Soccer Field Is Israel's New Defence Pick",
+      "normalized_headline": "woman who wanted turn gaza into soccer field israels new defence pick",
+      "first_reported_at": "2026-12-18T04:48:28+00:00",
+      "last_updated_at": "2026-12-18T04:48:28+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc280UlNBTC1DWm01X1BzRkFFRjBHNnFsX2FxSUlwOW4zV0V5UUNhLVdETlVuS00tV0Fkb2ctZmlfMlRuQ3FvNUN3OFdKX3V4VGZFUHc0YXZtelU2aDJ0M0tqUVQwb3VPNVp6cnF6NnpoZy1ETVhZbGxWd2VhMkZPX01PSVdjbDdNeE5jZDhLY0JjYjg2X1ExdWtwMDFsNG1rZmR5U0RMQVhOX0s2LWUzSnJ4alR0dHhP?oc=5"
+      ],
+      "section": "global"
+    },
+    "CLUST_0063_28205680": {
+      "headline": "Indian-origin man kills wife, daughter before shooting self in US",
+      "normalized_headline": "indianorigin man kills wife daughter before shooting self",
+      "first_reported_at": "2026-12-18T03:34:00+00:00",
+      "last_updated_at": "2026-12-18T03:34:00+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTVh5STNwLS0zVFo2ZDRsWE55UGYyU0tXcF9vRjljSmxlcFd4WUdoaFQ3WVktLXNnT2plckxhNkd6dnFVSVdqMmdpTXhhTzdLaVpKaVVOVXdHNVhjMlM4cTNnYzc5UDNjRXRUQ0ZJZDBsMnAwSWlHc2t4ZE1QVW9pNGNRY0tMbWFZSHhTTmlTcjZDNlpvdUhXZDgtNl9taUwzbF9KOFZEZHZTSTBjS043YjRWQUPSAbsBQVVfeXFMTWdDYVdzbjgyam9sS1E4YXFJNjkyUXhOeWQ0Qm44UVNoV2JoRENQTDFlZFVNN05URmlENlJFWlVEZmY3R2FrOTAyRDN4TVlQZDJJY1pKNThTalI5czJrSUtxUWRTUEd0bmVTb09hUnZGUEJNQW1wQ2ZKLXNIMEhZR1oxUzhSbHowRDRoc0J6TVlucTlPal9QcHgyU2ZXQVBNUlFoelN2TEtVUzN6cUdaRDYzVThiVUJBM05IRQ?oc=5"
+      ],
+      "section": "global"
+    },
+    "CLUST_0068_8829425a": {
+      "headline": "How do New York\u2019s juvenile justice laws apply to the case of Jacky Liang?",
+      "normalized_headline": "how new yorks juvenile justice laws apply the case jacky liang",
+      "first_reported_at": "2026-12-18T02:43:36+00:00",
+      "last_updated_at": "2026-12-18T02:43:36+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeUdpQU5WSEViampiaUpxMjVtcUFTd2ZTbTkxNWhSSUpYYnB3cE5iQmg3M1RrWU05cFJTeVo4VzNROU5nY1g3ZjRVX2JMZDhyOUpDN0ZnX2FBSDJ0Q1pkWUlpUm8yWnRxX0VaejUxc3VhS3dPdXA5MHNLNUllZWY3eC1qNS03dVFQeURCelJYS05jcExTVkNWUkJOTEZsMEdJZmxyR3QxSlBFY0MzMS03SlprVdIBuAFBVV95cUxPR2ozQkhvVXJORzhSS2tGTnVFNWNkUTlTS0lNWEVnVEptaWhlRnFVZmlOWmVramJ4cEc3STlVQUVYS1NpTE5wZy04LUpPQUctZFk0NjlKb0JmcUlpRmtNYlg3ckJaNHJwYXFRUkVXN1d6ODlxcWpHUDZTQVA1MktkVTFmOFpfd2o5Z0xMeXJmUVJHb05xQUg0MlRFMl91WlJmcXZ5dHJQQ0dOUWR1YjJib1FReUJUSEpx?oc=5"
+      ],
+      "section": "global"
+    },
+    "CLUST_0065_30d8190f": {
+      "headline": "\u2018Enough progress\u2019: US hints at delay in 50% Canada auto tariffs",
+      "normalized_headline": "enough progress hints delay canada auto tariffs",
+      "first_reported_at": "2026-12-18T01:59:10+00:00",
+      "last_updated_at": "2026-12-18T01:59:10+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOemo3cTZSeHB1WWlUaVE2X01reVJTRmJIWGRvcXd5M1BYY1kzcHhYQTRmWkNDZ2E1b2xUY04zT080OFM2VlI1OVd2TGQ3UEhDamFBTjdRWl9kUU1uZzUzM1czbzh2dGVUbmJuNFBPVUpKbkl5UEdhaGhoOWotRWhrVjhJbGZWN1FHaENTSC1uLXRpLTFsRGN0NG5vcHd2bERlaVJtVVpXVXZjVlNIMXZWaXpXckZjaFR4N0RfcW9nUnZZdklMN1BUekFOaElrVThKUHBuWWc1dHF5X2vSAeABQVVfeXFMUGNfRURCcFoxTll1Y3JldlBqU2NONDRQcTdvV0dubnRzbG9KUW9ZY3gxX1VWWDRfQjNHY1llNE9nWkRHUE9DcUYwRUNHTjN6TkhXUmRKeU5DUXFkOFY2NUxaOFZ1QW5XRmxyN2RvdmNMRFlQLVJkV2hETlVIVF82aVlKdVAyXzNqLTFBbVJYWkYxX19seUk5U2RmWG1MT05ucnE4b3ZVTEhxc3BwWDE2VnlOVUtFbGx1ZzV3MmNoX1IxYWxyRVRrNXJCRW1JcVNrVHdqUVA5Zy1oR3dEcjlmX1U?oc=5"
+      ],
+      "section": "global"
+    },
+    "CLUST_0069_c3c253b6": {
+      "headline": "'Operation With Many Layers': Spanish Police Seize 100 Kg Of Cocaine Smuggled In Fake Onions",
+      "normalized_headline": "operation with many layers spanish police seize 100 cocaine smuggled fake onions",
+      "first_reported_at": "2026-12-18T01:14:27+00:00",
+      "last_updated_at": "2026-12-18T01:14:27+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbnRSdUFTazc3bS1xdkhWVExrTFNKM2NPb3VhV3dQLTliT3hCYVc2Znd3MV95RjZ5cG9sNTI3czBod2JHejlBN0dNM1Ruc1ZZTzk5cE5xQjFGUWplZFROWGpFZnRiX3UwVllwb1dMS2F3Q3c4S3NiOFdGNHdnZFk4WkFzeWJURUdsNmJaME82REdrdUJiRUNIX2VxYXY0WnFFOVB6c0VJODJ2dzNqczZuV0RhbTRjWWFWcnhEMFFCMEJnM1hvdUdzWUhR0gHSAUFVX3lxTE1HVU5QaElNNG1EOVpJUXZiTWRjYi1HalRYZzVER3cwdW90R1BKdzBjaFkzZ09pRFk5OXlkTmZyOXJpcDgwcXM4Z0lJQkotcFlFNG45TmVDTjNfS2VRN1huTGdtS056Tk5OUkJxMHA2bGVMLU9aZ2UtcmZ4anpSYWZOT3FFNFc1TlhYaThFMXJwaldXdjk1MFBURUpieVNrUUxRVUNncFRrZmFTRGVIUVlMc2FiTmNGc1hPZ29INGhudkF1bkhzWkRPRmNMbWFBNjZsZw?oc=5"
+      ],
+      "section": "global"
+    },
+    "CLUST_0058_464dbf30": {
+      "headline": "Japan\u2019s diet defence plans",
+      "normalized_headline": "japans diet defence plans",
+      "first_reported_at": "2026-12-18T00:00:00+00:00",
+      "last_updated_at": "2026-12-18T00:00:00+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQVNpV0c3UUxhOEV2ald0WnprSTNZS2Y2V3BIdmh5ZTYwN01PNm9pMzVNbUwyRHFDcjBzR1lMcDVEdVRobmpIZUJOVmFGZzNfdzJWSDFBUDgwZk1XWGwxRmg4cW1BcFVMWWNDbFBSZHpoX1BMRFl2WTE0RHNKR1QtX0h6b1hpb2xXMkFFZGFULTR0dmp2VENV?oc=5"
+      ],
+      "section": "global"
+    },
+    "CLUST_0064_37f8e52a": {
+      "headline": "US Population Growth Slows Amid Trump's Immigration Crackdown",
+      "normalized_headline": "population growth slows amid trumps immigration crackdown",
+      "first_reported_at": "2026-12-17T22:15:04+00:00",
+      "last_updated_at": "2026-12-17T22:15:04+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTkhqS0N0aHhoaVYtb0FGYXpOTmRUb2hKQi1BWGRUVEtTd0NHZHpjeVdFT2ZjeTN5Y2ZXRlF0b0RnYm1oWnB5bDF6TkVIX2FWV3IxUDQwYUtxVmV6SzI4VFdzdWVINVN1Z1BieWptUzFpSWdCM1luRjdpR2NVaURKWXB1Z0Z1Z0JmdnF3NnJxRV9DZ3lNM3dTTzBVMU43eTh1WXRB0gGrAUFVX3lxTFBGRXpaSkpCV0RQdkVob25qYWUxZXZ3aENZamxqS2VOVlBjZFRxNndTbW5UMjJ2WmN0X1NlQzRFQzgwRGJxQVd6NWVJdzBmN29uaVNhaE9OZDJONHlXc0k2SklialQtTGhzazJhWE1WREVHbHU1SlVtRFNJZWdjVFY0SXgyMW53TUQ2czhFRkNCdkZxanJqYTNRRGRwUWE1R0JmdUpaMUlJTTlJWQ?oc=5"
+      ],
+      "section": "global"
+    },
+    "CLUST_0062_75a318de": {
+      "headline": "2 Indian sailors missing after attack on vessel off Djibouti coast",
+      "normalized_headline": "indian sailors missing after attack vessel off djibouti coast",
+      "first_reported_at": "2026-12-17T21:15:00+00:00",
+      "last_updated_at": "2026-12-17T21:15:00+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcVowekVfdjdBWEVnT2JZcnF2a2NEUVhFMHRWd1hZdEhzRUgybWVQN1dwLWZaX2VBR1hwZktXSlhYaEJST0dSTzZreEhuMHNhUndTSjZBU0lZdzQtUWk3UW5STVF3Rk1UTkppZnczS194cGhweXloaDlkTHJHVGsyMXBuOXFfLXlfYTJBR193TXhyLTBObEZmMW1vazJjSE9GMWxtejUyRl9rSFB5SWh2UFVfRU9laF94TG8tUjdjU1MwaVUwSUhTLXoxZ2FyRkk?oc=5"
+      ],
+      "section": "global"
+    },
+    "CLUST_0072_5059f1fb": {
+      "headline": "Russia says holiday ceasefires with Ukraine will extend to Black Sea",
+      "normalized_headline": "russia says holiday ceasefires with ukraine will extend black sea",
+      "first_reported_at": "2026-12-17T19:31:34+00:00",
+      "last_updated_at": "2026-12-17T19:31:34+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEJ0dE9wZGhwVGZjRlVDQXdRWWQzVFgyVFE1eFpocXhya0ZNSERKclRyX2UwcjVhcWJpMlVxSkxqMEFEUWY3VUVHaUVfaF9sUktZQ3A3U0VNc2huTVNOMXFLMmdTejM5RmEzMkNYOHBaVTZfNVA4WXB6Ni1POVlMeUNRejFxaG42Y3FwM3lDWTNfSm9XYXBwWm8yajRNY2RicXRLbEdLcnkwd2c?oc=5"
+      ],
+      "section": "global"
+    },
+    "CLUST_0066_b8d0ac1f": {
+      "headline": "EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package",
+      "normalized_headline": "targets 735 shadow fleet vessels new russia sanctions package",
+      "first_reported_at": "2026-12-17T17:30:00+00:00",
+      "last_updated_at": "2026-12-17T17:30:00+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWljUVh2aW8xaFBHTV83dG1HSWtkT2tUZkI3c0NhSXFRZmp2dEExdVBKN1FHbmVyMFc0OE9HblpPX0ZfV1h0cFR2ZVRmUzk2ZXdrSWphbF9SQmd6d2otOUxnTFpuYmNkeUF4clN0WEE5cXVLWmczRkhqMlAxMGZDYUVPbTVERF80OXJubzl1bGdha2xsbjc4a3JjT19fOHhPQUM2bFBHbzZwNHFzT1NwcWF2ZnVuZlFOZDU5YWRMd0_SAcYBQVVfeXFMTmZZai0xODYtcElKdWFfb1ZkeGhTY01zRHpHXy1jZnRzNEE0eVhGSm44WDhLel9LeUU3UHVXOXNQQkNxNGt1eHVKQnJrdVdfVzJocHhRMkIwVVQtXzB5S2YzaWwtRkhQVExUUEpnVTN1Q1BVa21UZnV1NkkzWWlNaE5nYnRMS0hGYkE2OFRjOG90dVBvOEVjTGNIdnktVU9RVkt5aVNFTVkxWlN2ZGZib01KVVpqczhXSUtFXzhxSUJReGxXQ2VR?oc=5"
+      ],
+      "section": "global"
+    },
+    "CLUST_0057_3c0e779d": {
+      "headline": "Two Indian truckers held for stealing Nvidia chips worth $200million as com sec Lutnick gets grilled by C",
+      "normalized_headline": "two indian truckers held for stealing nvidia chips worth 200million com sec lutnick gets grilled",
+      "first_reported_at": "2026-12-17T17:03:00+00:00",
+      "last_updated_at": "2026-12-17T17:03:00+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMijwJBVV95cUxNYUpzZk0wWUQzZFpwMnRQZEM3VjhxazVpb2t4WjNxV3RJdFNpSi1sS3VkTXk5M2xpM0FmZVRwNmhYbU1JbmJqdTJrRUJJZXVHeFVRNnlOVHh0SDB4aWNGaldQNWhkV1VmT1Q0SldxeUZzNFhmdGNXcC11YkFPcmM5ZHBfdE1fbVRyU3UwWFlodk1GYkg0R3g4TTBZV1JCMERjc01kWjBIOURHMHNDWTZneGJCOFZFTklyRnZHbW1jZGVPc3Q2WWVPNDh2M3FjbW00amZ3cVJESk1DSGxnLUduRFozMndZSHIwUnZwYW5fUlI2VVdnSWkxRmxyMnM2LWp2OGpzN3ZCS2otTXZ0dUZR0gGUAkFVX3lxTE5FWEsxcWhYQWJoSEotTV9QNXBCb2Y4ZEN1VnNQSG5pSjZXb0QtM3h4andPdC00eE93dDJXb0Y1cUZXeEJCVUk0WjFneHlxSFVab2pGSVNwOXotNUs4RXJkREVUdWh6VEk5T1pJQzZDaFRpcnlOWTRCcEdxQjVTWmdYd3RCQ1VLMVdSQjB2NUdiTXMtS1l5U19wejBRNUE1M21KUWZXaDI0RDV1bjk2QmR6TlE1VE91eHhDcHd3bmczVGdHRWVfUEFZaUpCVEZWR1NNbk5DNTFhM0VDM04weUh0cHRBaXF2cmt0YTFGQ0h4NUdZaWRrSms3Y3NUYURUUWo5SzZwQ1VqRHpoZ1phMDl5dDhGXw?oc=5"
+      ],
+      "section": "global"
+    },
+    "CLUST_0038_7591ce79": {
+      "headline": "Rahul Gandhi, Priyanka jab PM Modi over carpet moment with Trump at G20 summit",
+      "normalized_headline": "rahul gandhi priyanka jab modi over carpet moment with trump g20 summit",
+      "first_reported_at": "2026-12-17T09:40:21+00:00",
+      "last_updated_at": "2026-12-17T09:40:21+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiowJBVV95cUxNN1lER0xrbzdleEU0ZlhJZ3ZJYjVCZ1VnTHNGeDZRN2NPODhQUVJXb1VoVkNTZEp3UUJKdFFnZXp2Wk5sTWo3VmZjSDRBMll0OVh3NElZcV95THM5c3NnSGY5cjR0ZUF3MEtPX3ppOWZPLTM0Ti1Yc3pPR0V5Q29Wc1p6SVVya3BoZ3VsM0RhTHI4T3I5Rlhia3U4eXlzZzlBeTFEYzF1bkJaX29ySGRfSHhPOTY4Zk9KU0FjVmp1aVp1TkU2YnNtb2NNSGlHNFV6andYcDJ4enVmVEplM1k1bE5SNGVXSGx3Z0l0ck9PeWlRYjM5d254QmMxN0FBcnBPVnNhdC1hUmJCRnUxc3JVX3k1ekx2b1ZhRkRxZW9waVc5bTTSAagCQVVfeXFMT005SnEtSHg5YTdTS0R3NlpBcnZMb3p6NHpfcExieDhzRXNwVllWSWFzdFdsNWhrb2NsMExYaUdhS1lpSEdES1FSdDNsMl9kdGMtUkVqZFptVnIyX1h3QTlYd1VWSlppamJEYUJYcWJCWkFPS29GQnBwRE4zX3hHMGRMNUdoZkVkTmtYQTZ4ZGZhWXh4UGt6WENZbEZDdFJRci1BM1BCc19zNDFmRUtZVE5SVmp6NXYxaUV2T0xNcWV6b01ZOUw1Z1NTTjRzYWlvZ1dTYm1rNTVMV1RQbi1jRUEyd1hXWkhFYUZoNFo0dXIzVzZ2MG5fMFlIeFdGWFg4VUtFZkVBdnFicWNfbVg3V1dKVUtpV1B0U3F3eEVBUEtzdE9Scm5yM2Q?oc=5"
+      ],
+      "section": "national"
+    },
+    "CLUST_0059_56af8284": {
+      "headline": "AI sovereignty, a Brexit rethink and 20 billion pounds for homes: Andy Burnham's 10-year plan for Britain",
+      "normalized_headline": "sovereignty brexit rethink and billion pounds for homes andy burnhams 10year plan for britain",
+      "first_reported_at": "2026-12-17T14:49:59+00:00",
+      "last_updated_at": "2026-12-17T14:49:59+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUm1iS0JScmEzVHZ4UHZzMG1tcEJUNDlCcnNzRm11anlLd2NhUGdfbW9obl9KRHVMM2FWLWJabmhKY01iYTNuRERXZldabnhLZTZoTERaMUx0bkxiZ1NvSF81MHFqVlJUeGoyMkVzTDRhdnFneHVLc1h6U1M1allOcXRLZVdlUnZVRFFON182UWplU1RsWjc2bnFDWXdnd3Jlc2JIaDJIMGF5T3pXdDhnTmdsQ0RzN3lrb0QtNXdXeHozUWRfVGEwaVY4eGg0WVpVdlc4VjVHdEQzdG0tQ2RkellpUXFpZWc?oc=5"
+      ],
+      "section": "global"
+    },
+    "CLUST_0071_6bd5051a": {
+      "headline": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint?",
+      "normalized_headline": "commentary has the oil industry cracked the hormuz chokepoint",
+      "first_reported_at": "2026-12-17T12:05:49+00:00",
+      "last_updated_at": "2026-12-17T12:05:49+00:00",
+      "last_cycle": "Evening",
+      "update_count": 1,
+      "urls": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnE1S2RpY2ljVjdpRXVldEtLRDVDYmhjNmRSY0ZUQW1adk44WXZHcnV0Wi1uOG9MSVFpQ1RtaTItLWIyV0NOZ3pRYVRtZnV5aS1ZRkNPVXBLcGxxU0YzeEc4YWl3OHgtN0VzRnQxM1lNeWgzMVV4UGlNYzVWUEtnUmFXdFBKZkQ5WVpCNkJpbU5GYjFMMjVPUHpuamhXeEpCb3lXaHNCUHNhSjVsQ1hMaQ?oc=5"
       ],
       "section": "global"
     }
